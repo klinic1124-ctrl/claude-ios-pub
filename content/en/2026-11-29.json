@@ -1,0 +1,112 @@
+{
+  "date": "2026-11-29",
+  "language": "en",
+  "theme": "쇼핑",
+  "level": "초급~중급",
+  "sentences": [
+    {
+      "id": "en-20261129-1",
+      "text": "Do you carry this jacket in any other colors?",
+      "translation": "이 재킷 다른 색상으로도 나오나요?",
+      "situation": "다른 색상 문의할 때",
+      "words": [
+        {
+          "word": "carry",
+          "pos": "동사",
+          "meaning": "(가게에서 상품을) 취급하다, 팔다",
+          "ipa": "ˈkæri"
+        },
+        {
+          "word": "jacket",
+          "pos": "명사",
+          "meaning": "재킷, 외투",
+          "ipa": "ˈdʒækɪt"
+        }
+      ],
+      "tip": "매장에서 특정 상품을 취급하거나 판매하는지 물을 때 동사 carry를 자주 써요."
+    },
+    {
+      "id": "en-20261129-2",
+      "text": "Where can I find the fitting rooms?",
+      "translation": "피팅룸이 어디에 있나요?",
+      "situation": "탈의실 위치 물어볼 때",
+      "words": [
+        {
+          "word": "fitting rooms",
+          "pos": "명사",
+          "meaning": "탈의실, 피팅룸",
+          "ipa": "ˈfɪtɪŋ ˌrumz",
+          "lemma": "fitting room",
+          "note": "영국 영어에서는 changing rooms라는 표현을 주로 써요."
+        }
+      ],
+      "tip": "미국에서는 옷을 입어보는 탈의실을 주로 fitting room 또는 dressing room이라고 불러요."
+    },
+    {
+      "id": "en-20261129-3",
+      "text": "It looks great on you, it fits like a glove!",
+      "translation": "정말 잘 어울려요, 맞춤옷처럼 딱 맞네요!",
+      "situation": "옷 입은 모습을 칭찬할 때",
+      "words": [
+        {
+          "word": "looks great on",
+          "pos": "숙어",
+          "meaning": "~에게 아주 잘 어울리다",
+          "ipa": "lʊks ɡreɪt ɑːn",
+          "lemma": "look great on"
+        },
+        {
+          "word": "fits like a glove",
+          "pos": "관용구",
+          "meaning": "맞춤옷처럼 꼭 맞다",
+          "ipa": "fɪts laɪk ə ɡlʌv",
+          "lemma": "fit like a glove"
+        }
+      ],
+      "tip": "'fits like a glove'는 장갑이 손에 꼭 맞듯 사이즈나 핏이 완벽하게 맞을 때 쓰는 표현이에요."
+    },
+    {
+      "id": "en-20261129-4",
+      "text": "What's your return policy if I change my mind?",
+      "translation": "마음이 바뀌면 환불 규정이 어떻게 되나요?",
+      "situation": "환불 규정 확인할 때",
+      "words": [
+        {
+          "word": "return policy",
+          "pos": "명사",
+          "meaning": "환불 및 반품 규정",
+          "ipa": "rɪˈtɜːrn ˈpɑːləsi"
+        },
+        {
+          "word": "change my mind",
+          "pos": "숙어",
+          "meaning": "마음을 바꾸다, 변심하다",
+          "ipa": "tʃeɪndʒ maɪ maɪnd",
+          "lemma": "change one's mind"
+        }
+      ],
+      "tip": "미국 쇼핑몰은 브랜드마다 환불 가능 기간이나 규정이 다르니 미리 확인해 두면 좋아요."
+    },
+    {
+      "id": "en-20261129-5",
+      "text": "Could I get a gift receipt just in case?",
+      "translation": "혹시 모르니 선물용 영수증도 주시겠어요?",
+      "situation": "선물용 영수증 요청할 때",
+      "words": [
+        {
+          "word": "gift receipt",
+          "pos": "명사",
+          "meaning": "선물용 영수증(가격 미표시)",
+          "ipa": "ˈɡɪft rɪˌsiːt"
+        },
+        {
+          "word": "just in case",
+          "pos": "숙어",
+          "meaning": "만약을 위해, 혹시 모르니",
+          "ipa": "dʒʌst ɪn keɪs"
+        }
+      ],
+      "tip": "'gift receipt'는 가격이 표시되지 않아 선물을 받는 사람이 교환할 때 쓸 수 있는 영수증이에요."
+    }
+  ]
+}

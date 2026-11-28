@@ -1,0 +1,175 @@
+{
+  "date": "2026-11-29",
+  "language": "es",
+  "theme": "쇼핑",
+  "level": "완전 초급",
+  "sentences": [
+    {
+      "id": "es-20261129-1",
+      "text": "Busco una remera negra.",
+      "translation": "검은색 티셔츠를 찾고 있어요.",
+      "situation": "원하는 옷 찾기",
+      "words": [
+        {
+          "word": "Busco",
+          "pos": "동사",
+          "meaning": "찾다",
+          "ipa": "ˈbus.ko",
+          "lemma": "buscar",
+          "note": "1인칭 단수 현재형"
+        },
+        {
+          "word": "remera",
+          "pos": "명사",
+          "meaning": "티셔츠",
+          "ipa": "reˈme.ɾa",
+          "note": "아르헨티나에서 티셔츠를 뜻함 (스페인: camiseta)"
+        },
+        {
+          "word": "negra",
+          "pos": "형용사",
+          "meaning": "검은색의",
+          "ipa": "ˈne.ɣɾa",
+          "lemma": "negro",
+          "note": "여성형 단수"
+        }
+      ],
+      "tip": "Busco + 명사 = ~을 찾고 있어요. Busco un pantalón(바지), Busco un regalo(선물)처럼 바꿔 쓸 수 있어요.",
+      "reading": "부스꼬 우나 레메라 네그라."
+    },
+    {
+      "id": "es-20261129-2",
+      "text": "Quiero ver otro color.",
+      "translation": "다른 색상을 보고 싶어요.",
+      "situation": "다른 색상 요청하기",
+      "words": [
+        {
+          "word": "Quiero",
+          "pos": "동사",
+          "meaning": "원하다",
+          "ipa": "ˈkje.ɾo",
+          "lemma": "querer",
+          "note": "1인칭 단수 현재형"
+        },
+        {
+          "word": "ver",
+          "pos": "동사",
+          "meaning": "보다",
+          "ipa": "ˈβeɾ",
+          "note": "동사원형"
+        },
+        {
+          "word": "otro",
+          "pos": "형용사",
+          "meaning": "다른",
+          "ipa": "ˈo.tɾo",
+          "note": "남성형 단수"
+        },
+        {
+          "word": "color",
+          "pos": "명사",
+          "meaning": "색, 색상",
+          "ipa": "koˈloɾ",
+          "note": "남성 명사"
+        }
+      ],
+      "tip": "Quiero ver + 명사 = ~을 보고 싶어요. Quiero ver otro modelo(다른 모델)처럼 다른 상품을 확인할 때 써요.",
+      "reading": "끼에로 베르 오뜨로 꼴로르."
+    },
+    {
+      "id": "es-20261129-3",
+      "text": "¿Hay descuento en efectivo?",
+      "translation": "현금 할인이 있나요?",
+      "situation": "할인 여부 묻기",
+      "words": [
+        {
+          "word": "Hay",
+          "pos": "동사",
+          "meaning": "있다",
+          "ipa": "aj",
+          "lemma": "haber",
+          "note": "비인칭 현재형 (~이 있다)"
+        },
+        {
+          "word": "descuento",
+          "pos": "명사",
+          "meaning": "할인",
+          "ipa": "desˈkwen.to",
+          "note": "남성 명사"
+        },
+        {
+          "word": "efectivo",
+          "pos": "명사",
+          "meaning": "현금",
+          "ipa": "e.fekˈti.βo",
+          "note": "남성 명사"
+        }
+      ],
+      "tip": "¿Hay + 명사? = ~이 있나요? 아르헨티나에서는 현금 할인(descuento en efectivo) 혜택이 흔해서 자주 물어봐요.",
+      "reading": "¿아이 데스꾸엔또 엔 에페끄띠보?"
+    },
+    {
+      "id": "es-20261129-4",
+      "text": "Voy a pagar con tarjeta.",
+      "translation": "카드로 결제할게요.",
+      "situation": "결제 방식 말하기",
+      "words": [
+        {
+          "word": "Voy",
+          "pos": "동사",
+          "meaning": "가다",
+          "ipa": "ˈboj",
+          "lemma": "ir",
+          "note": "ir a + 동사원형 (~할 것이다)"
+        },
+        {
+          "word": "pagar",
+          "pos": "동사",
+          "meaning": "계산하다, 내다",
+          "ipa": "paˈɣaɾ",
+          "note": "동사원형"
+        },
+        {
+          "word": "tarjeta",
+          "pos": "명사",
+          "meaning": "카드",
+          "ipa": "taɾˈxe.ta",
+          "note": "여성 명사"
+        }
+      ],
+      "tip": "Voy a + 동사원형 = ~할 거예요. Voy a pagar en efectivo(현금으로 낼게요)처럼 결제 방식을 바꿔 말할 수 있어요.",
+      "reading": "보이 아 빠가르 꼰 따르헤따."
+    },
+    {
+      "id": "es-20261129-5",
+      "text": "¿Me das una bolsa, por favor?",
+      "translation": "봉투 하나 주시겠어요?",
+      "situation": "봉투 요청하기",
+      "words": [
+        {
+          "word": "das",
+          "pos": "동사",
+          "meaning": "주다",
+          "ipa": "ˈðas",
+          "lemma": "dar",
+          "note": "vos 현재형 (tú das와 동일 형태)"
+        },
+        {
+          "word": "bolsa",
+          "pos": "명사",
+          "meaning": "봉투, 가방",
+          "ipa": "ˈβol.sa",
+          "note": "여성 명사"
+        },
+        {
+          "word": "por favor",
+          "pos": "부사구",
+          "meaning": "부탁합니다",
+          "ipa": "poɾ faˈβoɾ"
+        }
+      ],
+      "tip": "¿Me das + 명사? = ~ 좀 주실래요? 가게에서 봉투나 물건을 가볍게 요청할 때 가장 흔하게 쓰는 표현이에요.",
+      "reading": "¿메 다스 우나 볼사, 뽀르 파보르?"
+    }
+  ]
+}
