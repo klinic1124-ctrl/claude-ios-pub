@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-30",
+  "language": "en",
+  "theme": "감정·리액션",
+  "level": "초급~중급",
+  "sentences": [
+    {
+      "id": "en-20261130-1",
+      "text": "You're not going to believe what just happened.",
+      "translation": "방금 무슨 일 있었는지 들으면 안 믿길걸.",
+      "situation": "놀라운 소식을 전할 때",
+      "words": [
+        {
+          "word": "believe",
+          "pos": "동사",
+          "meaning": "믿다",
+          "ipa": "bɪˈliv"
+        },
+        {
+          "word": "happened",
+          "pos": "동사",
+          "meaning": "일어나다, 발생하다",
+          "ipa": "ˈhæpənd",
+          "lemma": "happen"
+        }
+      ],
+      "tip": "상대방의 호기심을 확 끌어당길 때 자주 쓰는 표현이에요."
+    },
+    {
+      "id": "en-20261130-2",
+      "text": "Tell me everything, don't leave me hanging!",
+      "translation": "다 말해줘, 궁금하게 애태우지 말고!",
+      "situation": "소식을 재촉할 때",
+      "words": [
+        {
+          "word": "leave",
+          "pos": "동사",
+          "meaning": "남겨두다, 두다",
+          "ipa": "liv"
+        },
+        {
+          "word": "hanging",
+          "pos": "형용사",
+          "meaning": "매달린, 기다리게 하는",
+          "ipa": "ˈhæŋɪŋ",
+          "lemma": "hang",
+          "note": "'leave someone hanging' 형태로 자주 쓰여요."
+        }
+      ],
+      "tip": "'leave someone hanging'은 답이나 소식을 주지 않고 궁금한 상태로 내버려두는 것을 뜻해요."
+    },
+    {
+      "id": "en-20261130-3",
+      "text": "I got the promotion, I'm over the moon!",
+      "translation": "나 승진했어, 진짜 날아갈 듯이 기뻐!",
+      "situation": "기쁜 소식을 알릴 때",
+      "words": [
+        {
+          "word": "promotion",
+          "pos": "명사",
+          "meaning": "승진",
+          "ipa": "prəˈmoʊʃn"
+        },
+        {
+          "word": "over the moon",
+          "pos": "숙어",
+          "meaning": "날아갈 듯이 기쁜",
+          "ipa": "ˈoʊvər ðə mun"
+        }
+      ],
+      "tip": "'over the moon'은 달 위로 솟아오를 만큼 기분이 최고조에 달했을 때 쓰는 표현이에요."
+    },
+    {
+      "id": "en-20261130-4",
+      "text": "I'm so proud of you, you deserve this!",
+      "translation": "네가 정말 자랑스러워, 넌 그럴 자격이 충분해!",
+      "situation": "진심으로 축하할 때",
+      "words": [
+        {
+          "word": "proud",
+          "pos": "형용사",
+          "meaning": "자랑스러운",
+          "ipa": "praʊd"
+        },
+        {
+          "word": "deserve",
+          "pos": "동사",
+          "meaning": "~을 받을 자격이 있다",
+          "ipa": "dɪˈzɜːrv"
+        }
+      ],
+      "tip": "노력에 대한 결실을 맺은 친구에게 큰 힘이 되어주는 축하 멘트예요."
+    },
+    {
+      "id": "en-20261130-5",
+      "text": "That's such a huge weight off my shoulders.",
+      "translation": "어깨의 무거운 짐을 다 덜어낸 기분이야.",
+      "situation": "안도감을 표현할 때",
+      "words": [
+        {
+          "word": "huge",
+          "pos": "형용사",
+          "meaning": "엄청난, 거대한",
+          "ipa": "hjudʒ"
+        },
+        {
+          "word": "weight",
+          "pos": "명사",
+          "meaning": "무게, 짐, 부담",
+          "ipa": "weɪt"
+        },
+        {
+          "word": "shoulders",
+          "pos": "명사",
+          "meaning": "어깨",
+          "ipa": "ˈʃoʊldərz",
+          "lemma": "shoulder"
+        }
+      ],
+      "tip": "'weight off one's shoulders'는 큰 부담이나 고민이 해결되어 홀가분할 때 써요."
+    }
+  ]
+}

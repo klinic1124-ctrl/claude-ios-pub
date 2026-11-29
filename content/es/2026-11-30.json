@@ -1,0 +1,127 @@
+{
+  "date": "2026-11-30",
+  "language": "es",
+  "theme": "감정·리액션",
+  "level": "완전 초급",
+  "sentences": [
+    {
+      "id": "es-20261130-1",
+      "text": "¡Qué bueno!",
+      "translation": "정말 좋다!",
+      "situation": "기쁜 소식을 들었을 때",
+      "words": [
+        {
+          "word": "Qué",
+          "pos": "부사",
+          "meaning": "얼마나, 엇",
+          "ipa": "ke"
+        },
+        {
+          "word": "bueno",
+          "pos": "형용사",
+          "meaning": "좋은",
+          "ipa": "ˈbwe.no"
+        }
+      ],
+      "tip": "¡Qué + 형용사!로 감탄하는 표현이에요. ¡Qué lindo!, ¡Qué bueno!처럼 쓸 수 있어요.",
+      "reading": "¡께 부에노!"
+    },
+    {
+      "id": "es-20261130-2",
+      "text": "¡Me encanta!",
+      "translation": "마음에 쏙 들어요!",
+      "situation": "마음에 드는 것을 봤을 때",
+      "words": [
+        {
+          "word": "Me",
+          "pos": "대명사",
+          "meaning": "나에게",
+          "ipa": "me",
+          "lemma": "yo"
+        },
+        {
+          "word": "encanta",
+          "pos": "동사",
+          "meaning": "매우 좋아하다",
+          "ipa": "enˈkan.ta",
+          "lemma": "encantar"
+        }
+      ],
+      "tip": "Me encanta + 명사/동사원형 = ~을 정말 좋아해요. Me gusta보다 훨씬 강한 표현이에요.",
+      "reading": "¡메 엔깐따!"
+    },
+    {
+      "id": "es-20261130-3",
+      "text": "¡Qué lástima!",
+      "translation": "정말 안 됐다!",
+      "situation": "아쉬운 소식을 들었을 때",
+      "words": [
+        {
+          "word": "Qué",
+          "pos": "부사",
+          "meaning": "얼마나",
+          "ipa": "ke"
+        },
+        {
+          "word": "lástima",
+          "pos": "명사",
+          "meaning": "유감, 안타까움",
+          "ipa": "ˈlas.ti.ma"
+        }
+      ],
+      "tip": "¡Qué lástima!는 안타까운 상황에 쓰는 대표적인 감탄사예요.",
+      "reading": "¡께 라스띠마!"
+    },
+    {
+      "id": "es-20261130-4",
+      "text": "¡No pasa nada!",
+      "translation": "괜찮아!",
+      "situation": "상대방이 사과할 때",
+      "words": [
+        {
+          "word": "No",
+          "pos": "부사",
+          "meaning": "아니, 않다",
+          "ipa": "no"
+        },
+        {
+          "word": "pasa",
+          "pos": "동사",
+          "meaning": "지나치다, 일어나다",
+          "ipa": "ˈpa.sa",
+          "lemma": "pasar"
+        },
+        {
+          "word": "nada",
+          "pos": "대명사",
+          "meaning": "아무것도",
+          "ipa": "ˈna.ða"
+        }
+      ],
+      "tip": "문제가 없을 때 쓰는 표현이에요. 스페인어권에서 자주 쓰는 자연스러운 위로의 말이에요.",
+      "reading": "¡노 빠사 나다!"
+    },
+    {
+      "id": "es-20261130-5",
+      "text": "¡Qué suerte!",
+      "translation": "운이 좋네요!",
+      "situation": "다행인 일을 알게 되었을 때",
+      "words": [
+        {
+          "word": "Qué",
+          "pos": "부사",
+          "meaning": "얼마나",
+          "ipa": "ke"
+        },
+        {
+          "word": "suerte",
+          "pos": "명사",
+          "meaning": "운, 행운",
+          "ipa": "ˈsuer.te"
+        }
+      ],
+      "tip": "¡Qué suerte!는 행운이 따랐을 때 쓰는 감탄 표현이에요.",
+      "reading": "¡께 수에르떼!"
+    }
+  ]
+}
