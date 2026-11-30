@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-01",
+  "language": "es",
+  "theme": "약속 잡기",
+  "level": "완전 초급",
+  "sentences": [
+    {
+      "id": "es-20261201-1",
+      "text": "Che, ¿tenés tiempo mañana?",
+      "translation": "저기, 내일 시간 있어?",
+      "situation": "약속 제안하기",
+      "words": [
+        {
+          "word": "Che",
+          "pos": "감탄사",
+          "meaning": "저기, 이봐",
+          "ipa": "tʃe",
+          "note": "아르헨티나 구어 표현"
+        },
+        {
+          "word": "tenés",
+          "pos": "동사",
+          "meaning": "가지다",
+          "ipa": "teˈnes",
+          "lemma": "tener",
+          "note": "vos 현재형 (tú tienes → vos tenés)"
+        },
+        {
+          "word": "tiempo",
+          "pos": "명사",
+          "meaning": "시간",
+          "ipa": "ˈtjempo"
+        }
+      ],
+      "tip": "¿Tenés + 명사? = ~ 있어? 형태를 사용해 상대방의 일정을 물어볼 수 있어요.",
+      "reading": "체, ¿떼네스 띠엠뽀 마냐나?"
+    },
+    {
+      "id": "es-20261201-2",
+      "text": "Dale, nos vemos a las ocho.",
+      "translation": "좋아, 8시에 보자.",
+      "situation": "시간 정하기",
+      "words": [
+        {
+          "word": "Dale",
+          "pos": "감탄사",
+          "meaning": "좋아, 그래",
+          "ipa": "ˈdale",
+          "lemma": "dar",
+          "note": "아르헨티나에서 승낙할 때 쓰는 필수 표현"
+        },
+        {
+          "word": "vemos",
+          "pos": "동사",
+          "meaning": "보다",
+          "ipa": "ˈbemos",
+          "lemma": "ver",
+          "note": "nos vemos 형태로 '우리 만난다' 의미"
+        },
+        {
+          "word": "ocho",
+          "pos": "수사",
+          "meaning": "여덟",
+          "ipa": "ˈotʃo"
+        }
+      ],
+      "tip": "Dale = 좋아, 알았어 (아르헨티나에서 흔히 쓰는 동의 표현)",
+      "reading": "달레, 노스 베모스 아 라스 오초."
+    },
+    {
+      "id": "es-20261201-3",
+      "text": "¿Nos encontramos en el bar?",
+      "translation": "바에서 만날까?",
+      "situation": "장소 정하기",
+      "words": [
+        {
+          "word": "encontramos",
+          "pos": "동사",
+          "meaning": "만나다",
+          "ipa": "eŋkonˈtramos",
+          "lemma": "encontrar"
+        },
+        {
+          "word": "bar",
+          "pos": "명사",
+          "meaning": "바, 카페",
+          "ipa": "baɾ"
+        }
+      ],
+      "tip": "¿Nos encontramos + 장소? = ~에서 만날까?라는 뜻이에요.",
+      "reading": "¿노스 엔꼰뜨라모스 엔 엘 바르?"
+    },
+    {
+      "id": "es-20261201-4",
+      "text": "Sí, te espero allá.",
+      "translation": "응, 거기서 기다릴게.",
+      "situation": "장소 확인",
+      "words": [
+        {
+          "word": "Sí",
+          "pos": "부사",
+          "meaning": "응, 그래",
+          "ipa": "si"
+        },
+        {
+          "word": "espero",
+          "pos": "동사",
+          "meaning": "기다리다",
+          "ipa": "esˈpeɾo",
+          "lemma": "esperar"
+        },
+        {
+          "word": "allá",
+          "pos": "부사",
+          "meaning": "저기, 거기",
+          "ipa": "aˈʎa",
+          "note": "ll 발음 [ʃ] 또는 [ʎ]"
+        }
+      ],
+      "tip": "te espero = 너를 기다려. 약속 장소에서 쓸 수 있어요.",
+      "reading": "시, 떼 에스뻬로 아샤."
+    },
+    {
+      "id": "es-20261201-5",
+      "text": "Nos vemos mañana, chau.",
+      "translation": "내일 봐, 안녕.",
+      "situation": "작별 인사",
+      "words": [
+        {
+          "word": "mañana",
+          "pos": "명사",
+          "meaning": "내일",
+          "ipa": "maˈɲana"
+        },
+        {
+          "word": "chau",
+          "pos": "감탄사",
+          "meaning": "안녕",
+          "ipa": "tʃau",
+          "note": "이탈리아어 유래의 흔한 작별 인사"
+        }
+      ],
+      "tip": "Nos vemos = 또 보자. 헤어질 때 아주 자연스러운 인사예요.",
+      "reading": "노스 베모스 마냐나, 차우."
+    }
+  ]
+}

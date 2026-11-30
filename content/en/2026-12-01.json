@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-01",
+  "language": "en",
+  "theme": "약속 잡기",
+  "level": "초급~중급",
+  "sentences": [
+    {
+      "id": "en-20261201-1",
+      "text": "Are you up for grabbing coffee tomorrow afternoon?",
+      "translation": "내일 오후에 커피 한잔하러 갈래?",
+      "situation": "약속을 제안할 때",
+      "words": [
+        {
+          "word": "up for",
+          "pos": "구동사",
+          "meaning": "~할 마음이 있는",
+          "ipa": "ʌp fɔr",
+          "lemma": "be up for"
+        },
+        {
+          "word": "grabbing",
+          "pos": "동사",
+          "meaning": "(간단히) 먹다, 마시다",
+          "ipa": "ˈɡræbɪŋ",
+          "lemma": "grab"
+        }
+      ],
+      "tip": "'be up for ~'는 캐주얼하게 '~할 마음이 있다, 의향이 있다'고 물어볼 때 자주 써요."
+    },
+    {
+      "id": "en-20261201-2",
+      "text": "Thursday works best for me, how about you?",
+      "translation": "난 목요일이 제일 편한데, 넌 어때?",
+      "situation": "가능한 요일을 말할 때",
+      "words": [
+        {
+          "word": "works",
+          "pos": "동사",
+          "meaning": "(시간·일정이) 맞다",
+          "ipa": "wɜrks",
+          "lemma": "work"
+        },
+        {
+          "word": "best",
+          "pos": "부사",
+          "meaning": "가장, 제일",
+          "ipa": "bɛst"
+        }
+      ],
+      "tip": "'work for ~'는 일정이나 조건이 '누구에게 맞다, 괜찮다'는 뜻으로 쓰여요."
+    },
+    {
+      "id": "en-20261201-3",
+      "text": "Does two o'clock sound good to you?",
+      "translation": "2시 괜찮아?",
+      "situation": "시간을 정할 때",
+      "words": [
+        {
+          "word": "sound",
+          "pos": "동사",
+          "meaning": "~하게 들리다, 느껴지다",
+          "ipa": "saʊnd"
+        },
+        {
+          "word": "good",
+          "pos": "형용사",
+          "meaning": "괜찮은, 좋은",
+          "ipa": "ɡʊd"
+        }
+      ],
+      "tip": "'Does ~ sound good?'는 제안한 내용에 대해 상대방의 동의를 구할 때 유용해요."
+    },
+    {
+      "id": "en-20261201-4",
+      "text": "Let's meet right in front of the station.",
+      "translation": "역 바로 앞에서 만나자.",
+      "situation": "장소를 정할 때",
+      "words": [
+        {
+          "word": "right",
+          "pos": "부사",
+          "meaning": "바로",
+          "ipa": "raɪt"
+        },
+        {
+          "word": "in front of",
+          "pos": "전치사구",
+          "meaning": "~의 앞에",
+          "ipa": "ɪn frʌnt ʌv"
+        }
+      ],
+      "tip": "위치 표현 앞에 'right'를 붙이면 '바로 그 자리에서'라는 강조의 의미가 돼요."
+    },
+    {
+      "id": "en-20261201-5",
+      "text": "Great, I'll put it on my calendar!",
+      "translation": "좋아, 내 일정표에 표시해 둘게!",
+      "situation": "약속을 확정할 때",
+      "words": [
+        {
+          "word": "put",
+          "pos": "동사",
+          "meaning": "적다, 등록하다",
+          "ipa": "pʊt"
+        },
+        {
+          "word": "calendar",
+          "pos": "명사",
+          "meaning": "달력, 일정표",
+          "ipa": "ˈkælɪndər",
+          "note": "영국에서도 동일하게 쓰여요"
+        }
+      ],
+      "tip": "'put ~ on one's calendar'는 약속을 잊지 않게 캘린더 앱이나 달력에 적어두겠다는 뜻이에요."
+    }
+  ]
+}
