@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-02",
+  "language": "en",
+  "theme": "여행·숙소",
+  "level": "초급~중급",
+  "sentences": [
+    {
+      "id": "en-20261202-1",
+      "text": "Hi, is it possible to check in early?",
+      "translation": "안녕하세요, 혹시 얼리 체크인이 가능할까요?",
+      "situation": "숙소에 일찍 도착했을 때",
+      "words": [
+        {
+          "word": "possible",
+          "pos": "형용사",
+          "meaning": "가능한",
+          "ipa": "ˈpɑːsəbl"
+        },
+        {
+          "word": "check in",
+          "pos": "동사구",
+          "meaning": "체크인하다, 투숙 수속을 밟다",
+          "ipa": "tʃɛk ɪn"
+        },
+        {
+          "word": "early",
+          "pos": "부사",
+          "meaning": "일찍",
+          "ipa": "ˈɜːrli"
+        }
+      ],
+      "tip": "체크인 시간보다 일찍 방을 배정받고 싶을 때 정중하게 묻는 표현이에요."
+    },
+    {
+      "id": "en-20261202-2",
+      "text": "Let me see if a room is ready.",
+      "translation": "준비된 방이 있는지 확인해 드릴게요.",
+      "situation": "직원이 방 상황을 확인할 때",
+      "words": [
+        {
+          "word": "see",
+          "pos": "동사",
+          "meaning": "확인하다, 알아보다",
+          "ipa": "siː"
+        },
+        {
+          "word": "ready",
+          "pos": "형용사",
+          "meaning": "준비된",
+          "ipa": "ˈrɛdi"
+        }
+      ],
+      "tip": "'Let me see if ~'는 확인해 보겠다는 뜻으로 직원이 자주 쓰는 친절한 표현이에요."
+    },
+    {
+      "id": "en-20261202-3",
+      "text": "Could we get extra towels and pillows, please?",
+      "translation": "수건이랑 베개 좀 더 챙겨주실 수 있나요?",
+      "situation": "비품을 추가로 요청할 때",
+      "words": [
+        {
+          "word": "extra",
+          "pos": "형용사",
+          "meaning": "추가의, 여분의",
+          "ipa": "ˈɛkstrə"
+        },
+        {
+          "word": "towels",
+          "pos": "명사",
+          "meaning": "수건",
+          "ipa": "ˈtaʊəlz",
+          "lemma": "towel"
+        },
+        {
+          "word": "pillows",
+          "pos": "명사",
+          "meaning": "베개",
+          "ipa": "ˈpɪloʊz",
+          "lemma": "pillow"
+        }
+      ],
+      "tip": "'extra' 뒤에 필요한 비품 이름을 붙여 정중하게 요청할 수 있어요."
+    },
+    {
+      "id": "en-20261202-4",
+      "text": "The air conditioning isn't working properly.",
+      "translation": "에어컨이 제대로 작동하지 않아요.",
+      "situation": "객실 시설 문제를 알릴 때",
+      "words": [
+        {
+          "word": "air conditioning",
+          "pos": "명사구",
+          "meaning": "에어컨, 냉방 시설",
+          "ipa": "ˈɛr kənˌdɪʃənɪŋ",
+          "note": "일상 회화에서는 줄여서 AC라고도 많이 불러요."
+        },
+        {
+          "word": "working",
+          "pos": "동사",
+          "meaning": "작동하다",
+          "ipa": "ˈwɜːrkɪŋ",
+          "lemma": "work"
+        },
+        {
+          "word": "properly",
+          "pos": "부사",
+          "meaning": "제대로, 올바르게",
+          "ipa": "ˈprɑːpərli"
+        }
+      ],
+      "tip": "기계나 시설이 고장 났을 때는 'isn't working properly'라고 말하면 딱 좋아요."
+    },
+    {
+      "id": "en-20261202-5",
+      "text": "We'll send someone up right away to fix it.",
+      "translation": "곧바로 사람을 올려보내 고쳐 드릴게요.",
+      "situation": "직원이 해결해 주겠다고 할 때",
+      "words": [
+        {
+          "word": "send someone up",
+          "pos": "동사구",
+          "meaning": "~를 방으로 올려보내다",
+          "ipa": "sɛnd ˈsʌmwʌn ʌp"
+        },
+        {
+          "word": "right away",
+          "pos": "부사구",
+          "meaning": "곧바로, 즉시",
+          "ipa": "raɪt əˈweɪ",
+          "note": "영국 영어에서는 straight away를 자주 써요."
+        },
+        {
+          "word": "fix",
+          "pos": "동사",
+          "meaning": "고치다, 수리하다",
+          "ipa": "fɪks"
+        }
+      ],
+      "tip": "'send someone up'은 직원을 방으로 올려보낸다는 호텔 특유의 자연스러운 표현이에요."
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-02",
+  "language": "es",
+  "theme": "여행·숙소",
+  "level": "완전 초급",
+  "sentences": [
+    {
+      "id": "es-20261202-1",
+      "text": "¿Dónde está el hotel?",
+      "translation": "호텔이 어디에 있나요?",
+      "situation": "위치 묻기",
+      "words": [
+        {
+          "word": "Dónde",
+          "pos": "부사",
+          "meaning": "어디",
+          "ipa": "ˈdonde"
+        },
+        {
+          "word": "está",
+          "pos": "동사",
+          "meaning": "~에 있다",
+          "ipa": "esˈta",
+          "lemma": "estar"
+        },
+        {
+          "word": "hotel",
+          "pos": "명사",
+          "meaning": "호텔",
+          "ipa": "oˈtel"
+        }
+      ],
+      "tip": "¿Dónde está + 명사? 패턴으로 물건이나 장소의 위치를 물어볼 수 있어요.",
+      "reading": "¿돈데 에스따 엘 오뗄?"
+    },
+    {
+      "id": "es-20261202-2",
+      "text": "Tengo una reserva acá.",
+      "translation": "여기 예약이 있어요.",
+      "situation": "체크인",
+      "words": [
+        {
+          "word": "Tengo",
+          "pos": "동사",
+          "meaning": "가지다",
+          "ipa": "ˈteŋɡo",
+          "lemma": "tener"
+        },
+        {
+          "word": "reserva",
+          "pos": "명사",
+          "meaning": "예약",
+          "ipa": "reˈseɾβa"
+        },
+        {
+          "word": "acá",
+          "pos": "부사",
+          "meaning": "여기",
+          "ipa": "aˈka",
+          "note": "아르헨티나에서 주로 쓰는 표현 (스페인: aquí)"
+        }
+      ],
+      "tip": "Tengo + 명사 패턴으로 내가 가진 것을 말할 수 있어요.",
+      "reading": "뗀고 우나 레세르바 아까."
+    },
+    {
+      "id": "es-20261202-3",
+      "text": "¿Tenés una habitación doble?",
+      "translation": "더블룸이 있나요?",
+      "situation": "객실 문의",
+      "words": [
+        {
+          "word": "Tenés",
+          "pos": "동사",
+          "meaning": "가지다",
+          "ipa": "teˈnes",
+          "lemma": "tener",
+          "note": "vos 현재형 (tú tienes → vos tenés)"
+        },
+        {
+          "word": "habitación",
+          "pos": "명사",
+          "meaning": "방, 객실",
+          "ipa": "aβitaˈsjon"
+        },
+        {
+          "word": "doble",
+          "pos": "형용사",
+          "meaning": "더블의, 2인의",
+          "ipa": "ˈdoβle"
+        }
+      ],
+      "tip": "¿Tenés + 명사? 패턴으로 상대방에게 무엇이 있는지 물어볼 수 있어요.",
+      "reading": "¿떼네스 우나 아비따시온 도블레?"
+    },
+    {
+      "id": "es-20261202-4",
+      "text": "Voy a pagar con tarjeta.",
+      "translation": "카드로 결제할게요.",
+      "situation": "결제하기",
+      "words": [
+        {
+          "word": "Voy",
+          "pos": "동사",
+          "meaning": "가다",
+          "ipa": "boi",
+          "lemma": "ir"
+        },
+        {
+          "word": "pagar",
+          "pos": "동사",
+          "meaning": "지불하다",
+          "ipa": "paˈɣaɾ"
+        },
+        {
+          "word": "tarjeta",
+          "pos": "명사",
+          "meaning": "카드",
+          "ipa": "taɾˈxeta"
+        }
+      ],
+      "tip": "Voy a + 동사원형 패턴으로 앞으로 할 일을 말할 수 있어요.",
+      "reading": "보이 아 빠가르 꼰 따르헤따."
+    },
+    {
+      "id": "es-20261202-5",
+      "text": "Muchas gracias por todo.",
+      "translation": "모든 것에 대해 정말 감사합니다.",
+      "situation": "감사 인사",
+      "words": [
+        {
+          "word": "Muchas",
+          "pos": "형용사",
+          "meaning": "많은",
+          "ipa": "ˈmutʃas",
+          "lemma": "mucho"
+        },
+        {
+          "word": "gracias",
+          "pos": "명사",
+          "meaning": "감사",
+          "ipa": "ˈɡɾasjas",
+          "lemma": "gracia"
+        },
+        {
+          "word": "todo",
+          "pos": "대명사",
+          "meaning": "모든 것",
+          "ipa": "ˈtoðo"
+        }
+      ],
+      "tip": "Muchas gracias por + 명사 패턴으로 고마운 이유를 구체적으로 말할 수 있어요.",
+      "reading": "무차스 그라시아스 뽀르 또도."
+    }
+  ]
+}
