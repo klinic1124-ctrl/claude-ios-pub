@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-03",
+  "language": "en",
+  "theme": "날씨·계절",
+  "level": "초급~중급",
+  "sentences": [
+    {
+      "id": "en-20261203-1",
+      "text": "What's the weather like out there?",
+      "translation": "밖의 날씨가 어때요?",
+      "situation": "날씨 묻기",
+      "words": [
+        {
+          "word": "weather",
+          "pos": "명사",
+          "meaning": "날씨",
+          "ipa": "ˈwɛðər"
+        }
+      ],
+      "tip": "외출하기 전에 날씨를 물어볼 때 자주 쓰는 표현입니다."
+    },
+    {
+      "id": "en-20261203-2",
+      "text": "It's freezing outside, bundle up!",
+      "translation": "밖이 꽁꽁 얼어붙을 정도로 추워, 단단히 껴입어!",
+      "situation": "날씨 경고하기",
+      "words": [
+        {
+          "word": "freezing",
+          "pos": "형용사",
+          "meaning": "매우 추운",
+          "ipa": "ˈfriːzɪŋ",
+          "lemma": "freeze"
+        },
+        {
+          "word": "bundle up",
+          "pos": "동사구",
+          "meaning": "옷을 따뜻하게 껴입다",
+          "ipa": "ˈbʌndəl ʌp"
+        }
+      ],
+      "tip": "날씨가 아주 추울 때 옷을 따뜻하게 입으라고 당부하는 표현입니다."
+    },
+    {
+      "id": "en-20261203-3",
+      "text": "The forecast said it might rain later.",
+      "translation": "일기예보에서 이따가 비가 올 수도 있다고 했어.",
+      "situation": "예보 전달하기",
+      "words": [
+        {
+          "word": "forecast",
+          "pos": "명사",
+          "meaning": "예보",
+          "ipa": "ˈfɔːrkæst",
+          "note": "영국식 발음은 /ˈfɔːkɑːst/에 가까워요."
+        }
+      ],
+      "tip": "날씨 예보 내용을 다른 사람에게 전할 때 씁니다."
+    },
+    {
+      "id": "en-20261203-4",
+      "text": "I'm so glad the weather finally cooled down.",
+      "translation": "날씨가 드디어 선선해져서 정말 다행이야.",
+      "situation": "날씨 반응하기",
+      "words": [
+        {
+          "word": "cooled down",
+          "pos": "동사구",
+          "meaning": "선선해지다, 가라앉다",
+          "ipa": "kuːld daʊn",
+          "lemma": "cool down"
+        }
+      ],
+      "tip": "더위나 추위가 한풀 꺾였을 때 안도감을 표현하는 말입니다."
+    },
+    {
+      "id": "en-20261203-5",
+      "text": "Fall is definitely my favorite season.",
+      "translation": "가을은 확실히 내가 제일 좋아하는 계절이야.",
+      "situation": "계절 이야기하기",
+      "words": [
+        {
+          "word": "Fall",
+          "pos": "명사",
+          "meaning": "가을",
+          "ipa": "fɔːl",
+          "note": "영국에서는 주로 autumn이라고 해요."
+        },
+        {
+          "word": "season",
+          "pos": "명사",
+          "meaning": "계절",
+          "ipa": "ˈsiːzən"
+        }
+      ],
+      "tip": "가장 좋아하는 계절을 이야기할 때 사용하세요."
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-03",
+  "language": "es",
+  "theme": "날씨·계절",
+  "level": "완전 초급",
+  "sentences": [
+    {
+      "id": "es-20261203-1",
+      "text": "Che, ¿cómo está el clima hoy?",
+      "translation": "이봐, 오늘 날씨 어때?",
+      "situation": "날씨 물어보기",
+      "words": [
+        {
+          "word": "Che",
+          "pos": "감탄사",
+          "meaning": "이봐, 저기",
+          "ipa": "tʃe",
+          "note": "아르헨티나에서 상대방을 부를 때 쓰는 친근한 표현"
+        },
+        {
+          "word": "clima",
+          "pos": "명사",
+          "meaning": "날씨, 기후",
+          "ipa": "ˈklima"
+        },
+        {
+          "word": "hoy",
+          "pos": "부사",
+          "meaning": "오늘",
+          "ipa": "oj"
+        }
+      ],
+      "tip": "¿cómo está + 명사? = ~은 어때요? 날씨나 상태를 물을 때 자주 써요.",
+      "reading": "체, ¿꼬모 에스따 엘 끌리마 오이?"
+    },
+    {
+      "id": "es-20261203-2",
+      "text": "Hace mucho frío ahora.",
+      "translation": "지금 날씨가 아주 추워요.",
+      "situation": "날씨 설명하기",
+      "words": [
+        {
+          "word": "Hace",
+          "pos": "동사",
+          "meaning": "날씨가 ~하다",
+          "ipa": "ˈase",
+          "lemma": "hacer",
+          "note": "여기서는 날씨를 나타낼 때 쓰는 비인칭 동사예요"
+        },
+        {
+          "word": "frío",
+          "pos": "명사",
+          "meaning": "추위",
+          "ipa": "ˈfɾio"
+        },
+        {
+          "word": "ahora",
+          "pos": "부사",
+          "meaning": "지금",
+          "ipa": "aˈoɾa"
+        }
+      ],
+      "tip": "Hace + 날씨 표현 = 날씨가 ~해요. Hace frío(추워요), Hace calor(더워요)처럼 써요.",
+      "reading": "아세 무초 프리오 아오라."
+    },
+    {
+      "id": "es-20261203-3",
+      "text": "Mañana va a hacer sol.",
+      "translation": "내일은 해가 뜰 거예요.",
+      "situation": "내일 날씨 말하기",
+      "words": [
+        {
+          "word": "Mañana",
+          "pos": "부사",
+          "meaning": "내일",
+          "ipa": "maˈɲana"
+        },
+        {
+          "word": "hacer",
+          "pos": "동사",
+          "meaning": "하다",
+          "ipa": "aˈseɾ"
+        },
+        {
+          "word": "sol",
+          "pos": "명사",
+          "meaning": "태양, 햇빛",
+          "ipa": "sol"
+        }
+      ],
+      "tip": "va a + 동사원형 = ~할 거예요. 미래의 날씨나 계획을 말할 때 써요.",
+      "reading": "마냐나 바 아 아세르 솔."
+    },
+    {
+      "id": "es-20261203-4",
+      "text": "Me gusta la primavera.",
+      "translation": "나는 봄이 좋아요.",
+      "situation": "좋아하는 계절 말하기",
+      "words": [
+        {
+          "word": "gusta",
+          "pos": "동사",
+          "meaning": "마음에 들다",
+          "ipa": "ˈɣusta",
+          "lemma": "gustar"
+        },
+        {
+          "word": "primavera",
+          "pos": "명사",
+          "meaning": "봄",
+          "ipa": "pɾimaˈβeɾa"
+        }
+      ],
+      "tip": "Me gusta + 명사 = ~을 좋아해요. 음식, 계절, 물건 등 다 쓸 수 있어요.",
+      "reading": "메 구스따 라 쁘리마베라."
+    },
+    {
+      "id": "es-20261203-5",
+      "text": "Odio los días de lluvia.",
+      "translation": "나는 비 오는 날이 싫어요.",
+      "situation": "싫어하는 날씨 말하기",
+      "words": [
+        {
+          "word": "Odio",
+          "pos": "동사",
+          "meaning": "질색하다, 싫어하다",
+          "ipa": "ˈoðjo",
+          "lemma": "odiar"
+        },
+        {
+          "word": "días",
+          "pos": "명사",
+          "meaning": "날들, 낮",
+          "ipa": "ˈdias",
+          "lemma": "día"
+        },
+        {
+          "word": "lluvia",
+          "pos": "명사",
+          "meaning": "비",
+          "ipa": "ˈʃuβja"
+        }
+      ],
+      "tip": "Odio + 명사 = ~을 아주 싫어해요. 강한 불만을 나타낼 때 써요.",
+      "reading": "오디오 로스 디아스 데 슈비아."
+    }
+  ]
+}
