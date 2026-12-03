@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-04",
+  "language": "es",
+  "theme": "직장·업무",
+  "level": "완전 초급",
+  "sentences": [
+    {
+      "id": "es-20261204-1",
+      "text": "Che, ¿tenés la computadora lista?",
+      "translation": "저기, 컴퓨터 준비됐어?",
+      "situation": "업무 준비 묻기",
+      "words": [
+        {
+          "word": "tenés",
+          "pos": "동사",
+          "meaning": "가지고 있다",
+          "ipa": "teˈnes",
+          "lemma": "tener",
+          "note": "vos 현재형 (tú tienes → vos tenés)"
+        },
+        {
+          "word": "computadora",
+          "pos": "명사",
+          "meaning": "컴퓨터",
+          "ipa": "komputaˈdoɾa",
+          "note": "스페인: ordenador"
+        },
+        {
+          "word": "lista",
+          "pos": "형용사",
+          "meaning": "준비된",
+          "ipa": "ˈlista"
+        }
+      ],
+      "tip": "'¿Tenés + 명사?' 형태를 쓰면 '~을 가지고 있니?'라고 물어볼 수 있어요.",
+      "reading": "체, ¿떼네스 라 꼼뿌따도라 리스따?"
+    },
+    {
+      "id": "es-20261204-2",
+      "text": "Necesito enviar este correo ahora.",
+      "translation": "이 메일을 지금 보내야 해요.",
+      "situation": "업무 처리 요청",
+      "words": [
+        {
+          "word": "Necesito",
+          "pos": "동사",
+          "meaning": "필요하다",
+          "ipa": "neseˈsito",
+          "lemma": "necesitar"
+        },
+        {
+          "word": "enviar",
+          "pos": "동사",
+          "meaning": "보내다",
+          "ipa": "emˈbjaɾ"
+        },
+        {
+          "word": "correo",
+          "pos": "명사",
+          "meaning": "메일, 편지",
+          "ipa": "koˈre.o"
+        }
+      ],
+      "tip": "'Necesito + 동사원형'은 '~할 필요가 있다, ~해야 한다'라는 뜻이에요.",
+      "reading": "네세시또 엔비아르 에스떼 꼬레오 아오라."
+    },
+    {
+      "id": "es-20261204-3",
+      "text": "Voy a imprimir los documentos.",
+      "translation": "서류들을 인쇄할 거예요.",
+      "situation": "서류 인쇄하기",
+      "words": [
+        {
+          "word": "Voy",
+          "pos": "동사",
+          "meaning": "가다",
+          "ipa": "boi",
+          "lemma": "ir",
+          "note": "ir 동사의 1인칭 단수 현재형"
+        },
+        {
+          "word": "imprimir",
+          "pos": "동사",
+          "meaning": "인쇄하다",
+          "ipa": "impriˈmiɾ"
+        },
+        {
+          "word": "documentos",
+          "pos": "명사",
+          "meaning": "서류, 문서",
+          "ipa": "dokuˈmentos",
+          "lemma": "documento"
+        }
+      ],
+      "tip": "'Voy a + 동사원형'은 가까운 미래를 나타내며 '~할 것이다'라는 뜻이에요.",
+      "reading": "보이 아 임쁘리미르 로스 도꾸멘또스."
+    },
+    {
+      "id": "es-20261204-4",
+      "text": "Podés usar la sala de juntas.",
+      "translation": "회의실을 사용해도 돼요.",
+      "situation": "장소 안내하기",
+      "words": [
+        {
+          "word": "Podés",
+          "pos": "동사",
+          "meaning": "~할 수 있다",
+          "ipa": "poˈdes",
+          "lemma": "poder",
+          "note": "vos 현재형 (tú puedes → vos podés)"
+        },
+        {
+          "word": "usar",
+          "pos": "동사",
+          "meaning": "사용하다",
+          "ipa": "uˈsaɾ"
+        },
+        {
+          "word": "juntas",
+          "pos": "명사",
+          "meaning": "회의, 모임",
+          "ipa": "ˈxuntas",
+          "lemma": "junta",
+          "note": "sala de juntas (회의실)"
+        }
+      ],
+      "tip": "'Podés + 동사원형'을 쓰면 '~할 수 있다'라는 허가나 능력을 표현할 수 있어요.",
+      "reading": "뽀데스 우사르 라 살라 데 훈따스."
+    },
+    {
+      "id": "es-20261204-5",
+      "text": "Dale, muchas gracias por todo.",
+      "translation": "알겠어요, 모두 정말 고마워요.",
+      "situation": "감사 인사하기",
+      "words": [
+        {
+          "word": "Dale",
+          "pos": "감탄사",
+          "meaning": "그래, 좋아",
+          "ipa": "ˈdale",
+          "lemma": "dar",
+          "note": "아르헨티나 구어 표현"
+        },
+        {
+          "word": "muchas",
+          "pos": "형용사",
+          "meaning": "많은",
+          "ipa": "ˈmutʃas",
+          "lemma": "mucho"
+        },
+        {
+          "word": "gracias",
+          "pos": "명사",
+          "meaning": "감사",
+          "ipa": "ˈɡrasjas",
+          "lemma": "gracia"
+        }
+      ],
+      "tip": "아르헨티나에서 자주 쓰는 'Dale'은 상대방의 말에 동의할 때 '그래, 좋아'라는 뜻으로 써요.",
+      "reading": "달레, 무차스 그라시아스 뽀르 또도."
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-04",
+  "language": "en",
+  "theme": "직장·업무",
+  "level": "초급~중급",
+  "sentences": [
+    {
+      "id": "en-20261204-1",
+      "text": "Let's touch base on this project tomorrow morning.",
+      "translation": "내일 아침에 이 프로젝트에 대해 간단히 이야기해 봐요.",
+      "situation": "업무 논의 제안하기",
+      "words": [
+        {
+          "word": "touch base",
+          "pos": "동사구",
+          "meaning": "연락하다, 이야기 나누다",
+          "ipa": "tʌtʃ beɪs",
+          "note": "야구에서 유래된 표현으로 비즈니스에서 매우 자주 쓰여요."
+        },
+        {
+          "word": "project",
+          "pos": "명사",
+          "meaning": "프로젝트, 과제",
+          "ipa": "ˈprɑːdʒɛkt",
+          "note": "영국식 발음은 ˈprɒdʒɛkt 에 가까워요."
+        }
+      ],
+      "tip": "touch base는 짧게 안부를 묻거나 업무 진행 상황을 확인할 때 자주 쓰는 표현입니다."
+    },
+    {
+      "id": "en-20261204-2",
+      "text": "I'm swamped with paperwork right now.",
+      "translation": "지금 서류 작업 때문에 눈코 뜰 새 없이 바빠요.",
+      "situation": "현재 바쁜 상황 설명하기",
+      "words": [
+        {
+          "word": "swamped",
+          "pos": "형용사",
+          "meaning": "일이 벅찬, 눈코 뜰 새 없이 바쁜",
+          "ipa": "swɑːmpt",
+          "lemma": "swamp",
+          "note": "일상과 업무에서 모두 쓰기 좋은 표현이에요."
+        },
+        {
+          "word": "paperwork",
+          "pos": "명사",
+          "meaning": "서류 작업, 문서 업무",
+          "ipa": "ˈpeɪpərwɜːrk"
+        }
+      ],
+      "tip": "swamped는 일이 너무 많아 ‹물에 잠긴(엄청 바쁜)› 상태를 뜻해요."
+    },
+    {
+      "id": "en-20261204-3",
+      "text": "Could you CC me on that email?",
+      "translation": "그 이메일 보낼 때 저도 참조(CC)에 넣어 주시겠어요?",
+      "situation": "이메일 참조 요청하기",
+      "words": [
+        {
+          "word": "CC",
+          "pos": "동사",
+          "meaning": "참조에 넣다",
+          "ipa": "siː ˈsiː",
+          "note": "Carbon Copy의 약자에서 유래된 동사입니다."
+        },
+        {
+          "word": "email",
+          "pos": "명사",
+          "meaning": "이메일",
+          "ipa": "ˈiːmeɪl"
+        }
+      ],
+      "tip": "직장인들이 사내 메일에서 가장 흔하게 쓰는 표현 중 하나입니다."
+    },
+    {
+      "id": "en-20261204-4",
+      "text": "I'll keep you posted as soon as I know more.",
+      "translation": "자세한 내용이 나오는 대로 계속 알려 드릴게요.",
+      "situation": "진행 상황 공유 약속하기",
+      "words": [
+        {
+          "word": "keep you posted",
+          "pos": "동사구",
+          "meaning": "계속 소식을 알려 주다",
+          "ipa": "kiːp juː ˈpoʊstɪd",
+          "lemma": "keep posted",
+          "note": "비즈니스와 일상 모두에서 정말 자주 쓰여요."
+        },
+        {
+          "word": "as soon as",
+          "pos": "접속사구",
+          "meaning": "~하자마자",
+          "ipa": "æz suːn æz"
+        }
+      ],
+      "tip": "keep someone posted는 상대방에게 최신 소식을 계속 업데이트해 준다는 뜻이에요."
+    },
+    {
+      "id": "en-20261204-5",
+      "text": "Let's call it a day and pick this up tomorrow.",
+      "translation": "오늘은 여기까지 하고 이건 내일에 이어서 합시다.",
+      "situation": "업무 마무리하기",
+      "words": [
+        {
+          "word": "call it a day",
+          "pos": "동사구",
+          "meaning": "오늘 일을 마치다",
+          "ipa": "kɔːl ɪt ə deɪ",
+          "note": "퇴근 시간이나 작업 종료 시점에 자주 쓰여요."
+        },
+        {
+          "word": "pick this up",
+          "pos": "동사구",
+          "meaning": "다시 시작하다, 이어서 하다",
+          "ipa": "pɪk ðɪs ʌp",
+          "lemma": "pick up",
+          "note": "중단했던 일을 다시 이어나갈 때 씁니다."
+        }
+      ],
+      "tip": "call it a day는 ‹오늘 일을 그만 마치다›라는 뜻의 대표적인 관용구예요."
+    }
+  ]
+}
