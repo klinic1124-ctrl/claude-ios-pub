@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-05",
+  "language": "en",
+  "theme": "취미·여가",
+  "level": "초급~중급",
+  "sentences": [
+    {
+      "id": "en-20261205-1",
+      "text": "I recently started taking tennis lessons on weekends.",
+      "translation": "주말에 테니스 레슨 받기 시작했어.",
+      "situation": "새로운 취미를 말할 때",
+      "words": [
+        {
+          "word": "recently",
+          "pos": "부사",
+          "meaning": "최근에",
+          "ipa": "ˈrisəntli"
+        },
+        {
+          "word": "taking",
+          "pos": "동사",
+          "meaning": "(수업 등을) 받다",
+          "ipa": "ˈteɪkɪŋ",
+          "lemma": "take"
+        },
+        {
+          "word": "lessons",
+          "pos": "명사",
+          "meaning": "레슨, 강습",
+          "ipa": "ˈlɛsənz",
+          "lemma": "lesson"
+        }
+      ],
+      "tip": "'take lessons'는 강습이나 수업을 받다는 자연스러운 표현이에요."
+    },
+    {
+      "id": "en-20261205-2",
+      "text": "How are you liking it so far?",
+      "translation": "지금까지는 어때? 마음에 들어?",
+      "situation": "새 취미의 소감을 물을 때",
+      "words": [
+        {
+          "word": "liking",
+          "pos": "동사",
+          "meaning": "마음에 들어 하다",
+          "ipa": "ˈlaɪkɪŋ",
+          "lemma": "like"
+        },
+        {
+          "word": "so far",
+          "pos": "부사구",
+          "meaning": "지금까지는, 여태까지는",
+          "ipa": "ˌsoʊ ˈfɑr"
+        }
+      ],
+      "tip": "무언가를 시작한 지 얼마 안 된 사람에게 반응이나 만족도를 물을 때 자주 써요."
+    },
+    {
+      "id": "en-20261205-3",
+      "text": "It's tough, but it's a great stress reliever.",
+      "translation": "힘들긴 한데, 스트레스 푸는 데 정말 최고야.",
+      "situation": "취미의 장점을 설명할 때",
+      "words": [
+        {
+          "word": "tough",
+          "pos": "형용사",
+          "meaning": "힘든, 벅찬",
+          "ipa": "tʌf"
+        },
+        {
+          "word": "stress reliever",
+          "pos": "명사구",
+          "meaning": "스트레스 해소책",
+          "ipa": "ˈstrɛs rɪˌlivər"
+        }
+      ],
+      "tip": "'stress reliever'는 스트레스를 날려 주는 활동이나 해소책을 뜻해요."
+    },
+    {
+      "id": "en-20261205-4",
+      "text": "I've been thinking about picking up a new hobby too.",
+      "translation": "나도 새로운 취미 하나 시작해볼까 생각 중이었어.",
+      "situation": "취미를 고민 중일 때",
+      "words": [
+        {
+          "word": "thinking",
+          "pos": "동사",
+          "meaning": "생각하다",
+          "ipa": "ˈθɪŋkɪŋ",
+          "lemma": "think"
+        },
+        {
+          "word": "picking up",
+          "pos": "동사구",
+          "meaning": "(새로운 것을) 시작하다, 익히다",
+          "ipa": "ˌpɪkɪŋ ˈʌp",
+          "lemma": "pick up"
+        },
+        {
+          "word": "hobby",
+          "pos": "명사",
+          "meaning": "취미",
+          "ipa": "ˈhɑbi"
+        }
+      ],
+      "tip": "'pick up'은 새로운 취미나 기술을 배우기 시작할 때 즐겨 쓰는 구동사예요."
+    },
+    {
+      "id": "en-20261205-5",
+      "text": "You should join me for a session sometime!",
+      "translation": "언제 나랑 같이 레슨 한번 가보자!",
+      "situation": "함께 가자고 권유할 때",
+      "words": [
+        {
+          "word": "join",
+          "pos": "동사",
+          "meaning": "함께하다, 동참하다",
+          "ipa": "dʒɔɪn"
+        },
+        {
+          "word": "session",
+          "pos": "명사",
+          "meaning": "(활동·수업의) 회차, 시간",
+          "ipa": "ˈsɛʃən"
+        },
+        {
+          "word": "sometime",
+          "pos": "부사",
+          "meaning": "언젠가, 조만간",
+          "ipa": "ˈsʌmˌtaɪm"
+        }
+      ],
+      "tip": "운동이나 레슨의 1회분 단위를 가리켜 'session'이라고 표현해요."
+    }
+  ]
+}

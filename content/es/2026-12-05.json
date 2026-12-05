@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-05",
+  "language": "es",
+  "theme": "취미·여가",
+  "level": "완전 초급",
+  "sentences": [
+    {
+      "id": "es-20261205-1",
+      "text": "¿Qué te gusta hacer?",
+      "translation": "뭐 하는 거 좋아해요?",
+      "situation": "취미를 물어볼 때",
+      "words": [
+        {
+          "word": "gusta",
+          "pos": "verb",
+          "meaning": "마음에 들다·좋아하다",
+          "ipa": "ˈɡusta",
+          "lemma": "gustar"
+        },
+        {
+          "word": "hacer",
+          "pos": "verb",
+          "meaning": "하다",
+          "ipa": "aˈseɾ"
+        }
+      ],
+      "tip": "¿Qué te gusta + 동사원형?은 '무엇을 하는 것을 좋아해요?'라는 뜻으로, 취미를 물을 때 가장 기본이 되는 표현이에요.",
+      "reading": "¿께 떼 구스따 아세르?"
+    },
+    {
+      "id": "es-20261205-2",
+      "text": "Me gusta escuchar música.",
+      "translation": "저는 음악 듣는 걸 좋아해요.",
+      "situation": "좋아하는 취미를 말할 때",
+      "words": [
+        {
+          "word": "escuchar",
+          "pos": "verb",
+          "meaning": "듣다",
+          "ipa": "eskuˈtʃaɾ"
+        },
+        {
+          "word": "música",
+          "pos": "noun",
+          "meaning": "음악",
+          "ipa": "ˈmusika"
+        }
+      ],
+      "tip": "Me gusta + 동사원형은 '~하는 것을 좋아해요'라는 기본 패턴으로, 뒤에 원하는 동작을 넣어 활용할 수 있어요.",
+      "reading": "메 구스따 에스꾸차르 무시까."
+    },
+    {
+      "id": "es-20261205-3",
+      "text": "¿Vos tocás la guitarra?",
+      "translation": "너 기타 쳐?",
+      "situation": "악기 연주 여부를 물을 때",
+      "words": [
+        {
+          "word": "Vos",
+          "pos": "pronoun",
+          "meaning": "너",
+          "ipa": "bos",
+          "note": "아르헨티나의 2인칭 대명사 (tú 대신 사용)"
+        },
+        {
+          "word": "tocás",
+          "pos": "verb",
+          "meaning": "연주하다·치다",
+          "ipa": "toˈkas",
+          "lemma": "tocar",
+          "note": "vos 현재형 (tú tocas → vos tocás)"
+        },
+        {
+          "word": "guitarra",
+          "pos": "noun",
+          "meaning": "기타",
+          "ipa": "ɡiˈtara"
+        }
+      ],
+      "tip": "¿Vos + 동사? 형태로 상대방에게 취미를 물을 수 있어요. 아르헨티나에서는 동사 끝음절에 강세를 두어 말해요.",
+      "reading": "¿보스 또까스 라 기따라?"
+    },
+    {
+      "id": "es-20261205-4",
+      "text": "No, pero quiero aprender.",
+      "translation": "아니요, 하지만 배우고 싶어요.",
+      "situation": "배우고 싶다고 답할 때",
+      "words": [
+        {
+          "word": "pero",
+          "pos": "conjunction",
+          "meaning": "하지만·그런데",
+          "ipa": "ˈpeɾo"
+        },
+        {
+          "word": "quiero",
+          "pos": "verb",
+          "meaning": "원하다·~하고 싶다",
+          "ipa": "ˈkjeɾo",
+          "lemma": "querer"
+        },
+        {
+          "word": "aprender",
+          "pos": "verb",
+          "meaning": "배우다",
+          "ipa": "apɾenˈdeɾ"
+        }
+      ],
+      "tip": "Quiero + 동사원형은 '~하고 싶어요'라는 패턴으로, 새로운 취미나 활동을 배우고 싶을 때 자주 써요.",
+      "reading": "노, 뻬로 끼에로 아쁘렌데르."
+    },
+    {
+      "id": "es-20261205-5",
+      "text": "Dale, vamos a practicar.",
+      "translation": "좋아, 우리 같이 연습하자.",
+      "situation": "함께 연습하자고 제안할 때",
+      "words": [
+        {
+          "word": "Dale",
+          "pos": "interjection",
+          "meaning": "좋아·그래",
+          "ipa": "ˈdale",
+          "note": "아르헨티나에서 상대방 말에 동의할 때 자주 쓰는 감탄사"
+        },
+        {
+          "word": "vamos",
+          "pos": "verb",
+          "meaning": "우리 가자·우리 ~하자",
+          "ipa": "ˈbamos",
+          "lemma": "ir"
+        },
+        {
+          "word": "practicar",
+          "pos": "verb",
+          "meaning": "연습하다",
+          "ipa": "pɾaktiˈkaɾ"
+        }
+      ],
+      "tip": "Vamos a + 동사원형은 '우리 ~하자'라는 뜻으로, 상대방에게 함께 무언가를 하자고 제안할 때 유용해요.",
+      "reading": "달레, 바모스 아 쁘라끄띠까르."
+    }
+  ]
+}
