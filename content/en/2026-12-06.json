@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-06",
+  "language": "en",
+  "theme": "건강·병원",
+  "level": "초급~중급",
+  "sentences": [
+    {
+      "id": "en-20261206-1",
+      "text": "What brings you in today?",
+      "translation": "오늘 어떤 일로 오셨나요?",
+      "situation": "의사가 증상을 물을 때",
+      "words": [
+        {
+          "word": "brings you in",
+          "pos": "phr v",
+          "meaning": "~를 오게 하다, 방문하게 만들다",
+          "ipa": "brɪŋz ju ɪn",
+          "lemma": "bring someone in"
+        }
+      ],
+      "tip": "의사나 간호사가 환자에게 어디가 불편해서 방문했는지 물어볼 때 가장 기본적으로 쓰는 질문이에요."
+    },
+    {
+      "id": "en-20261206-2",
+      "text": "I've had a splitting headache since yesterday.",
+      "translation": "어제부터 머리가 깨질 듯이 아파요.",
+      "situation": "두통 증상을 설명할 때",
+      "words": [
+        {
+          "word": "splitting",
+          "pos": "adj",
+          "meaning": "쪼개질 듯한, 극심한",
+          "ipa": "ˈsplɪtɪŋ"
+        },
+        {
+          "word": "headache",
+          "pos": "n",
+          "meaning": "두통",
+          "ipa": "ˈhɛdeɪk"
+        }
+      ],
+      "tip": "'splitting headache'는 머리가 쪼개질 듯이 심한 두통을 묘사할 때 자주 써요."
+    },
+    {
+      "id": "en-20261206-3",
+      "text": "Are you taking any medications right now?",
+      "translation": "지금 복용하고 계신 약이 있으신가요?",
+      "situation": "복용 중인 약을 물을 때",
+      "words": [
+        {
+          "word": "medications",
+          "pos": "n",
+          "meaning": "약, 약물",
+          "ipa": "ˌmɛdəˈkeɪʃənz",
+          "lemma": "medication",
+          "note": "영국 영어에서는 흔히 medicines를 더 자주 써요."
+        }
+      ],
+      "tip": "병원 진료 시 다른 약물과의 상호작용을 확인하기 위해 의사나 간호사가 자주 묻는 질문이에요."
+    },
+    {
+      "id": "en-20261206-4",
+      "text": "Just over-the-counter pain relievers, but they didn't help.",
+      "translation": "처방전 없는 진통제만 좀 먹었는데, 효과가 없었어요.",
+      "situation": "복용 약에 대해 답할 때",
+      "words": [
+        {
+          "word": "over-the-counter",
+          "pos": "adj",
+          "meaning": "처방전 없이 살 수 있는 (일반의약품의)",
+          "ipa": "ˌoʊvərðəˈkaʊntər",
+          "note": "줄여서 OTC라고도 불러요."
+        },
+        {
+          "word": "pain relievers",
+          "pos": "n",
+          "meaning": "진통제",
+          "ipa": "peɪn rɪˈlivərz",
+          "lemma": "pain reliever",
+          "note": "영국 영어에서는 주로 painkillers라고 해요."
+        }
+      ],
+      "tip": "'over-the-counter'는 처방전 없이 약국에서 바로 구입할 수 있는 일반의약품을 뜻해요."
+    },
+    {
+      "id": "en-20261206-5",
+      "text": "Let's run a few blood tests just to be safe.",
+      "translation": "만약을 대비해서 혈액 검사를 몇 가지 해봅시다.",
+      "situation": "의사가 검사를 권할 때",
+      "words": [
+        {
+          "word": "run",
+          "pos": "v",
+          "meaning": "(검사 등을) 진행하다, 실시하다",
+          "ipa": "rʌn"
+        },
+        {
+          "word": "blood tests",
+          "pos": "n",
+          "meaning": "혈액 검사, 피검사",
+          "ipa": "blʌd tɛsts",
+          "lemma": "blood test"
+        },
+        {
+          "word": "just to be safe",
+          "pos": "idiom",
+          "meaning": "만약을 위해, 확실히 하기 위해",
+          "ipa": "ʤʌst tu bi seɪf"
+        }
+      ],
+      "tip": "'just to be safe'는 '혹시 모르니', '만약을 위해'라는 뜻으로 일상에서도 자주 쓰는 표현이에요."
+    }
+  ]
+}

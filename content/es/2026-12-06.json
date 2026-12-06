@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-06",
+  "language": "es",
+  "theme": "건강·병원",
+  "level": "완전 초급",
+  "sentences": [
+    {
+      "id": "es-20261206-1",
+      "text": "Hoy me siento muy mal.",
+      "translation": "오늘 몸이 너무 안 좋아요.",
+      "situation": "몸 상태 말할 때",
+      "words": [
+        {
+          "word": "Hoy",
+          "pos": "부사",
+          "meaning": "오늘",
+          "ipa": "oi"
+        },
+        {
+          "word": "siento",
+          "pos": "동사",
+          "meaning": "느끼다 (몸 상태가 ~하다)",
+          "ipa": "ˈsjento",
+          "lemma": "sentir",
+          "note": "재귀동사 sentirse의 1인칭 현재형"
+        },
+        {
+          "word": "mal",
+          "pos": "부사",
+          "meaning": "안 좋게, 아프게",
+          "ipa": "mal"
+        }
+      ],
+      "tip": "'Me siento + 부사'는 '몸 상태가 ~해요'라는 표현이에요. 'Me siento bien(좋아요)', 'Me siento mal(안 좋아요)'처럼 써요.",
+      "reading": "오이 메 시엔또 무이 말."
+    },
+    {
+      "id": "es-20261206-2",
+      "text": "Me duele mucho la cabeza.",
+      "translation": "머리가 너무 아파요.",
+      "situation": "통증 부위 설명할 때",
+      "words": [
+        {
+          "word": "duele",
+          "pos": "동사",
+          "meaning": "아프다",
+          "ipa": "ˈdwele",
+          "lemma": "doler",
+          "note": "doler 동사의 3인칭 단수 현재형"
+        },
+        {
+          "word": "mucho",
+          "pos": "부사",
+          "meaning": "많이, 몹시",
+          "ipa": "ˈmutʃo"
+        },
+        {
+          "word": "cabeza",
+          "pos": "명사",
+          "meaning": "머리",
+          "ipa": "kaˈβesa",
+          "note": "아르헨티나에서는 z를 [s]로 발음해요"
+        }
+      ],
+      "tip": "'Me duele + 신체 부위'는 '~가 아파요'라는 필수 패턴이에요. 'Me duele la panza(배가 아파요)'처럼 바꿀 수 있어요.",
+      "reading": "메 두엘레 무초 라 까베사."
+    },
+    {
+      "id": "es-20261206-3",
+      "text": "¿Tenés un remedio para esto?",
+      "translation": "이 증상에 듣는 약 있나요?",
+      "situation": "약국에서 약 찾을 때",
+      "words": [
+        {
+          "word": "Tenés",
+          "pos": "동사",
+          "meaning": "가지고 있다",
+          "ipa": "teˈnes",
+          "lemma": "tener",
+          "note": "vos 현재형 (tú tienes → vos tenés)"
+        },
+        {
+          "word": "remedio",
+          "pos": "명사",
+          "meaning": "약, 치료제",
+          "ipa": "reˈmeðjo",
+          "note": "아르헨티나를 비롯한 남미에서 약을 흔히 remedio라고 불러요"
+        },
+        {
+          "word": "esto",
+          "pos": "대명사",
+          "meaning": "이것",
+          "ipa": "ˈesto"
+        }
+      ],
+      "tip": "'¿Tenés + 명사?'는 아르헨티나에서 '~있어요?'라고 물을 때 쓰는 가장 기본적인 질문 패턴이에요.",
+      "reading": "¿떼네스 운 레메디오 빠라 에스또?"
+    },
+    {
+      "id": "es-20261206-4",
+      "text": "Podés tomar esta pastilla.",
+      "translation": "이 알약을 드시면 돼요.",
+      "situation": "복용 안내받을 때",
+      "words": [
+        {
+          "word": "Podés",
+          "pos": "동사",
+          "meaning": "할 수 있다",
+          "ipa": "poˈðes",
+          "lemma": "poder",
+          "note": "vos 현재형 (tú puedes → vos podés)"
+        },
+        {
+          "word": "tomar",
+          "pos": "동사",
+          "meaning": "먹다, 복용하다",
+          "ipa": "toˈmaɾ",
+          "note": "약이나 음료를 먹을 때 주로 쓰는 동사예요"
+        },
+        {
+          "word": "pastilla",
+          "pos": "명사",
+          "meaning": "알약",
+          "ipa": "pasˈtiʃa",
+          "note": "아르헨티나에서는 ll을 [ʃ](쉬)로 발음해요"
+        }
+      ],
+      "tip": "'Podés + 동사원형'은 '~해도 돼요', '~하면 돼요'라고 부드럽게 권유하거나 안내할 때 써요.",
+      "reading": "뽀데스 또마르 에스따 빠스띠샤."
+    },
+    {
+      "id": "es-20261206-5",
+      "text": "Dale, voy a descansar hoy.",
+      "translation": "알겠어요, 오늘은 쉴게요.",
+      "situation": "대화를 마칠 때",
+      "words": [
+        {
+          "word": "Dale",
+          "pos": "감탄사",
+          "meaning": "좋아요, 알겠어요",
+          "ipa": "ˈdale",
+          "note": "아르헨티나에서 수락이나 동의를 나타내는 대표 표현"
+        },
+        {
+          "word": "voy",
+          "pos": "동사",
+          "meaning": "가다",
+          "ipa": "boi",
+          "lemma": "ir",
+          "note": "ir 동사의 1인칭 현재형 ('voy a + 동사원형'은 미래를 뜻함)"
+        },
+        {
+          "word": "descansar",
+          "pos": "동사",
+          "meaning": "쉬다, 휴식하다",
+          "ipa": "deskanˈsaɾ"
+        }
+      ],
+      "tip": "'Voy a + 동사원형'은 '~할 거예요'라는 가까운 미래 계획을 말할 때 가장 많이 쓰는 기본 표현이에요.",
+      "reading": "달레, 보이 아 데스깐사르 오이."
+    }
+  ]
+}
