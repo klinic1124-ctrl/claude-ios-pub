@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-07",
+  "language": "en",
+  "theme": "집·일상생활",
+  "level": "초급~중급",
+  "sentences": [
+    {
+      "id": "en-20261207-1",
+      "text": "I'll do the dishes if you sweep the floor.",
+      "translation": "네가 바닥을 쓸면 내가 설거지할게.",
+      "situation": "집안일 분담할 때",
+      "words": [
+        {
+          "word": "do the dishes",
+          "pos": "숙어",
+          "meaning": "설거지하다",
+          "ipa": "du ðə ˈdɪʃɪz",
+          "note": "영국 영어에서는 'do the washing-up'이라고도 해요."
+        },
+        {
+          "word": "sweep",
+          "pos": "동사",
+          "meaning": "쓸다, 비질하다",
+          "ipa": "swip"
+        }
+      ],
+      "tip": "'do the dishes'는 설거지하다를 나타내는 가장 대표적인 일상 표현이에요."
+    },
+    {
+      "id": "en-20261207-2",
+      "text": "Sounds like a deal, where's the broom?",
+      "translation": "좋아 그렇게 하자, 빗자루 어디 있어?",
+      "situation": "제안을 수락할 때",
+      "words": [
+        {
+          "word": "Sounds like a deal",
+          "pos": "숙어",
+          "meaning": "좋아, 그렇게 하자",
+          "ipa": "saʊndz laɪk ə dil",
+          "lemma": "sound like a deal"
+        },
+        {
+          "word": "broom",
+          "pos": "명사",
+          "meaning": "빗자루",
+          "ipa": "brum"
+        }
+      ],
+      "tip": "상대방의 제안이나 조건이 마음에 들 때 'Sounds like a deal'이라고 화답해요."
+    },
+    {
+      "id": "en-20261207-3",
+      "text": "I already threw in a load of laundry.",
+      "translation": "빨래는 내가 벌써 한 번 돌려 놨어.",
+      "situation": "빨래를 돌렸다고 알릴 때",
+      "words": [
+        {
+          "word": "threw in",
+          "pos": "구동사",
+          "meaning": "(세탁기 등에) 집어넣다",
+          "ipa": "θru ɪn",
+          "lemma": "throw in"
+        },
+        {
+          "word": "load of laundry",
+          "pos": "명사구",
+          "meaning": "한 번 돌릴 빨랫감",
+          "ipa": "loʊd əv ˈlɔndri",
+          "note": "영국에서는 빨래를 주로 'washing'이라고 표현해요."
+        }
+      ],
+      "tip": "세탁기에 빨랫감을 넣고 돌릴 때 'throw in a load of laundry'라고 자주 말해요."
+    },
+    {
+      "id": "en-20261207-4",
+      "text": "Can you help me fold the towels later?",
+      "translation": "나중에 수건 개는 것 좀 도와줄래?",
+      "situation": "빨래 개는 걸 부탁할 때",
+      "words": [
+        {
+          "word": "fold",
+          "pos": "동사",
+          "meaning": "(빨래 등을) 개다, 접다",
+          "ipa": "foʊld"
+        },
+        {
+          "word": "towels",
+          "pos": "명사",
+          "meaning": "수건",
+          "ipa": "ˈtaʊəlz",
+          "lemma": "towel"
+        }
+      ],
+      "tip": "빨래나 옷을 반듯하게 '개다'라고 할 때는 동사 'fold'를 써요."
+    },
+    {
+      "id": "en-20261207-5",
+      "text": "Sure thing, let's get this place spotless!",
+      "translation": "물론이지, 집을 아주 반짝반짝하게 치우자!",
+      "situation": "청소 의지를 다질 때",
+      "words": [
+        {
+          "word": "Sure thing",
+          "pos": "숙어",
+          "meaning": "물론이지, 당연하지",
+          "ipa": "ʃʊr θɪŋ"
+        },
+        {
+          "word": "spotless",
+          "pos": "형용사",
+          "meaning": "티끌 하나 없이 깨끗한",
+          "ipa": "ˈspɑtləs"
+        }
+      ],
+      "tip": "'spotless'는 먼지나 얼룩 하나 없이 완벽하게 깨끗한 상태를 뜻해요."
+    }
+  ]
+}

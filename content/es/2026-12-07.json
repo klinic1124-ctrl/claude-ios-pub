@@ -1,0 +1,164 @@
+{
+  "date": "2026-12-07",
+  "language": "es",
+  "theme": "집·일상생활",
+  "level": "완전 초급",
+  "sentences": [
+    {
+      "id": "es-20261207-1",
+      "text": "¿Podés prender la luz?",
+      "translation": "불 좀 켜줄래?",
+      "situation": "방이 어두울 때",
+      "words": [
+        {
+          "word": "Podés",
+          "pos": "동사",
+          "meaning": "너는 ~할 수 있다",
+          "ipa": "poˈðes",
+          "lemma": "poder",
+          "note": "vos 현재형 (tú puedes → vos podés)"
+        },
+        {
+          "word": "prender",
+          "pos": "동사",
+          "meaning": "(불·기계를) 켜다",
+          "ipa": "pɾenˈdeɾ",
+          "note": "스페인: encender"
+        },
+        {
+          "word": "luz",
+          "pos": "명사",
+          "meaning": "불, 빛",
+          "ipa": "lus",
+          "note": "z는 [s]로 발음해요"
+        }
+      ],
+      "tip": "'¿Podés + 동사원형?'은 '~해 줄 수 있어?'라는 뜻으로 가볍게 부탁할 때 유용한 패턴이에요.",
+      "reading": "¿뽀데스 쁘렌데르 라 루스?"
+    },
+    {
+      "id": "es-20261207-2",
+      "text": "Dale, está muy oscuro acá.",
+      "translation": "응, 여기 너무 어둡네.",
+      "situation": "불을 켜며 맞장구칠 때",
+      "words": [
+        {
+          "word": "Dale",
+          "pos": "감탄사",
+          "meaning": "응, 좋아",
+          "ipa": "ˈda.le",
+          "note": "아르헨티나의 대표적인 긍정 추임새"
+        },
+        {
+          "word": "oscuro",
+          "pos": "형용사",
+          "meaning": "어두운",
+          "ipa": "osˈku.ɾo"
+        },
+        {
+          "word": "acá",
+          "pos": "부사",
+          "meaning": "여기",
+          "ipa": "aˈka",
+          "note": "스페인: aquí"
+        }
+      ],
+      "tip": "'Dale'는 아르헨티나에서 상대방의 제안이나 부탁에 '좋아', '응' 하고 동의할 때 가장 흔히 쓰는 말이에요.",
+      "reading": "달레, 에스따 무이 오스꾸로 아까."
+    },
+    {
+      "id": "es-20261207-3",
+      "text": "Quiero mirar la tele.",
+      "translation": "나 TV 보고 싶어.",
+      "situation": "거실에서 쉴 때",
+      "words": [
+        {
+          "word": "Quiero",
+          "pos": "동사",
+          "meaning": "나는 원한다",
+          "ipa": "ˈkje.ɾo",
+          "lemma": "querer",
+          "note": "1인칭 단수 현재형"
+        },
+        {
+          "word": "mirar",
+          "pos": "동사",
+          "meaning": "보다",
+          "ipa": "miˈɾaɾ"
+        },
+        {
+          "word": "tele",
+          "pos": "명사",
+          "meaning": "TV, 텔레비전",
+          "ipa": "ˈte.le",
+          "lemma": "televisión",
+          "note": "televisión의 구어체 줄임말"
+        }
+      ],
+      "tip": "'Quiero + 동사원형'은 '~하고 싶어'라는 뜻으로, Quiero dormir(자고 싶어), Quiero comer(먹고 싶어)처럼 쓸 수 있어요.",
+      "reading": "끼에로 미라르 라 뗄레."
+    },
+    {
+      "id": "es-20261207-4",
+      "text": "¿Dónde está el control?",
+      "translation": "리모컨 어디 있어?",
+      "situation": "리모컨을 찾을 때",
+      "words": [
+        {
+          "word": "Dónde",
+          "pos": "부사",
+          "meaning": "어디에",
+          "ipa": "ˈdon.de"
+        },
+        {
+          "word": "está",
+          "pos": "동사",
+          "meaning": "(위치에) 있다",
+          "ipa": "esˈta",
+          "lemma": "estar",
+          "note": "3인칭 단수 현재형"
+        },
+        {
+          "word": "control",
+          "pos": "명사",
+          "meaning": "리모컨",
+          "ipa": "konˈtɾol",
+          "note": "control remoto(원격 리모컨)의 줄임말"
+        }
+      ],
+      "tip": "'¿Dónde está + 명사?'는 일상에서 물건의 위치를 물을 때 항상 쓰는 질문이에요.",
+      "reading": "¿돈데 에스따 엘 꼰뜨롤?"
+    },
+    {
+      "id": "es-20261207-5",
+      "text": "Está arriba del sillón.",
+      "translation": "소파 위에 있어.",
+      "situation": "물건 위치를 알려줄 때",
+      "words": [
+        {
+          "word": "arriba",
+          "pos": "부사",
+          "meaning": "위에",
+          "ipa": "aˈri.βa",
+          "note": "rr은 혀를 굴리는 소리예요"
+        },
+        {
+          "word": "del",
+          "pos": "축약형",
+          "meaning": "~의",
+          "ipa": "del",
+          "note": "전치사 de + 정관사 el"
+        },
+        {
+          "word": "sillón",
+          "pos": "명사",
+          "meaning": "소파, 안락의자",
+          "ipa": "siˈʃon",
+          "note": "아르헨티나에서는 ll을 [ʃ](쉬)로 발음해요"
+        }
+      ],
+      "tip": "'arriba de + 명사'는 '~ 위에'라는 뜻으로, 반대로 아래를 가리킬 때는 'abajo de'를 써요.",
+      "reading": "에스따 아리바 델 시숀."
+    }
+  ]
+}
