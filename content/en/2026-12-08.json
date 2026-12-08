@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-08",
+  "language": "en",
+  "theme": "전화·메시지",
+  "level": "초급~중급",
+  "sentences": [
+    {
+      "id": "en-20261208-1",
+      "text": "Did I catch you at a bad time?",
+      "translation": "혹시 지금 통화하기 곤란한 때인가요?",
+      "situation": "통화 가능 여부를 물을 때",
+      "words": [
+        {
+          "word": "catch",
+          "pos": "동사",
+          "meaning": "(어떤 상황에) 맞닥뜨리게 하다",
+          "ipa": "kætʃ"
+        },
+        {
+          "word": "bad time",
+          "pos": "명사구",
+          "meaning": "곤란한 때, 안 좋은 시간",
+          "ipa": "bæd taɪm"
+        }
+      ],
+      "tip": "상대방이 바쁜지 예의 있게 먼저 확인할 때 가장 많이 쓰는 표현이에요."
+    },
+    {
+      "id": "en-20261208-2",
+      "text": "I'm driving right now, so let me put you on speaker.",
+      "translation": "지금 운전 중이라 스피커폰으로 바꿀게요.",
+      "situation": "스피커폰으로 바꿀 때",
+      "words": [
+        {
+          "word": "put",
+          "pos": "동사",
+          "meaning": "전환하다, 두다",
+          "ipa": "pʊt"
+        },
+        {
+          "word": "speaker",
+          "pos": "명사",
+          "meaning": "스피커폰",
+          "ipa": "ˈspiːkər",
+          "note": "speakerphone을 일상 대화에서 줄여 부른 말이에요."
+        }
+      ],
+      "tip": "'put someone on speaker'는 전화를 스피커폰 모드로 돌린다는 뜻이에요."
+    },
+    {
+      "id": "en-20261208-3",
+      "text": "I just wanted to make sure you got my voicemail.",
+      "translation": "제 음성 메시지 확인하셨는지 확인하려던 참이었어요.",
+      "situation": "음성 메시지 확인 여부를 물을 때",
+      "words": [
+        {
+          "word": "make sure",
+          "pos": "숙어",
+          "meaning": "확인하다, 확실히 하다",
+          "ipa": "meɪk ʃʊr"
+        },
+        {
+          "word": "voicemail",
+          "pos": "명사",
+          "meaning": "음성 메시지, 음성 사서함",
+          "ipa": "ˈvoɪsmeɪl"
+        }
+      ],
+      "tip": "'make sure'는 확실히 해 두다, 확인하다라는 뜻의 필수 숙어예요."
+    },
+    {
+      "id": "en-20261208-4",
+      "text": "I haven't checked it yet, and my battery is about to die.",
+      "translation": "아직 확인 못 했는데, 배터리가 곧 방전될 것 같아요.",
+      "situation": "배터리가 거의 꺼져갈 때",
+      "words": [
+        {
+          "word": "about to",
+          "pos": "숙어",
+          "meaning": "막 ~하려는",
+          "ipa": "əˈbaʊt tuː"
+        },
+        {
+          "word": "die",
+          "pos": "동사",
+          "meaning": "(배터리가) 꺼지다, 방전되다",
+          "ipa": "daɪ"
+        }
+      ],
+      "tip": "기계나 배터리가 수명을 다하거나 꺼질 때 동사 'die'를 자연스럽게 써요."
+    },
+    {
+      "id": "en-20261208-5",
+      "text": "No problem, I'll text you the address so you have it.",
+      "translation": "괜찮아요, 보고 찾아오실 수 있게 주소 문자로 남겨 놓을게요.",
+      "situation": "문자로 정보를 남겨줄 때",
+      "words": [
+        {
+          "word": "text",
+          "pos": "동사",
+          "meaning": "문자를 보내다",
+          "ipa": "tɛkst"
+        },
+        {
+          "word": "address",
+          "pos": "명사",
+          "meaning": "주소",
+          "ipa": "əˈdrɛs",
+          "note": "미국 구어에서는 첫 음절에 강세를 두어 ˈædrɛs라고도 발음해요."
+        }
+      ],
+      "tip": "'text'는 명사뿐 아니라 '문자를 보내다'라는 동사로도 자주 쓰여요."
+    }
+  ]
+}

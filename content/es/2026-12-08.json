@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-08",
+  "language": "es",
+  "theme": "전화·메시지",
+  "level": "완전 초급",
+  "sentences": [
+    {
+      "id": "es-20261208-1",
+      "text": "¿Me escuchás bien?",
+      "translation": "제 목소리 잘 들려요?",
+      "situation": "통화 중 상태 확인",
+      "words": [
+        {
+          "word": "Me",
+          "pos": "대명사",
+          "meaning": "나를",
+          "ipa": "me",
+          "lemma": "yo"
+        },
+        {
+          "word": "escuchás",
+          "pos": "동사",
+          "meaning": "듣다",
+          "ipa": "eskuˈtʃas",
+          "lemma": "escuchar",
+          "note": "vos 현재형 (tú escuchas → vos escuchás)"
+        },
+        {
+          "word": "bien",
+          "pos": "부사",
+          "meaning": "잘",
+          "ipa": "bjen"
+        }
+      ],
+      "tip": "escuchar 동사를 사용해 상대방의 상태를 물어볼 수 있어요.",
+      "reading": "¿메 에스꾸차스 비엔?"
+    },
+    {
+      "id": "es-20261208-2",
+      "text": "Se corta.",
+      "translation": "전화가 끊겨요.",
+      "situation": "통화 품질 불량",
+      "words": [
+        {
+          "word": "Se",
+          "pos": "대명사",
+          "meaning": "재귀 대명사",
+          "ipa": "se"
+        },
+        {
+          "word": "corta",
+          "pos": "동사",
+          "meaning": "끊다",
+          "ipa": "ˈkoɾta",
+          "lemma": "cortar"
+        }
+      ],
+      "tip": "통화가 끊길 때 쓰는 관용 표현이에요.",
+      "reading": "세 꼬르따."
+    },
+    {
+      "id": "es-20261208-3",
+      "text": "Mandame un mensaje.",
+      "translation": "메시지 보내줘.",
+      "situation": "연락 방법 변경",
+      "words": [
+        {
+          "word": "Mandame",
+          "pos": "동사",
+          "meaning": "보내다",
+          "ipa": "ˈmandaˌme",
+          "lemma": "mandar",
+          "note": "vos 명령형"
+        },
+        {
+          "word": "mensaje",
+          "pos": "명사",
+          "meaning": "메시지",
+          "ipa": "menˈsaxe"
+        }
+      ],
+      "tip": "명령형 뒤에 대명사를 붙여 '~해 줘'를 만들 수 있어요.",
+      "reading": "만다메 운 멘사헤."
+    },
+    {
+      "id": "es-20261208-4",
+      "text": "Ya lo leí.",
+      "translation": "벌써 읽었어.",
+      "situation": "메시지 확인 반응",
+      "words": [
+        {
+          "word": "Ya",
+          "pos": "부사",
+          "meaning": "이미, 벌써",
+          "ipa": "ʝa"
+        },
+        {
+          "word": "lo",
+          "pos": "대명사",
+          "meaning": "그것을",
+          "ipa": "lo",
+          "lemma": "él"
+        },
+        {
+          "word": "leí",
+          "pos": "동사",
+          "meaning": "읽다",
+          "ipa": "leˈi",
+          "lemma": "leer"
+        }
+      ],
+      "tip": "lo + 동사로 목적어를 간단히 받을 수 있어요.",
+      "reading": "샤 로 레이."
+    },
+    {
+      "id": "es-20261208-5",
+      "text": "Te contesto en un rato.",
+      "translation": "금방 답장할게.",
+      "situation": "나중에 답장 약속",
+      "words": [
+        {
+          "word": "Te",
+          "pos": "대명사",
+          "meaning": "너에게",
+          "ipa": "te",
+          "lemma": "tú"
+        },
+        {
+          "word": "contesto",
+          "pos": "동사",
+          "meaning": "답장하다",
+          "ipa": "konˈtesto",
+          "lemma": "contestar"
+        },
+        {
+          "word": "rato",
+          "pos": "명사",
+          "meaning": "잠깐, 잠시",
+          "ipa": "ˈrato"
+        }
+      ],
+      "tip": "en un rato를 붙여 '잠시 후에'라는 뜻을 만들 수 있어요.",
+      "reading": "떼 꼰떼스또 엔 운 라또."
+    }
+  ]
+}
