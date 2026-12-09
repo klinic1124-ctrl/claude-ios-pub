@@ -1,0 +1,174 @@
+{
+  "date": "2026-12-09",
+  "language": "es",
+  "theme": "칭찬·감사",
+  "level": "완전 초급",
+  "sentences": [
+    {
+      "id": "es-20261209-1",
+      "text": "¡Hablás muy bien español!",
+      "translation": "스페인어 정말 잘하시네요!",
+      "situation": "스페인어 실력을 칭찬할 때",
+      "words": [
+        {
+          "word": "Hablás",
+          "pos": "동사",
+          "meaning": "너는 말한다",
+          "ipa": "aˈβlas",
+          "lemma": "hablar",
+          "note": "vos 현재형 (tú hablas → vos hablás)"
+        },
+        {
+          "word": "muy",
+          "pos": "부사",
+          "meaning": "매우, 정말",
+          "ipa": "mwi"
+        },
+        {
+          "word": "bien",
+          "pos": "부사",
+          "meaning": "잘",
+          "ipa": "bjen"
+        },
+        {
+          "word": "español",
+          "pos": "명사",
+          "meaning": "스페인어",
+          "ipa": "espaˈɲol"
+        }
+      ],
+      "tip": "Hablás + 언어/부사 = ~를 (어떻게) 말해요. Hablás muy bien처럼 상대의 말솜씨나 언어를 칭찬할 때 써요.",
+      "reading": "¡아블라스 무이 비엔 에스빠뇰!"
+    },
+    {
+      "id": "es-20261209-2",
+      "text": "Muchas gracias por tus palabras.",
+      "translation": "따뜻한 말씀 정말 감사해요.",
+      "situation": "칭찬에 감사를 표할 때",
+      "words": [
+        {
+          "word": "Muchas",
+          "pos": "형용사",
+          "meaning": "많은",
+          "ipa": "ˈmutʃas",
+          "lemma": "mucho"
+        },
+        {
+          "word": "gracias",
+          "pos": "명사",
+          "meaning": "감사, 고마움",
+          "ipa": "ˈɡɾasjas",
+          "note": "seseo 발음"
+        },
+        {
+          "word": "por",
+          "pos": "전치사",
+          "meaning": "~에 대해",
+          "ipa": "poɾ"
+        },
+        {
+          "word": "palabras",
+          "pos": "명사",
+          "meaning": "말, 단어들",
+          "ipa": "paˈlaβɾas",
+          "lemma": "palabra"
+        }
+      ],
+      "tip": "Gracias por + 명사 = ~에 대해 감사해요. 상대방의 칭찬이나 도움에 고마움을 전할 때 자주 쓰는 표현이에요.",
+      "reading": "무차스 그라시아스 뽀르 뚜스 빨라브라스."
+    },
+    {
+      "id": "es-20261209-3",
+      "text": "De nada, es la verdad.",
+      "translation": "천만에요, 정말 사실인걸요.",
+      "situation": "칭찬이 진심임을 전할 때",
+      "words": [
+        {
+          "word": "nada",
+          "pos": "대명사",
+          "meaning": "아무것도 (아님)",
+          "ipa": "ˈnaða",
+          "note": "De nada = 천만에요"
+        },
+        {
+          "word": "es",
+          "pos": "동사",
+          "meaning": "~이다",
+          "ipa": "es",
+          "lemma": "ser"
+        },
+        {
+          "word": "verdad",
+          "pos": "명사",
+          "meaning": "진실, 사실",
+          "ipa": "beɾˈðað"
+        }
+      ],
+      "tip": "Es la verdad = 사실이에요. 상대방의 겸손한 태도에 '빈말이 아니라 진짜야'라고 말할 때 써요.",
+      "reading": "데 나다, 에스 라 베르다드."
+    },
+    {
+      "id": "es-20261209-4",
+      "text": "¡Sos una gran persona!",
+      "translation": "너는 정말 훌륭한 사람이야!",
+      "situation": "상대방의 인품을 칭찬할 때",
+      "words": [
+        {
+          "word": "Sos",
+          "pos": "동사",
+          "meaning": "너는 ~이다",
+          "ipa": "sos",
+          "lemma": "ser",
+          "note": "vos 현재형 (tú eres → vos sos)"
+        },
+        {
+          "word": "gran",
+          "pos": "형용사",
+          "meaning": "훌륭한, 대단한",
+          "ipa": "ɡɾan",
+          "lemma": "grande",
+          "note": "단수 명사 앞에서 grande가 gran으로 축약됨"
+        },
+        {
+          "word": "persona",
+          "pos": "명사",
+          "meaning": "사람",
+          "ipa": "peɾˈsona"
+        }
+      ],
+      "tip": "Sos + 명사 = 너는 ~야. 상대방을 따뜻하게 칭찬할 때 가장 기본이 되는 아르헨티나식 패턴이에요.",
+      "reading": "¡소스 우나 그란 뻬르소나!"
+    },
+    {
+      "id": "es-20261209-5",
+      "text": "¡Dale, gracias a vos!",
+      "translation": "에이, 나야말로 고맙지!",
+      "situation": "감사에 화답할 때",
+      "words": [
+        {
+          "word": "Dale",
+          "pos": "감탄사",
+          "meaning": "좋아, 그래",
+          "ipa": "ˈdale",
+          "lemma": "dar",
+          "note": "아르헨티나 일상 감탄사"
+        },
+        {
+          "word": "gracias",
+          "pos": "명사",
+          "meaning": "감사",
+          "ipa": "ˈɡɾasjas"
+        },
+        {
+          "word": "vos",
+          "pos": "대명사",
+          "meaning": "너",
+          "ipa": "bos",
+          "note": "아르헨티나 2인칭 대명사 (tú 대신 사용)"
+        }
+      ],
+      "tip": "Gracias a vos = 너한테 고맙지. 아르헨티나에서 상대방이 Gracias라고 할 때 '내가 더 고마워'라는 뜻으로 늘 쓰는 답인사예요.",
+      "reading": "¡달레, 그라시아스 아 보스!"
+    }
+  ]
+}

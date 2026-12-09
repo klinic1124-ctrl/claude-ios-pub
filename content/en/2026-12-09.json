@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-09",
+  "language": "en",
+  "theme": "칭찬·감사",
+  "level": "초급~중급",
+  "sentences": [
+    {
+      "id": "en-20261209-1",
+      "text": "You did an amazing job with this project.",
+      "translation": "이번 프로젝트 정말 훌륭하게 해냈어요.",
+      "situation": "동료의 성과를 칭찬할 때",
+      "words": [
+        {
+          "word": "amazing",
+          "pos": "형용사",
+          "meaning": "대단한, 놀라운",
+          "ipa": "əˈmeɪzɪŋ"
+        },
+        {
+          "word": "project",
+          "pos": "명사",
+          "meaning": "프로젝트, 과제",
+          "ipa": "ˈprɑːdʒekt",
+          "note": "영국 영어로는 주로 ˈprɒdʒekt로 발음해요."
+        }
+      ],
+      "tip": "'do an amazing job'은 상대방의 일이나 성과를 극찬할 때 자주 쓰는 표현이에요."
+    },
+    {
+      "id": "en-20261209-2",
+      "text": "That means a lot coming from you.",
+      "translation": "당신이 그렇게 말씀해 주시니 큰 힘이 돼요.",
+      "situation": "칭찬을 감사히 받을 때",
+      "words": [
+        {
+          "word": "means",
+          "pos": "동사",
+          "meaning": "의미가 있다, 중요하다",
+          "ipa": "miːnz",
+          "lemma": "mean"
+        },
+        {
+          "word": "coming from you",
+          "pos": "구",
+          "meaning": "당신에게서 나온 (말이라)",
+          "ipa": "ˈkʌmɪŋ frəm juː"
+        }
+      ],
+      "tip": "평소 존경하거나 아끼는 사람의 칭찬에 감동받았을 때 자주 쓰는 따뜻한 표현이에요."
+    },
+    {
+      "id": "en-20261209-3",
+      "text": "I couldn't have pulled it off without you.",
+      "translation": "너 없었으면 해내지 못했을 거야.",
+      "situation": "도움 준 사람을 치켜세울 때",
+      "words": [
+        {
+          "word": "pulled it off",
+          "pos": "동사구",
+          "meaning": "해내다, 성사시키다",
+          "ipa": "pʊld ɪt ɔːf",
+          "lemma": "pull off"
+        },
+        {
+          "word": "without",
+          "pos": "전치사",
+          "meaning": "~없이",
+          "ipa": "wɪˈðaʊt"
+        }
+      ],
+      "tip": "'pull something off'는 어려운 일을 성공적으로 '해내다'라는 뜻의 숙어예요."
+    },
+    {
+      "id": "en-20261209-4",
+      "text": "I truly can't thank you enough.",
+      "translation": "정말 뭐라 감사해야 할지 모르겠어요.",
+      "situation": "깊은 고마움을 전할 때",
+      "words": [
+        {
+          "word": "truly",
+          "pos": "부사",
+          "meaning": "진심으로, 참으로",
+          "ipa": "ˈtruːli"
+        },
+        {
+          "word": "enough",
+          "pos": "부사",
+          "meaning": "충분히",
+          "ipa": "ɪˈnʌf"
+        }
+      ],
+      "tip": "아무리 고맙다고 말해도 부족할 만큼 진심으로 감사할 때 쓰는 표현이에요."
+    },
+    {
+      "id": "en-20261209-5",
+      "text": "Anytime, that's what friends are for!",
+      "translation": "언제든 말만 해, 친구 좋다는 게 뭐야!",
+      "situation": "감사 표시에 기분 좋게 답할 때",
+      "words": [
+        {
+          "word": "Anytime",
+          "pos": "부사",
+          "meaning": "언제든지, 천만에",
+          "ipa": "ˈenitaɪm",
+          "note": "'You're welcome' 대신 캐주얼하게 쓸 수 있어요."
+        },
+        {
+          "word": "that's what friends are for",
+          "pos": "관용구",
+          "meaning": "친구 좋다는 게 그런 거지",
+          "ipa": "ðæts wʌt frendz ɑːr fɔːr"
+        }
+      ],
+      "tip": "도움을 준 뒤 친구 사이에 당연한 일이라며 으쓱하고 친근하게 답할 때 자주 씁니다."
+    }
+  ]
+}
