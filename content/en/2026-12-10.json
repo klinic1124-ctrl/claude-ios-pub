@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-10",
+  "language": "en",
+  "theme": "부탁·도움 요청",
+  "level": "초급~중급",
+  "sentences": [
+    {
+      "id": "en-20261210-1",
+      "text": "Would you mind doing me a huge favor?",
+      "translation": "부탁 하나 들어주실 수 있나요?",
+      "situation": "부탁하기",
+      "words": [
+        {
+          "word": "favor",
+          "pos": "명사",
+          "meaning": "부탁",
+          "ipa": "ˈfeɪvər"
+        }
+      ],
+      "tip": "Would you mind -ing는 정중하게 부탁할 때 쓰는 필수 표현입니다."
+    },
+    {
+      "id": "en-20261210-2",
+      "text": "Sure, what do you need help with?",
+      "translation": "물론이죠, 어떤 도움이 필요하신가요?",
+      "situation": "부탁 수락하기",
+      "words": [
+        {
+          "word": "Sure",
+          "pos": "부사",
+          "meaning": "물론",
+          "ipa": "ʃʊr"
+        }
+      ],
+      "tip": "상대방의 부탁을 흔쾌히 수락하며 구체적인 내용을 물어볼 때 씁니다."
+    },
+    {
+      "id": "en-20261210-3",
+      "text": "Could you spot me twenty bucks for lunch?",
+      "translation": "점심 값으로 20달러만 빌려줄 수 있어?",
+      "situation": "금전 부탁하기",
+      "words": [
+        {
+          "word": "spot",
+          "pos": "동사",
+          "meaning": "(돈을) 대신 내주다, 빌려주다",
+          "ipa": "spɑt"
+        },
+        {
+          "word": "bucks",
+          "pos": "명사",
+          "meaning": "달러 (비격식)",
+          "ipa": "bʌks",
+          "lemma": "buck"
+        }
+      ],
+      "tip": "친근한 사이에 돈을 빌려달라고 할 때 자주 쓰는 표현입니다."
+    },
+    {
+      "id": "en-20261210-4",
+      "text": "I'm tied up right now, can I catch you later?",
+      "translation": "지금 너무 바빠서, 나중에 다시 연락할까?",
+      "situation": "부탁 거절하기",
+      "words": [
+        {
+          "word": "tied up",
+          "pos": "형용사",
+          "meaning": "바쁜, 묶여 있는",
+          "ipa": "taɪd ʌp",
+          "lemma": "tie up"
+        },
+        {
+          "word": "catch",
+          "pos": "동사",
+          "meaning": "(연락을) 하다",
+          "ipa": "kætʃ"
+        }
+      ],
+      "tip": "당장 부탁을 들어줄 수 없을 때 정중하게 거절하는 표현입니다."
+    },
+    {
+      "id": "en-20261210-5",
+      "text": "I really appreciate you helping me out.",
+      "translation": "정말 도와주셔서 감사해요.",
+      "situation": "감사 표현하기",
+      "words": [
+        {
+          "word": "appreciate",
+          "pos": "동사",
+          "meaning": "고마워하다",
+          "ipa": "əˈpriʃiˌeɪt"
+        },
+        {
+          "word": "helping",
+          "pos": "동사",
+          "meaning": "돕다",
+          "ipa": "ˈhɛlpɪŋ",
+          "lemma": "help"
+        }
+      ],
+      "tip": "도움을 준 상대에게 진심 어린 고마움을 전할 때 씁니다."
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-10",
+  "language": "es",
+  "theme": "부탁·도움 요청",
+  "level": "완전 초급",
+  "sentences": [
+    {
+      "id": "es-20261210-1",
+      "text": "Che, ¿me hacés un favor?",
+      "translation": "저기, 부탁 하나만 들어줄래?",
+      "situation": "부탁을 꺼낼 때",
+      "words": [
+        {
+          "word": "Che",
+          "pos": "감탄사",
+          "meaning": "저기, 이봐",
+          "ipa": "tʃe",
+          "note": "아르헨티나에서 상대방을 친근하게 부를 때 쓰는 말"
+        },
+        {
+          "word": "hacés",
+          "pos": "동사",
+          "meaning": "해 주다, 하다",
+          "ipa": "aˈses",
+          "lemma": "hacer",
+          "note": "vos 현재형 (tú haces → vos hacés)"
+        },
+        {
+          "word": "favor",
+          "pos": "명사",
+          "meaning": "부탁, 호의",
+          "ipa": "faˈβoɾ"
+        }
+      ],
+      "tip": "¿Me hacés un favor?는 '부탁 하나만 들어줄래?'라는 뜻으로, 도움을 구하기 전에 대화를 부드럽게 시작할 때 써요.",
+      "reading": "체, ¿메 아세스 운 파보르?"
+    },
+    {
+      "id": "es-20261210-2",
+      "text": "Sí, claro, ¿en qué te ayudo?",
+      "translation": "응, 물론이지, 뭘 도와줄까?",
+      "situation": "도움을 수락할 때",
+      "words": [
+        {
+          "word": "claro",
+          "pos": "부사",
+          "meaning": "물론, 당연히",
+          "ipa": "ˈklaɾo"
+        },
+        {
+          "word": "qué",
+          "pos": "대명사",
+          "meaning": "무엇",
+          "ipa": "ke"
+        },
+        {
+          "word": "ayudo",
+          "pos": "동사",
+          "meaning": "돕다",
+          "ipa": "aˈʃuðo",
+          "lemma": "ayudar",
+          "note": "1인칭 단수(yo) 현재형"
+        }
+      ],
+      "tip": "¿En qué te ayudo?는 '뭘 도와줄까?'라는 뜻으로, 상대방의 부탁을 흔쾌히 들어줄 때 자주 쓰는 패턴이에요.",
+      "reading": "시, 끌라로, ¿엔 께 떼 아슈도?"
+    },
+    {
+      "id": "es-20261210-3",
+      "text": "¿Podés llevar este bolso?",
+      "translation": "이 가방 좀 들어줄 수 있어?",
+      "situation": "짐을 부탁할 때",
+      "words": [
+        {
+          "word": "Podés",
+          "pos": "동사",
+          "meaning": "~할 수 있다",
+          "ipa": "poˈðes",
+          "lemma": "poder",
+          "note": "vos 현재형 (tú puedes → vos podés)"
+        },
+        {
+          "word": "llevar",
+          "pos": "동사",
+          "meaning": "들다, 챙기다",
+          "ipa": "ʃeˈβaɾ",
+          "note": "아르헨티나에서는 ll을 [ʃ]로 발음해요"
+        },
+        {
+          "word": "bolso",
+          "pos": "명사",
+          "meaning": "가방",
+          "ipa": "ˈbolso"
+        }
+      ],
+      "tip": "¿Podés + 동사원형 = ~해 줄 수 있어? ¿Podés abrir la puerta?처럼 다른 동작을 넣어 다양하게 부탁할 수 있어요.",
+      "reading": "¿뽀데스 셰바르 에스떼 볼소?"
+    },
+    {
+      "id": "es-20261210-4",
+      "text": "Dale, yo lo llevo.",
+      "translation": "좋아, 내가 들게.",
+      "situation": "짐을 대신 들어줄 때",
+      "words": [
+        {
+          "word": "Dale",
+          "pos": "감탄사",
+          "meaning": "좋아, 그래",
+          "ipa": "ˈdale",
+          "note": "아르헨티나에서 일상적으로 쓰는 동의·수락의 감탄사"
+        },
+        {
+          "word": "yo",
+          "pos": "대명사",
+          "meaning": "나, 내가",
+          "ipa": "ʃo",
+          "note": "아르헨티나에서는 y를 [ʃ]로 발음해요"
+        },
+        {
+          "word": "llevo",
+          "pos": "동사",
+          "meaning": "들다, 가져가다",
+          "ipa": "ˈʃeβo",
+          "lemma": "llevar",
+          "note": "1인칭 단수(yo) 현재형"
+        }
+      ],
+      "tip": "Yo lo + 동사 = '내가 그거 ~할게'라는 뜻으로, Yo lo hago(내가 그거 할게)처럼 자주 쓰는 표현이에요.",
+      "reading": "달레, 쇼 로 셰보."
+    },
+    {
+      "id": "es-20261210-5",
+      "text": "Te agradezco mucho de verdad.",
+      "translation": "정말 진심으로 고마워.",
+      "situation": "진심으로 고마워할 때",
+      "words": [
+        {
+          "word": "agradezco",
+          "pos": "동사",
+          "meaning": "감사하다, 고마워하다",
+          "ipa": "aɣɾaˈðesko",
+          "lemma": "agradecer",
+          "note": "1인칭 단수(yo) 현재형"
+        },
+        {
+          "word": "mucho",
+          "pos": "부사",
+          "meaning": "많이, 정말",
+          "ipa": "ˈmutʃo"
+        },
+        {
+          "word": "verdad",
+          "pos": "명사",
+          "meaning": "진실, 사실",
+          "ipa": "beɾˈðað",
+          "note": "de verdad: 진심으로, 정말로"
+        }
+      ],
+      "tip": "Te agradezco mucho는 '정말 고마워'라는 뜻으로, Muchas gracias보다 더 깊고 진심 어린 감사를 전할 때 써요.",
+      "reading": "떼 아그라데스꼬 무초 데 베르다드."
+    }
+  ]
+}
