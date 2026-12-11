@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-11",
+  "language": "en",
+  "theme": "사과·변명",
+  "level": "초급~중급",
+  "sentences": [
+    {
+      "id": "en-20261211-1",
+      "text": "I sincerely apologize for the delay.",
+      "translation": "지연되어 진심으로 사과드립니다.",
+      "situation": "정중한 사과",
+      "words": [
+        {
+          "word": "sincerely",
+          "pos": "부사",
+          "meaning": "진심으로",
+          "ipa": "ˈsɪnsɪrli"
+        },
+        {
+          "word": "apologize",
+          "pos": "동사",
+          "meaning": "사과하다",
+          "ipa": "əˈpɑːlədʒaɪz",
+          "note": "영국 영어에서는 apologise로 씁니다."
+        },
+        {
+          "word": "delay",
+          "pos": "명사",
+          "meaning": "지연, 지체",
+          "ipa": "dɪˈleɪ"
+        }
+      ],
+      "tip": "공식적인 자리나 비즈니스 상황에서 쓰기 좋은 격식 있는 표현입니다."
+    },
+    {
+      "id": "en-20261211-2",
+      "text": "That's totally on me, I dropped the ball.",
+      "translation": "전적으로 내 잘못이야, 내가 일을 망쳤어.",
+      "situation": "잘못을 인정할 때",
+      "words": [
+        {
+          "word": "totally",
+          "pos": "부사",
+          "meaning": "전적으로, 완전히",
+          "ipa": "ˈtoʊtəli"
+        },
+        {
+          "word": "dropped",
+          "pos": "동사",
+          "meaning": "실수하다, 떨어뜨리다",
+          "ipa": "drɑːpt",
+          "lemma": "drop"
+        },
+        {
+          "word": "ball",
+          "pos": "명사",
+          "meaning": "공",
+          "ipa": "bɔːl"
+        }
+      ],
+      "tip": "'drop the ball'은 실수로 일을 망치다라는 뜻의 흔한 관용구입니다."
+    },
+    {
+      "id": "en-20261211-3",
+      "text": "Please accept my apologies for the oversight.",
+      "translation": "부주의했던 점에 대해 사과드립니다.",
+      "situation": "실수에 대한 사과",
+      "words": [
+        {
+          "word": "accept",
+          "pos": "동사",
+          "meaning": "받아들이다",
+          "ipa": "əkˈsept"
+        },
+        {
+          "word": "apologies",
+          "pos": "명사",
+          "meaning": "사과",
+          "ipa": "əˈpɑːlədʒiz",
+          "lemma": "apology"
+        },
+        {
+          "word": "oversight",
+          "pos": "명사",
+          "meaning": "간과, 실수",
+          "ipa": "ˈoʊvərsaɪt"
+        }
+      ],
+      "tip": "'oversight'는 깜빡하고 놓친 실수나 부주의를 뜻합니다."
+    },
+    {
+      "id": "en-20261211-4",
+      "text": "I didn't mean to cause any trouble.",
+      "translation": "W 의도치 않게 민폐를 끼쳤네요.",
+      "situation": "변명 및 해명",
+      "words": [
+        {
+          "word": "mean",
+          "pos": "동사",
+          "meaning": "의도하다",
+          "ipa": "miːn"
+        },
+        {
+          "word": "cause",
+          "pos": "동사",
+          "meaning": "일으키다",
+          "ipa": "kɔːz"
+        },
+        {
+          "word": "trouble",
+          "pos": "명사",
+          "meaning": "곤란, 문제",
+          "ipa": "ˈtrʌbl"
+        }
+      ],
+      "tip": "'mean to'를 사용해 고의가 아니었음을 강조할 수 있습니다."
+    },
+    {
+      "id": "en-20261211-5",
+      "text": "No worries at all, let's just move on.",
+      "translation": "전혀 괜찮아요, 그냥 넘어가죠.",
+      "situation": "사과를 받아줄 때",
+      "words": [
+        {
+          "word": "worries",
+          "pos": "명사",
+          "meaning": "걱정",
+          "ipa": "ˈwɜːriz",
+          "lemma": "worry"
+        },
+        {
+          "word": "move",
+          "pos": "동사",
+          "meaning": "움직이다",
+          "ipa": "muːv"
+        },
+        {
+          "word": "on",
+          "pos": "부사",
+          "meaning": "계속",
+          "ipa": "ɑːn"
+        }
+      ],
+      "tip": "상대방의 사과를 가볍게 받아넘길 때 자주 쓰는 표현입니다."
+    }
+  ]
+}

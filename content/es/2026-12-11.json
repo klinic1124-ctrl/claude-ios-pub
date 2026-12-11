@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-11",
+  "language": "es",
+  "theme": "사과·변명",
+  "level": "완전 초급",
+  "sentences": [
+    {
+      "id": "es-20261211-1",
+      "text": "Perdón, llego tarde.",
+      "translation": "죄송해요, 늦게 도착해요.",
+      "situation": "사과하기",
+      "words": [
+        {
+          "word": "Perdón",
+          "pos": "명사",
+          "meaning": "실례, 사과",
+          "ipa": "peɾˈðon"
+        },
+        {
+          "word": "tarde",
+          "pos": "부사",
+          "meaning": "늦게",
+          "ipa": "ˈtaɾ.ðe"
+        }
+      ],
+      "tip": "llegar(~에 도착하다) 동사를 활용해 늦었음을 말할 수 있어요.",
+      "reading": "뻬르돈, 셰고 따르데."
+    },
+    {
+      "id": "es-20261211-2",
+      "text": "Disculpáme, por favor.",
+      "translation": "제발 용서해 주세요.",
+      "situation": "용서 구하기",
+      "words": [
+        {
+          "word": "Disculpáme",
+          "pos": "동사",
+          "meaning": "용서하다",
+          "ipa": "dis.kulˈpa.me",
+          "lemma": "disculpar",
+          "note": "vos 명령형 (tú disculpa → vos disculpá)"
+        },
+        {
+          "word": "por favor",
+          "pos": "숙어",
+          "meaning": "부탁합니다",
+          "ipa": "poɾ faˈβoɾ"
+        }
+      ],
+      "tip": "Disculpá에 me를 붙여 '나를 용서해 줘'라는 표현을 만들 수 있어요.",
+      "reading": "디스꿀빠메, 뽀르 파보르."
+    },
+    {
+      "id": "es-20261211-3",
+      "text": "No pasa nada.",
+      "translation": "괜찮아요. (아무 일도 아니에요.)",
+      "situation": "사과에 대답하기",
+      "words": [
+        {
+          "word": "No",
+          "pos": "부사",
+          "meaning": "아니오",
+          "ipa": "no"
+        },
+        {
+          "word": "pasa",
+          "pos": "동사",
+          "meaning": "지나가다, 일어나다",
+          "ipa": "ˈpa.sa",
+          "lemma": "pasar"
+        },
+        {
+          "word": "nada",
+          "pos": "대명사",
+          "meaning": "아무것도",
+          "ipa": "ˈna.ða"
+        }
+      ],
+      "tip": "상대방의 사과에 대해 가볍게 괜찮다고 안심시킬 때 자주 씁니다.",
+      "reading": "노 빠사 나다."
+    },
+    {
+      "id": "es-20261211-4",
+      "text": "Fue sin querer.",
+      "translation": "고의가 아니었어.",
+      "situation": "변명하기",
+      "words": [
+        {
+          "word": "Fue",
+          "pos": "동사",
+          "meaning": "~였다",
+          "ipa": "ˈfwe",
+          "lemma": "ser"
+        },
+        {
+          "word": "sin",
+          "pos": "전치사",
+          "meaning": "~없이",
+          "ipa": "sin"
+        },
+        {
+          "word": "querer",
+          "pos": "동사",
+          "meaning": "원하다",
+          "ipa": "keˈɾeɾ"
+        }
+      ],
+      "tip": "sin querer를 붙이면 실수로 그랬다는 뜻을 나타내요.",
+      "reading": "푸에 신 께레르."
+    },
+    {
+      "id": "es-20261211-5",
+      "text": "No te hagas drama.",
+      "translation": "너무 걱정마, 별거 아니야.",
+      "situation": "안심시키기",
+      "words": [
+        {
+          "word": "hagas",
+          "pos": "동사",
+          "meaning": "하다",
+          "ipa": "ˈa.ɣas",
+          "lemma": "hacer",
+          "note": "vos 긍정명령 부정형"
+        },
+        {
+          "word": "drama",
+          "pos": "명사",
+          "meaning": "드라마, 걱정거리",
+          "ipa": "ˈdɾa.ma"
+        }
+      ],
+      "tip": "스페인에서는 no te preocupes처럼 쓰이지만, 아르헨티나에서는 drama라는 단어를 자주 써요.",
+      "reading": "노 떼 아가스 드라마."
+    }
+  ]
+}
