@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-12",
+  "language": "es",
+  "theme": "음식·요리",
+  "level": "완전 초급",
+  "sentences": [
+    {
+      "id": "es-20261212-1",
+      "text": "¿Querés cocinar algo hoy?",
+      "translation": "오늘 뭐 요리하고 싶어?",
+      "situation": "저녁 메뉴를 물어볼 때",
+      "words": [
+        {
+          "word": "Querés",
+          "pos": "동사",
+          "meaning": "원하다, 하고 싶다",
+          "ipa": "keˈɾes",
+          "lemma": "querer",
+          "note": "vos 현재형 (tú quieres → vos querés)"
+        },
+        {
+          "word": "cocinar",
+          "pos": "동사",
+          "meaning": "요리하다",
+          "ipa": "kosiˈnaɾ"
+        },
+        {
+          "word": "algo",
+          "pos": "대명사",
+          "meaning": "무언가, 어떤 것",
+          "ipa": "ˈalɣo"
+        }
+      ],
+      "tip": "'¿Querés + 동사원형? = ~하고 싶어? / ~할래?'라는 뜻으로 상대방의 의사를 물어볼 때 유용해요.",
+      "reading": "¿께레스 꼬시나르 알고 오이?"
+    },
+    {
+      "id": "es-20261212-2",
+      "text": "Dale, voy a preparar pizza.",
+      "translation": "좋아, 내가 피자 준비할게.",
+      "situation": "요리 메뉴를 정할 때",
+      "words": [
+        {
+          "word": "Dale",
+          "pos": "감탄사",
+          "meaning": "좋아, 그래",
+          "ipa": "ˈdale",
+          "note": "상대의 말에 동의할 때 쓰는 아르헨티나 대표 표현"
+        },
+        {
+          "word": "preparar",
+          "pos": "동사",
+          "meaning": "준비하다, 만들다",
+          "ipa": "pɾepaˈɾaɾ"
+        },
+        {
+          "word": "pizza",
+          "pos": "명사",
+          "meaning": "피자",
+          "ipa": "ˈpisa"
+        }
+      ],
+      "tip": "'voy a + 동사원형 = ~할 거야, ~할게'라는 뜻으로 앞으로의 계획이나 행동을 말할 때 써요.",
+      "reading": "달레, 보이 아 쁘레빠라르 삐스사."
+    },
+    {
+      "id": "es-20261212-3",
+      "text": "¿Me pasás la sal?",
+      "translation": "소금 좀 건네줄래?",
+      "situation": "식탁에서 소금을 부탁할 때",
+      "words": [
+        {
+          "word": "pasás",
+          "pos": "동사",
+          "meaning": "건네다",
+          "ipa": "paˈsas",
+          "lemma": "pasar",
+          "note": "vos 현재형 (tú pasas → vos pasás)"
+        },
+        {
+          "word": "sal",
+          "pos": "명사",
+          "meaning": "소금",
+          "ipa": "sal",
+          "note": "여성 명사 (la sal)"
+        }
+      ],
+      "tip": "'¿Me pasás + 명사? = ~ 좀 건네줄래?' 패턴으로 식사 중이나 요리할 때 물건을 건네달라고 부탁할 수 있어요.",
+      "reading": "¿메 빠사스 라 살?"
+    },
+    {
+      "id": "es-20261212-4",
+      "text": "Falta un poco de queso.",
+      "translation": "치즈가 조금 부족해.",
+      "situation": "재료가 부족할 때",
+      "words": [
+        {
+          "word": "Falta",
+          "pos": "동사",
+          "meaning": "부족하다, 모자라다",
+          "ipa": "ˈfalta",
+          "lemma": "faltar"
+        },
+        {
+          "word": "poco",
+          "pos": "부사",
+          "meaning": "조금",
+          "ipa": "ˈpoko",
+          "note": "un poco de = ~가 조금"
+        },
+        {
+          "word": "queso",
+          "pos": "명사",
+          "meaning": "치즈",
+          "ipa": "ˈkeso"
+        }
+      ],
+      "tip": "'Falta + 명사 = ~이 부족하다'라는 뜻으로 요리 간을 보거나 재료를 점검할 때 자주 써요.",
+      "reading": "팔따 운 뽀꼬 데 께소."
+    },
+    {
+      "id": "es-20261212-5",
+      "text": "Me encanta cocinar con vos.",
+      "translation": "너랑 요리하는 게 정말 좋아.",
+      "situation": "요리를 함께 즐길 때",
+      "words": [
+        {
+          "word": "encanta",
+          "pos": "동사",
+          "meaning": "정말 좋아하다",
+          "ipa": "eŋˈkanta",
+          "lemma": "encantar"
+        },
+        {
+          "word": "vos",
+          "pos": "대명사",
+          "meaning": "너, 당신",
+          "ipa": "bos",
+          "note": "아르헨티나에서 tú 대신 쓰는 2인칭 대명사"
+        }
+      ],
+      "tip": "'Me encanta + 동사원형 = ~하는 것을 정말 좋아해'라는 뜻으로 좋아하는 활동을 표현할 때 써요.",
+      "reading": "메 엔깐따 꼬시나르 꼰 보스."
+    }
+  ]
+}

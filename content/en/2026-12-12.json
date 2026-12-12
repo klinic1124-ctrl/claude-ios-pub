@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-12",
+  "language": "en",
+  "theme": "음식·요리",
+  "level": "초급~중급",
+  "sentences": [
+    {
+      "id": "en-20261212-1",
+      "text": "What should we whip up for dinner tonight?",
+      "translation": "오늘 저녁으로 뭐 후딱 만들어 먹을까요?",
+      "situation": "저녁 메뉴를 고민할 때",
+      "words": [
+        {
+          "word": "whip up",
+          "pos": "구동사",
+          "meaning": "(요리를) 뚝딱 만들다",
+          "ipa": "wɪp ʌp"
+        }
+      ],
+      "tip": "'whip up'은 집에 있는 재료로 빠르게 요리를 뚝딱 만들어 낼 때 자주 쓰는 표현이에요."
+    },
+    {
+      "id": "en-20261212-2",
+      "text": "Let's make pasta from scratch with fresh garlic.",
+      "translation": "신선한 마늘을 넣어서 파스타를 처음부터 직접 만들어 봐요.",
+      "situation": "요리 재료와 방식을 정할 때",
+      "words": [
+        {
+          "word": "from scratch",
+          "pos": "숙어",
+          "meaning": "처음부터 직접, 맨바닥에서",
+          "ipa": "frʌm skrætʃ"
+        },
+        {
+          "word": "garlic",
+          "pos": "명사",
+          "meaning": "마늘",
+          "ipa": "ˈɡɑːrlɪk"
+        }
+      ],
+      "tip": "'from scratch'는 시판 소스나 반제품 대신 기초 재료부터 직접 만든다는 뜻이에요."
+    },
+    {
+      "id": "en-20261212-3",
+      "text": "Can you give this sauce a quick taste?",
+      "translation": "이 소스 맛 좀 얼른 봐줄래요?",
+      "situation": "요리 중 간을 봐달라고 할 때",
+      "words": [
+        {
+          "word": "taste",
+          "pos": "명사",
+          "meaning": "맛보기, 시식",
+          "ipa": "teɪst"
+        }
+      ],
+      "tip": "'give it a taste'는 음식을 살짝 맛본다는 뜻으로 일상 요리 대화에서 유용해요."
+    },
+    {
+      "id": "en-20261212-4",
+      "text": "It needs a pinch of salt and black pepper.",
+      "translation": "소금 한 꼬집이랑 후추가 조금 더 필요해요.",
+      "situation": "맛을 보고 간을 더할 때",
+      "words": [
+        {
+          "word": "pinch",
+          "pos": "명사",
+          "meaning": "한 꼬집 (적은 양)",
+          "ipa": "pɪntʃ"
+        },
+        {
+          "word": "black pepper",
+          "pos": "명사구",
+          "meaning": "흑후추",
+          "ipa": "blæk ˈpepər"
+        }
+      ],
+      "tip": "'a pinch of'는 엄지와 검지로 집는 양, 즉 '한 꼬집'을 뜻하는 요리 표현이에요."
+    },
+    {
+      "id": "en-20261212-5",
+      "text": "Wow, the flavors really came together nicely!",
+      "translation": "와, 맛들이 정말 조화롭게 잘 어우러졌네요!",
+      "situation": "완성된 요리를 칭찬할 때",
+      "words": [
+        {
+          "word": "flavors",
+          "pos": "명사",
+          "meaning": "풍미, 맛",
+          "ipa": "ˈfleɪvərz",
+          "lemma": "flavor",
+          "note": "영국 영어에서는 flavours로 표기해요."
+        },
+        {
+          "word": "came together",
+          "pos": "구동사",
+          "meaning": "조화를 이루다, 어우러지다",
+          "ipa": "keɪm təˈɡeðər",
+          "lemma": "come together"
+        }
+      ],
+      "tip": "'come together'는 여러 재료의 맛이 겉돌지 않고 하나로 조화를 이룰 때 써요."
+    }
+  ]
+}
