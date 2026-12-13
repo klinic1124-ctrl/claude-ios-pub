@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-13",
+  "language": "es",
+  "theme": "주말 계획",
+  "level": "완전 초급",
+  "sentences": [
+    {
+      "id": "es-20261213-1",
+      "text": "¿Qué hacés el domingo?",
+      "translation": "일요일에 뭐 해?",
+      "situation": "주말 일정 물어볼 때",
+      "words": [
+        {
+          "word": "hacés",
+          "pos": "동사",
+          "meaning": "하다",
+          "ipa": "aˈses",
+          "lemma": "hacer",
+          "note": "vos 현재형 (tú haces → vos hacés)"
+        },
+        {
+          "word": "domingo",
+          "pos": "명사",
+          "meaning": "일요일",
+          "ipa": "doˈmiŋɡo"
+        }
+      ],
+      "tip": "¿Qué hacés + 특정 요일? = ~요일에 뭐 해? ¿Qué hacés hoy?, ¿Qué hacés mañana?처럼 바꿔 쓸 수 있어요.",
+      "reading": "¿께 아세스 엘 도민고?"
+    },
+    {
+      "id": "es-20261213-2",
+      "text": "Voy a ir al parque.",
+      "translation": "공원에 갈 거야.",
+      "situation": "주말 계획 말할 때",
+      "words": [
+        {
+          "word": "Voy",
+          "pos": "동사",
+          "meaning": "가다",
+          "ipa": "boj",
+          "lemma": "ir",
+          "note": "yo 현재형"
+        },
+        {
+          "word": "ir",
+          "pos": "동사",
+          "meaning": "가다",
+          "ipa": "iɾ"
+        },
+        {
+          "word": "parque",
+          "pos": "명사",
+          "meaning": "공원",
+          "ipa": "ˈpaɾke"
+        }
+      ],
+      "tip": "Voy a + 동사원형 = ~할 거야. Voy a descansar(쉴 거야), Voy a estudiar(공부할 거야)처럼 미래 계획을 말할 때 써요.",
+      "reading": "보이 아 이르 알 빠르께."
+    },
+    {
+      "id": "es-20261213-3",
+      "text": "¿Querés venir con nosotros?",
+      "translation": "우리랑 같이 갈래?",
+      "situation": "약속에 함께 가자고 제안할 때",
+      "words": [
+        {
+          "word": "Querés",
+          "pos": "동사",
+          "meaning": "원하다",
+          "ipa": "keˈɾes",
+          "lemma": "querer",
+          "note": "vos 현재형 (tú quieres → vos querés)"
+        },
+        {
+          "word": "venir",
+          "pos": "동사",
+          "meaning": "오다",
+          "ipa": "beˈniɾ"
+        },
+        {
+          "word": "nosotros",
+          "pos": "대명사",
+          "meaning": "우리",
+          "ipa": "noˈsotɾos"
+        }
+      ],
+      "tip": "¿Querés + 동사원형? = ~할래? / ~하고 싶어? ¿Querés comer?, ¿Querés salir?처럼 제안할 때 아주 유용해요.",
+      "reading": "¿께레스 베니르 꼰 노소뜨로스?"
+    },
+    {
+      "id": "es-20261213-4",
+      "text": "¡Buenísimo, voy con ustedes!",
+      "translation": "아주 좋아, 너희랑 갈게!",
+      "situation": "제안에 흔쾌히 수락할 때",
+      "words": [
+        {
+          "word": "Buenísimo",
+          "pos": "형용사",
+          "meaning": "아주 좋은",
+          "ipa": "bweˈnisimo",
+          "lemma": "bueno"
+        },
+        {
+          "word": "voy",
+          "pos": "동사",
+          "meaning": "가다",
+          "ipa": "boj",
+          "lemma": "ir",
+          "note": "yo 현재형"
+        },
+        {
+          "word": "ustedes",
+          "pos": "대명사",
+          "meaning": "너희들",
+          "ipa": "usˈteðes",
+          "note": "라틴아메리카에서는 vosotros 대신 항상 ustedes를 써요"
+        }
+      ],
+      "tip": "Buenísimo는 '정말 좋다, 최고야'라는 감탄사로 상대방의 제안을 기쁘게 받아들일 때 써요.",
+      "reading": "¡부에니시모, 보이 꼰 우스떼데스!"
+    },
+    {
+      "id": "es-20261213-5",
+      "text": "¿A qué hora nos vemos?",
+      "translation": "몇 시에 볼까?",
+      "situation": "약속 시간을 정할 때",
+      "words": [
+        {
+          "word": "qué",
+          "pos": "의문사",
+          "meaning": "무슨",
+          "ipa": "ke"
+        },
+        {
+          "word": "hora",
+          "pos": "명사",
+          "meaning": "시간, 시각",
+          "ipa": "ˈoɾa"
+        },
+        {
+          "word": "vemos",
+          "pos": "동사",
+          "meaning": "보다, 만나다",
+          "ipa": "ˈbemos",
+          "lemma": "ver",
+          "note": "nosotros 현재형"
+        }
+      ],
+      "tip": "¿A qué hora + 동사? = 몇 시에 ~해? ¿A qué hora salimos?(몇 시에 출발해?)처럼 구체적인 시간을 물을 때 기본이 되는 패턴이에요.",
+      "reading": "¿아 께 오라 노스 베모스?"
+    }
+  ]
+}

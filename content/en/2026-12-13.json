@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-13",
+  "language": "en",
+  "theme": "주말 계획",
+  "level": "초급~중급",
+  "sentences": [
+    {
+      "id": "en-20261213-1",
+      "text": "Do you have anything fun lined up this weekend?",
+      "translation": "이번 주말에 뭐 재미있는 계획 있어?",
+      "situation": "주말 계획 물어볼 때",
+      "words": [
+        {
+          "word": "lined up",
+          "pos": "동사",
+          "meaning": "예정된, 계획된",
+          "ipa": "laɪnd ʌp",
+          "lemma": "line up"
+        }
+      ],
+      "tip": "'have ~ lined up'은 일정이나 계획이 잡혀 있을 때 자주 쓰는 표현이에요."
+    },
+    {
+      "id": "en-20261213-2",
+      "text": "I'm thinking of having a quiet weekend in.",
+      "translation": "집에서 조용히 주말을 보낼까 해.",
+      "situation": "주말 계획 말할 때",
+      "words": [
+        {
+          "word": "thinking of",
+          "pos": "동사",
+          "meaning": "~할까 생각 중인",
+          "ipa": "ˈθɪŋkɪŋ ʌv",
+          "lemma": "think of"
+        },
+        {
+          "word": "weekend in",
+          "pos": "명사",
+          "meaning": "집에서 보내는 주말",
+          "ipa": "ˈwiːkˌɛnd ɪn"
+        }
+      ],
+      "tip": "'weekend in'은 밖에 나가지 않고 집에서 머무는 주말을 뜻해요."
+    },
+    {
+      "id": "en-20261213-3",
+      "text": "A few of us are going hiking on Sunday.",
+      "translation": "우리 몇 명이서 일요일에 등산 가기로 했어.",
+      "situation": "야외 활동을 제안할 때",
+      "words": [
+        {
+          "word": "hiking",
+          "pos": "명사",
+          "meaning": "등산, 하이킹",
+          "ipa": "ˈhaɪkɪŋ",
+          "lemma": "hike"
+        }
+      ],
+      "tip": "가까운 확정된 미래 일정을 말할 때 현재진행형(be -ing)을 씁니다."
+    },
+    {
+      "id": "en-20261213-4",
+      "text": "That sounds fun, mind if I tag along?",
+      "translation": "재미있겠다, 나도 같이 따라가도 돼?",
+      "situation": "동행 여부를 물어볼 때",
+      "words": [
+        {
+          "word": "mind if",
+          "pos": "접속사",
+          "meaning": "~해도 괜찮을까",
+          "ipa": "maɪnd ɪf"
+        },
+        {
+          "word": "tag along",
+          "pos": "동사",
+          "meaning": "따라가다, 동행하다",
+          "ipa": "tæɡ əˈlɔŋ"
+        }
+      ],
+      "tip": "'tag along'은 다른 사람의 계획이나 외출에 합류할 때 쓰는 친근한 표현이에요."
+    },
+    {
+      "id": "en-20261213-5",
+      "text": "Of course, the more the merrier!",
+      "translation": "당연하지, 사람이 많을수록 더 좋지!",
+      "situation": "합류를 환영할 때",
+      "words": [
+        {
+          "word": "the more the merrier",
+          "pos": "관용구",
+          "meaning": "사람이 많을수록 더 좋다",
+          "ipa": "ðə mɔr ðə ˈmɛriər"
+        }
+      ],
+      "tip": "모임에 누군가 같이 가고 싶다고 할 때 반갑게 화답하는 대표적인 관용구예요."
+    }
+  ]
+}
