@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-14",
+  "language": "es",
+  "theme": "친구 사귀기",
+  "level": "완전 초급",
+  "sentences": [
+    {
+      "id": "es-20261214-1",
+      "text": "Hola, ¿sos nuevo acá?",
+      "translation": "안녕, 너 여기 새로 왔어?",
+      "situation": "새로 온 사람에게 말걸 때",
+      "words": [
+        {
+          "word": "sos",
+          "pos": "동사",
+          "meaning": "~이다",
+          "ipa": "sos",
+          "lemma": "ser",
+          "note": "vos 현재형 (tú eres → vos sos)"
+        },
+        {
+          "word": "nuevo",
+          "pos": "형용사",
+          "meaning": "새로운",
+          "ipa": "ˈnweβo"
+        },
+        {
+          "word": "acá",
+          "pos": "부사",
+          "meaning": "여기",
+          "ipa": "aˈka",
+          "note": "스페인(aquí)보다 아르헨티나에서 일상적으로 씀"
+        }
+      ],
+      "tip": "'sos + 형용사'는 vos(너)에게 상태나 신분을 물어볼 때 쓰는 패턴이에요.",
+      "reading": "올라, ¿소스 누에보 아까?"
+    },
+    {
+      "id": "es-20261214-2",
+      "text": "Sí, busco amigos acá.",
+      "translation": "응, 나 여기서 친구를 찾고 있어.",
+      "situation": "상황을 설명할 때",
+      "words": [
+        {
+          "word": "busco",
+          "pos": "동사",
+          "meaning": "찾다",
+          "ipa": "ˈbusko",
+          "lemma": "buscar",
+          "note": "yo 현재형"
+        },
+        {
+          "word": "amigos",
+          "pos": "명사",
+          "meaning": "친구들",
+          "ipa": "aˈmiɣos",
+          "lemma": "amigo"
+        },
+        {
+          "word": "acá",
+          "pos": "부사",
+          "meaning": "여기",
+          "ipa": "aˈka"
+        }
+      ],
+      "tip": "'busco + 명사'는 '~을 찾고 있어요'라는 뜻의 기본 패턴이에요.",
+      "reading": "시, 부스꼬 아미고스 아까."
+    },
+    {
+      "id": "es-20261214-3",
+      "text": "Yo también quiero hacer amigos.",
+      "translation": "나도 친구들을 사귀고 싶어.",
+      "situation": "공감하며 이야기할 때",
+      "words": [
+        {
+          "word": "también",
+          "pos": "부사",
+          "meaning": "~도, 또한",
+          "ipa": "tamˈbjen"
+        },
+        {
+          "word": "quiero",
+          "pos": "동사",
+          "meaning": "원하다",
+          "ipa": "ˈkjeɾo",
+          "lemma": "querer",
+          "note": "yo 현재형"
+        },
+        {
+          "word": "hacer",
+          "pos": "동사",
+          "meaning": "만들다, 사귀다",
+          "ipa": "aˈseɾ",
+          "note": "seseo로 c가 [s] 발음"
+        }
+      ],
+      "tip": "'quiero + 동사원형'은 '~하고 싶어요'라는 바람을 나타낼 때 써요.",
+      "reading": "쇼 땀비엔 끼에로 아세르 아미고스."
+    },
+    {
+      "id": "es-20261214-4",
+      "text": "¿Querés tomar un café?",
+      "translation": "커피 한잔 마실래?",
+      "situation": "친해지려고 제안할 때",
+      "words": [
+        {
+          "word": "Querés",
+          "pos": "동사",
+          "meaning": "원하다, ~할래",
+          "ipa": "keˈɾes",
+          "lemma": "querer",
+          "note": "vos 현재형 (tú quieres → vos querés)"
+        },
+        {
+          "word": "tomar",
+          "pos": "동사",
+          "meaning": "마시다",
+          "ipa": "toˈmaɾ"
+        },
+        {
+          "word": "café",
+          "pos": "명사",
+          "meaning": "커피",
+          "ipa": "kaˈfe"
+        }
+      ],
+      "tip": "'¿Querés + 동사원형?'은 상대에게 가볍게 '~할래?'라고 제안하는 패턴이에요.",
+      "reading": "¿께레스 또마르 운 까페?"
+    },
+    {
+      "id": "es-20261214-5",
+      "text": "¡Buenísimo, vamos a charlar!",
+      "translation": "아주 좋아, 우리 이야기 나누자!",
+      "situation": "제안에 흔쾌히 응할 때",
+      "words": [
+        {
+          "word": "Buenísimo",
+          "pos": "형용사",
+          "meaning": "아주 좋은",
+          "ipa": "bweˈnisimo",
+          "lemma": "bueno"
+        },
+        {
+          "word": "vamos",
+          "pos": "동사",
+          "meaning": "가다, 우리 ~하자",
+          "ipa": "ˈbamos",
+          "lemma": "ir",
+          "note": "nosotros 현재형"
+        },
+        {
+          "word": "charlar",
+          "pos": "동사",
+          "meaning": "이야기하다, 수다 떨다",
+          "ipa": "tʃaɾˈlaɾ"
+        }
+      ],
+      "tip": "'vamos a + 동사원형'은 '우리 ~하자'라고 다 함께 무언가를 하자고 할 때 써요.",
+      "reading": "¡부에니시모, 바모스 아 차르라르!"
+    }
+  ]
+}

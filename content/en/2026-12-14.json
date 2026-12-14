@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-14",
+  "language": "en",
+  "theme": "친구 사귀기",
+  "level": "초급~중급",
+  "sentences": [
+    {
+      "id": "en-20261214-1",
+      "text": "I don't think we've officially met yet.",
+      "translation": "우리 아직 정식으로 인사 나눈 적 없죠.",
+      "situation": "모임에서 먼저 다가가 인사할 때",
+      "words": [
+        {
+          "word": "officially",
+          "pos": "부사",
+          "meaning": "공식적으로, 제대로",
+          "ipa": "əˈfɪʃəli"
+        },
+        {
+          "word": "met",
+          "pos": "동사",
+          "meaning": "인사하다, 만나다",
+          "ipa": "mɛt",
+          "lemma": "meet"
+        }
+      ],
+      "tip": "어색함을 깨고 자연스럽게 먼저 통성명을 시작할 때 쓰기 좋은 정중한 표현이에요."
+    },
+    {
+      "id": "en-20261214-2",
+      "text": "So, what brought you to the city?",
+      "translation": "그나저나, 어쩌다 이 도시로 오시게 된 거예요?",
+      "situation": "이사나 방문 계기를 물을 때",
+      "words": [
+        {
+          "word": "brought",
+          "pos": "동사",
+          "meaning": "데려오다, 이끌다",
+          "ipa": "brɔt",
+          "lemma": "bring"
+        },
+        {
+          "word": "city",
+          "pos": "명사",
+          "meaning": "도시",
+          "ipa": "ˈsɪti"
+        }
+      ],
+      "tip": "상대방이 이곳에 살게 되거나 방문하게 된 계기를 묻는 흔한 대화 시작 표현이에요."
+    },
+    {
+      "id": "en-20261214-3",
+      "text": "It sounds like we have a lot in common!",
+      "translation": "우리 공통점이 정말 많은 것 같네요!",
+      "situation": "관심사가 통했을 때",
+      "words": [
+        {
+          "word": "sounds like",
+          "pos": "숙어",
+          "meaning": "~인 것 같다",
+          "ipa": "saʊndz laɪk",
+          "lemma": "sound like"
+        },
+        {
+          "word": "in common",
+          "pos": "숙어",
+          "meaning": "공통으로",
+          "ipa": "ɪn ˈkɑmən"
+        }
+      ],
+      "tip": "'have a lot in common'은 취향이나 관심사가 비슷할 때 아주 자주 쓰는 숙어예요."
+    },
+    {
+      "id": "en-20261214-4",
+      "text": "Do you want to swap numbers real quick?",
+      "translation": "우리 얼른 번호 교환할래요?",
+      "situation": "연락처를 교환하자고 할 때",
+      "words": [
+        {
+          "word": "swap",
+          "pos": "동사",
+          "meaning": "교환하다",
+          "ipa": "swɑp"
+        },
+        {
+          "word": "real quick",
+          "pos": "부사구",
+          "meaning": "얼른, 잠깐",
+          "ipa": "ˈriəl kwɪk",
+          "note": "미국 구어에서 quickly 대신 자주 쓰여요."
+        }
+      ],
+      "tip": "'swap numbers'는 전화번호를 주고받는다는 캐주얼한 표현이에요."
+    },
+    {
+      "id": "en-20261214-5",
+      "text": "Text me whenever you're in the neighborhood!",
+      "translation": "이 근처 올 일 있으면 언제든 문자해요!",
+      "situation": "다음 만남을 기약할 때",
+      "words": [
+        {
+          "word": "whenever",
+          "pos": "접속사",
+          "meaning": "~할 때는 언제든",
+          "ipa": "wɛnˈɛvər"
+        },
+        {
+          "word": "neighborhood",
+          "pos": "명사",
+          "meaning": "동네, 근처",
+          "ipa": "ˈneɪbərˌhʊd",
+          "note": "영국 영어로는 neighbourhood로 써요."
+        }
+      ],
+      "tip": "부담 없이 다시 만나자는 뜻을 전하는 따뜻하고 친근한 마무리 인사예요."
+    }
+  ]
+}
