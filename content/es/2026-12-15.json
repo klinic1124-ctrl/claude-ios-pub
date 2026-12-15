@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-15",
+  "language": "es",
+  "theme": "돈·계산",
+  "level": "완전 초급",
+  "sentences": [
+    {
+      "id": "es-20261215-1",
+      "text": "¿Aceptás pago con QR?",
+      "translation": "QR로 결제 받으시나요?",
+      "situation": "결제 방식 문의",
+      "words": [
+        {
+          "word": "Aceptás",
+          "pos": "동사",
+          "meaning": "받다, 수락하다",
+          "ipa": "a.sepˈtas",
+          "lemma": "aceptar",
+          "note": "vos 현재형 (tú aceptas → vos aceptás)"
+        },
+        {
+          "word": "pago",
+          "pos": "명사",
+          "meaning": "결제, 지불",
+          "ipa": "ˈpa.ɣo"
+        },
+        {
+          "word": "QR",
+          "pos": "명사",
+          "meaning": "큐알",
+          "ipa": "kuˈe.ɾe"
+        }
+      ],
+      "tip": "Aceptás + 명사 = ~을 받나요? 결제 수단을 물어볼 때 쓸 수 있어요.",
+      "reading": "¿아세쁘따스 빠고 꼰 르?"
+    },
+    {
+      "id": "es-20261215-2",
+      "text": "No tengo efectivo ahora.",
+      "translation": "지금 현금이 없어요.",
+      "situation": "현금 부족 설명",
+      "words": [
+        {
+          "word": "tengo",
+          "pos": "동사",
+          "meaning": "가지다",
+          "ipa": "ˈteŋ.ɡo",
+          "lemma": "tener"
+        },
+        {
+          "word": "efectivo",
+          "pos": "명사",
+          "meaning": "현금",
+          "ipa": "e.fekˈti.βo"
+        },
+        {
+          "word": "ahora",
+          "pos": "부사",
+          "meaning": "지금",
+          "ipa": "aˈo.ɾa"
+        }
+      ],
+      "tip": "No tengo + 명사 = ~가 없어요. 가진 것이나 물건이 없을 때 유용해요.",
+      "reading": "노 뗀고 에페끄띠보 아오라."
+    },
+    {
+      "id": "es-20261215-3",
+      "text": "¿Me hacés descuento?",
+      "translation": "할인해 주시나요?",
+      "situation": "할인 요청",
+      "words": [
+        {
+          "word": "Me",
+          "pos": "대명사",
+          "meaning": "나에게",
+          "ipa": "me",
+          "lemma": "yo"
+        },
+        {
+          "word": "hacés",
+          "pos": "동사",
+          "meaning": "하다",
+          "ipa": "aˈses",
+          "lemma": "hacer",
+          "note": "vos 현재형 (tú haces → vos hacés)"
+        },
+        {
+          "word": "descuento",
+          "pos": "명사",
+          "meaning": "할인",
+          "ipa": "desˈkwen.to"
+        }
+      ],
+      "tip": "¿Me hacés + 명사? = 제게 ~를 해 주나요? 부탁할 때 쓰는 찰진 표현이에요.",
+      "reading": "¿메 아세스 데스꾸엔또?"
+    },
+    {
+      "id": "es-20261215-4",
+      "text": "¿Querés el ticket?",
+      "translation": "영수증 드릴까요?",
+      "situation": "영수증 확인",
+      "words": [
+        {
+          "word": "Querés",
+          "pos": "동사",
+          "meaning": "원하다",
+          "ipa": "keˈɾes",
+          "lemma": "querer",
+          "note": "vos 현재형 (tú quieres → vos querés)"
+        },
+        {
+          "word": "ticket",
+          "pos": "명사",
+          "meaning": "영수증",
+          "ipa": "ˈti.ket",
+          "note": "스페인: factura 또는 recibo"
+        }
+      ],
+      "tip": "¿Querés + 명사? = ~를 원하니? 상대의 의사를 물어볼 때 자주 써요.",
+      "reading": "¿께레스 엘 띠끄께뜨?"
+    },
+    {
+      "id": "es-20261215-5",
+      "text": "Acá tenés el vuelto.",
+      "translation": "여기 거스름돈이요.",
+      "situation": "거스름돈 건네기",
+      "words": [
+        {
+          "word": "Acá",
+          "pos": "부사",
+          "meaning": "여기",
+          "ipa": "aˈka",
+          "note": "스페인: aquí"
+        },
+        {
+          "word": "tenés",
+          "pos": "동사",
+          "meaning": "가지다",
+          "ipa": "teˈnes",
+          "lemma": "tener",
+          "note": "vos 현재형 (tú tienes → vos tenés)"
+        },
+        {
+          "word": "vuelto",
+          "pos": "명사",
+          "meaning": "거스름돈",
+          "ipa": "ˈbwel.to",
+          "note": "스페인: cambio"
+        }
+      ],
+      "tip": "Acá tenés + 명사 = 여기 ~가 있어요. 물건이나 돈을 건넬 때 써요.",
+      "reading": "아까 떼네스 엘 부엘또."
+    }
+  ]
+}

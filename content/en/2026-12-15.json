@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-15",
+  "language": "en",
+  "theme": "돈·계산",
+  "level": "초급~중급",
+  "sentences": [
+    {
+      "id": "en-20261215-1",
+      "text": "Do you take contactless payment here?",
+      "translation": "여기서 비접촉 결제가 되나요?",
+      "situation": "결제 수단 문의",
+      "words": [
+        {
+          "word": "contactless payment",
+          "pos": "명사",
+          "meaning": "비접촉 결제",
+          "ipa": "ˈkɑntæktləs ˈpeɪmənt",
+          "note": "주로 카드나 폰을 갖다 대는 결제를 뜻해요."
+        }
+      ],
+      "tip": "카드나 스마트폰을 태스킹하는 방식을 물어볼 때 자주 씁니다."
+    },
+    {
+      "id": "en-20261215-2",
+      "text": "Just tap your card on the reader.",
+      "translation": "단말기에 카드를 그냥 대시면 됩니다.",
+      "situation": "결제 진행 안내",
+      "words": [
+        {
+          "word": "tap",
+          "pos": "동사",
+          "meaning": "(카드를 단말기에) 대다",
+          "ipa": "tæp",
+          "note": "긁거나 꽂지 않고 톡 대는 것을 말해요."
+        },
+        {
+          "word": "reader",
+          "pos": "명사",
+          "meaning": "리더기, 단말기",
+          "ipa": "ˈridər"
+        }
+      ],
+      "tip": "탭하여 결제하는 방식일 때 간단히 안내하는 표현입니다."
+    },
+    {
+      "id": "en-20261215-3",
+      "text": "Would you like your receipt in your email?",
+      "translation": "영수증을 이메일로 받아보시겠어요?",
+      "situation": "영수증 발급 확인",
+      "words": [
+        {
+          "word": "receipt",
+          "pos": "명사",
+          "meaning": "영수증",
+          "ipa": "rɪˈsit",
+          "note": "묵음 'p' 발음에 주의하세요."
+        }
+      ],
+      "tip": "종이 대신 디지털 영수증을 원할 때 직원이 묻는 질문입니다."
+    },
+    {
+      "id": "en-20261215-4",
+      "text": "I think I was overcharged on this item.",
+      "translation": "이 물건 가격이 더 많이 청구된 것 같아요.",
+      "situation": "요금 오류 항의",
+      "words": [
+        {
+          "word": "overcharged",
+          "pos": "동사",
+          "meaning": "요금을 과다 청구하다",
+          "ipa": "ˌoʊvərˈtʃɑrdʒd",
+          "lemma": "overcharge",
+          "note": "돈을 더 많이 매겼다는 뜻이에요."
+        }
+      ],
+      "tip": "계산이 잘못되었을 때 정중하게 지적하는 표현입니다."
+    },
+    {
+      "id": "en-20261215-5",
+      "text": "Let me ring that up again and fix it.",
+      "translation": "다시 찍어서 바로잡아 드릴게요.",
+      "situation": "오류 정정",
+      "words": [
+        {
+          "word": "ring",
+          "pos": "동사",
+          "meaning": "(금전등록기에) 계산하다",
+          "ipa": "rɪŋ",
+          "lemma": "ring up",
+          "note": "ring up으로 쓰여 물건 가격을 입력하다는 뜻이 됩니다."
+        }
+      ],
+      "tip": "직원이 계산을 정정하겠다고 할 때 자주 쓰는 구동사입니다."
+    }
+  ]
+}
