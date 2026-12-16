@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-16",
+  "language": "es",
+  "theme": "불만·문제 해결",
+  "level": "완전 초급",
+  "sentences": [
+    {
+      "id": "es-20261216-1",
+      "text": "Che, no anda la ducha.",
+      "translation": "저기요, 샤워기가 작동하지 않아요.",
+      "situation": "샤워기 고장을 알릴 때",
+      "words": [
+        {
+          "word": "Che",
+          "pos": "감탄사",
+          "meaning": "저기요, 얘",
+          "ipa": "tʃe",
+          "note": "아르헨티나에서 상대방을 부르거나 주의를 끌 때 쓰는 말이에요."
+        },
+        {
+          "word": "anda",
+          "pos": "동사",
+          "meaning": "작동하다, 가다",
+          "ipa": "ˈanda",
+          "lemma": "andar",
+          "note": "아르헨티나에서는 기계가 '작동하다'라는 뜻으로 아주 자주 써요."
+        },
+        {
+          "word": "ducha",
+          "pos": "명사",
+          "meaning": "샤워기, 샤워",
+          "ipa": "ˈdutʃa"
+        }
+      ],
+      "tip": "No anda + 명사 = ~이 작동하지 않아요. 아르헨티나에서는 기계가 고장 났을 때 'no anda'를 가장 흔히 써요.",
+      "reading": "체, 노 안다 라 두차."
+    },
+    {
+      "id": "es-20261216-2",
+      "text": "No sale agua caliente.",
+      "translation": "따뜻한 물이 안 나와요.",
+      "situation": "온수가 안 나온다고 할 때",
+      "words": [
+        {
+          "word": "sale",
+          "pos": "동사",
+          "meaning": "나오다",
+          "ipa": "ˈsale",
+          "lemma": "salir"
+        },
+        {
+          "word": "agua",
+          "pos": "명사",
+          "meaning": "물",
+          "ipa": "ˈaɣwa"
+        },
+        {
+          "word": "caliente",
+          "pos": "형용사",
+          "meaning": "뜨거운, 따뜻한",
+          "ipa": "kaˈljente"
+        }
+      ],
+      "tip": "No sale + 명사 = ~이 나오지 않아요. 물이나 음료 등이 수도꼭지 등에서 안 나올 때 써요.",
+      "reading": "노 살레 아구아 깔리엔떼."
+    },
+    {
+      "id": "es-20261216-3",
+      "text": "Voy a llamar al técnico.",
+      "translation": "제가 기사님을 부를게요.",
+      "situation": "기사를 부르겠다고 할 때",
+      "words": [
+        {
+          "word": "llamar",
+          "pos": "동사",
+          "meaning": "부르다, 전화하다",
+          "ipa": "ʃaˈmaɾ",
+          "note": "아르헨티나에서는 ll을 [ʃ](쉬)로 발음해요."
+        },
+        {
+          "word": "técnico",
+          "pos": "명사",
+          "meaning": "기사, 수리공",
+          "ipa": "ˈtekniko"
+        }
+      ],
+      "tip": "Voy a + 동사원형 = ~할게요. 본인이 앞으로 취할 조치를 간단하게 말할 때 써요.",
+      "reading": "보이 아 샤마르 알 떼끄니꼬."
+    },
+    {
+      "id": "es-20261216-4",
+      "text": "¿Podés revisar ahora?",
+      "translation": "지금 확인해 줄 수 있어요?",
+      "situation": "지금 봐줄 수 있는지 물을 때",
+      "words": [
+        {
+          "word": "Podés",
+          "pos": "동사",
+          "meaning": "할 수 있다",
+          "ipa": "poˈdes",
+          "lemma": "poder",
+          "note": "vos 현재형 (tú puedes → vos podés)"
+        },
+        {
+          "word": "revisar",
+          "pos": "동사",
+          "meaning": "확인하다, 점검하다",
+          "ipa": "reβiˈsaɾ"
+        },
+        {
+          "word": "ahora",
+          "pos": "부사",
+          "meaning": "지금",
+          "ipa": "aˈoɾa"
+        }
+      ],
+      "tip": "¿Podés + 동사원형? = ~해 줄 수 있어? 상대방에게 점검이나 도움을 요청할 때 쓰는 기본 표현이에요.",
+      "reading": "¿뽀데스 레비사르 아오라?"
+    },
+    {
+      "id": "es-20261216-5",
+      "text": "Dale, voy enseguida.",
+      "translation": "네, 바로 갈게요.",
+      "situation": "곧 가겠다고 안심시킬 때",
+      "words": [
+        {
+          "word": "Dale",
+          "pos": "감탄사",
+          "meaning": "알겠어, 그래",
+          "ipa": "ˈdale",
+          "note": "아르헨티나에서 수락이나 동의를 나타낼 때 써요."
+        },
+        {
+          "word": "voy",
+          "pos": "동사",
+          "meaning": "가다",
+          "ipa": "boj",
+          "lemma": "ir"
+        },
+        {
+          "word": "enseguida",
+          "pos": "부사",
+          "meaning": "곧, 바로",
+          "ipa": "enseˈɣiða"
+        }
+      ],
+      "tip": "Voy enseguida = 바로 갈게요. 부름에 응답하거나 곧 행동할 때 자주 쓰는 표현이에요.",
+      "reading": "달레, 보이 엔세기다."
+    }
+  ]
+}

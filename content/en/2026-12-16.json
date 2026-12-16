@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-16",
+  "language": "en",
+  "theme": "불만·문제 해결",
+  "level": "초급~중급",
+  "sentences": [
+    {
+      "id": "en-20261216-1",
+      "text": "The item I received doesn't match the description.",
+      "translation": "받은 물건이 상품 설명과 일치하지 않아요.",
+      "situation": "받은 상품에 문제가 있을 때",
+      "words": [
+        {
+          "word": "item",
+          "pos": "명사",
+          "meaning": "물품, 상품",
+          "ipa": "ˈaɪtəm"
+        },
+        {
+          "word": "match",
+          "pos": "동사",
+          "meaning": "일치하다, 맞다",
+          "ipa": "mætʃ"
+        },
+        {
+          "word": "description",
+          "pos": "명사",
+          "meaning": "설명, 제품 안내",
+          "ipa": "dɪˈskrɪpʃən"
+        }
+      ],
+      "tip": "'doesn't match ~'는 설명, 사진, 기대치와 '일치하지 않다'고 말할 때 자주 써요."
+    },
+    {
+      "id": "en-20261216-2",
+      "text": "I'm so sorry for the mix-up on our end.",
+      "translation": "저희 쪽 실수로 혼선을 드려 정말 죄송합니다.",
+      "situation": "실수를 인정하고 사과할 때",
+      "words": [
+        {
+          "word": "mix-up",
+          "pos": "명사",
+          "meaning": "착오, 혼선, 실수",
+          "ipa": "ˈmɪksˌʌp"
+        },
+        {
+          "word": "on our end",
+          "pos": "관용구",
+          "meaning": "저희 쪽에서",
+          "ipa": "ɑn ˈaʊər ɛnd"
+        }
+      ],
+      "tip": "'on our end'는 '저희 측에서'라는 의미로 서비스나 비즈니스 대화에서 유용하게 쓰여요."
+    },
+    {
+      "id": "en-20261216-3",
+      "text": "Could you look into this as soon as possible?",
+      "translation": "이 문제 최대한 빨리 알아봐 주실 수 있나요?",
+      "situation": "빠른 조치를 요청할 때",
+      "words": [
+        {
+          "word": "look into",
+          "pos": "구동사",
+          "meaning": "~을 조사하다, 알아보다",
+          "ipa": "lʊk ˈɪntu"
+        },
+        {
+          "word": "as soon as possible",
+          "pos": "부사구",
+          "meaning": "가능한 한 빨리",
+          "ipa": "æz sun æz ˈpɑsəbəl",
+          "note": "일상에서는 약어 ASAP(에이샙)으로도 자주 표현해요."
+        }
+      ],
+      "tip": "'look into'는 어떤 문제를 '조사하다' 또는 '알아보다'라는 뜻의 대표적인 구동사예요."
+    },
+    {
+      "id": "en-20261216-4",
+      "text": "We'll send a replacement right away free of charge.",
+      "translation": "무료로 교환품을 바로 보내드리겠습니다.",
+      "situation": "해결책을 제시해 줄 때",
+      "words": [
+        {
+          "word": "replacement",
+          "pos": "명사",
+          "meaning": "교환품, 대체품",
+          "ipa": "rɪˈpleɪsmənt"
+        },
+        {
+          "word": "free of charge",
+          "pos": "부사구",
+          "meaning": "무료로",
+          "ipa": "fri əv tʃɑrdʒ"
+        }
+      ],
+      "tip": "'free of charge'는 '무료로'라는 뜻으로 흔히 쓰는 격식 있는 표현이에요."
+    },
+    {
+      "id": "en-20261216-5",
+      "text": "Thanks for sorting this out so quickly.",
+      "translation": "이렇게 빨리 해결해 주셔서 감사해요.",
+      "situation": "문제가 잘 해결되었을 때",
+      "words": [
+        {
+          "word": "sorting",
+          "pos": "동사",
+          "meaning": "해결하다, 정리하다",
+          "ipa": "sɔrtɪŋ",
+          "lemma": "sort",
+          "note": "영국에서도 'sort out'을 문제를 해결한다는 의미로 매우 널리 써요."
+        },
+        {
+          "word": "quickly",
+          "pos": "부사",
+          "meaning": "신속하게, 빨리",
+          "ipa": "ˈkwɪkli"
+        }
+      ],
+      "tip": "'sort out'은 꼬이거나 곤란한 문제를 '해결하다'라는 뜻으로 원어민들이 자주 써요."
+    }
+  ]
+}
