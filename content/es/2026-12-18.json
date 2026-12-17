@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-18",
+  "language": "es",
+  "theme": "가족 이야기",
+  "level": "완전 초급",
+  "sentences": [
+    {
+      "id": "es-20261218-1",
+      "text": "¿Vivís con tu familia?",
+      "translation": "너 가족이랑 같이 살아?",
+      "situation": "가족과 사는지 물을 때",
+      "words": [
+        {
+          "word": "Vivís",
+          "pos": "동사",
+          "meaning": "(네가) 살다",
+          "ipa": "biˈβis",
+          "lemma": "vivir",
+          "note": "vos 현재형 (tú vives → vos vivís)"
+        },
+        {
+          "word": "tu",
+          "pos": "소유형용사",
+          "meaning": "너의",
+          "ipa": "tu"
+        },
+        {
+          "word": "familia",
+          "pos": "명사",
+          "meaning": "가족",
+          "ipa": "faˈmilja"
+        }
+      ],
+      "tip": "Vivís con + 명사 = ~와 같이 사니? (Vivís con amigos?처럼 응용할 수 있어요)",
+      "reading": "¿비비스 꼰 뚜 파밀리아?"
+    },
+    {
+      "id": "es-20261218-2",
+      "text": "Vivo con mis padres.",
+      "translation": "나 부모님이랑 같이 살아.",
+      "situation": "부모님과 산다고 답할 때",
+      "words": [
+        {
+          "word": "Vivo",
+          "pos": "동사",
+          "meaning": "(내가) 살다",
+          "ipa": "ˈbiβo",
+          "lemma": "vivir"
+        },
+        {
+          "word": "mis",
+          "pos": "소유형용사",
+          "meaning": "나의 (복수)",
+          "ipa": "mis",
+          "lemma": "mi"
+        },
+        {
+          "word": "padres",
+          "pos": "명사",
+          "meaning": "부모님",
+          "ipa": "ˈpaðɾes",
+          "lemma": "padre"
+        }
+      ],
+      "tip": "Vivo con + 명사 = ~와 함께 살아요. (Vivo solo는 '혼자 살아요'라는 뜻이에요)",
+      "reading": "비보 꼰 미스 빠드레스."
+    },
+    {
+      "id": "es-20261218-3",
+      "text": "¿Cuántos hermanos tenés vos?",
+      "translation": "너는 형제자매가 몇 명 있어?",
+      "situation": "형제자매 수를 물어볼 때",
+      "words": [
+        {
+          "word": "Cuántos",
+          "pos": "형용사",
+          "meaning": "얼마나 많은",
+          "ipa": "ˈkwantos",
+          "lemma": "cuánto"
+        },
+        {
+          "word": "hermanos",
+          "pos": "명사",
+          "meaning": "형제자매",
+          "ipa": "eɾˈmanos",
+          "lemma": "hermano"
+        },
+        {
+          "word": "tenés",
+          "pos": "동사",
+          "meaning": "(네가) 가지고 있다",
+          "ipa": "teˈnes",
+          "lemma": "tener",
+          "note": "vos 현재형 (tú tienes → vos tenés)"
+        },
+        {
+          "word": "vos",
+          "pos": "대명사",
+          "meaning": "너",
+          "ipa": "bos",
+          "note": "아르헨티나에서 tú 대신 쓰는 2인칭 단수"
+        }
+      ],
+      "tip": "¿Cuántos + 복수 명사 + tenés? = ~가 몇 개/몇 명 있니?라는 뜻이에요.",
+      "reading": "¿꾸안또스 에르마노스 떼네스 보스?"
+    },
+    {
+      "id": "es-20261218-4",
+      "text": "Tengo dos hermanos mayores.",
+      "translation": "나 손위 형제가 두 명 있어.",
+      "situation": "형제관계를 알려줄 때",
+      "words": [
+        {
+          "word": "Tengo",
+          "pos": "동사",
+          "meaning": "(내가) 가지고 있다",
+          "ipa": "ˈteŋɡo",
+          "lemma": "tener"
+        },
+        {
+          "word": "dos",
+          "pos": "수사",
+          "meaning": "둘, 두 명",
+          "ipa": "dos"
+        },
+        {
+          "word": "mayores",
+          "pos": "형용사",
+          "meaning": "나이가 더 많은",
+          "ipa": "maˈʃoɾes",
+          "lemma": "mayor",
+          "note": "아르헨티나 발음 (y를 [ʃ]로 발음)"
+        }
+      ],
+      "tip": "hermanos mayores는 나이가 더 많은 형제(형, 오빠, 누나 등)를 가리켜요.",
+      "reading": "뗀고 도스 에르마노스 마쇼레스."
+    },
+    {
+      "id": "es-20261218-5",
+      "text": "Mis abuelos viven cerca.",
+      "translation": "우리 조부모님은 가까이 사셔.",
+      "situation": "조부모님 사는 곳을 말할 때",
+      "words": [
+        {
+          "word": "abuelos",
+          "pos": "명사",
+          "meaning": "조부모님, 할아버지 할머니",
+          "ipa": "aˈβwelos",
+          "lemma": "abuelo"
+        },
+        {
+          "word": "viven",
+          "pos": "동사",
+          "meaning": "(그들이) 살다",
+          "ipa": "ˈbiβen",
+          "lemma": "vivir"
+        },
+        {
+          "word": "cerca",
+          "pos": "부사",
+          "meaning": "가까이",
+          "ipa": "ˈseɾka"
+        }
+      ],
+      "tip": "cerca는 '가까이'라는 뜻으로, viven cerca는 '가까이 사신다'는 표현이에요.",
+      "reading": "미스 아부엘로스 비벤 세르까."
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-18",
+  "language": "en",
+  "theme": "가족 이야기",
+  "level": "초급~중급",
+  "sentences": [
+    {
+      "id": "en-20261218-1",
+      "text": "Are you close with your siblings?",
+      "translation": "형제자매분들이랑 사이가 가까워요?",
+      "situation": "형제 관계를 물어볼 때",
+      "words": [
+        {
+          "word": "siblings",
+          "pos": "명사",
+          "meaning": "형제자매",
+          "ipa": "ˈsɪblɪŋz",
+          "lemma": "sibling"
+        }
+      ],
+      "tip": "sibling은 남녀 구분 없이 형제자매를 두루 일컫는 단어예요."
+    },
+    {
+      "id": "en-20261218-2",
+      "text": "Yeah, my brother and I get along really well.",
+      "translation": "네, 남자 형제랑 정말 사이좋게 지내요.",
+      "situation": "형제와 사이가 좋다고 답할 때",
+      "words": [
+        {
+          "word": "get along",
+          "pos": "동사구",
+          "meaning": "사이좋게 지내다",
+          "ipa": "ɡɛt əˈlɔŋ"
+        }
+      ],
+      "tip": "get along은 누구와 '잘 지내다', '사이가 좋다'라는 의미의 필수 표현이에요."
+    },
+    {
+      "id": "en-20261218-3",
+      "text": "How often do you visit your folks?",
+      "translation": "부모님 뵈러는 얼마나 자주 가요?",
+      "situation": "부모님 방문 빈도를 물을 때",
+      "words": [
+        {
+          "word": "folks",
+          "pos": "명사",
+          "meaning": "부모님, 식구들",
+          "ipa": "foʊks",
+          "lemma": "folk"
+        }
+      ],
+      "tip": "folks는 일상 회화에서 parents 대신 친근하게 부모님을 부를 때 자주 써요."
+    },
+    {
+      "id": "en-20261218-4",
+      "text": "I try to head back home every couple of months.",
+      "translation": "두세 달에 한 번씩은 본가에 가려고 해요.",
+      "situation": "본가에 가는 주기를 말할 때",
+      "words": [
+        {
+          "word": "head back",
+          "pos": "동사구",
+          "meaning": "돌아가다, 향하다",
+          "ipa": "hɛd bæk"
+        },
+        {
+          "word": "couple of",
+          "pos": "형용사구",
+          "meaning": "둘셋의, 몇 개의",
+          "ipa": "ˈkʌpəl əv"
+        }
+      ],
+      "tip": "head back은 원래 있던 곳이나 집으로 '향하다', '돌아가다'를 뜻해요."
+    },
+    {
+      "id": "en-20261218-5",
+      "text": "Nothing beats spending quality time with family.",
+      "translation": "가족과 오붓한 시간을 보내는 것만 한 게 없죠.",
+      "situation": "가족 시간의 소중함을 말할 때",
+      "words": [
+        {
+          "word": "Nothing beats",
+          "pos": "숙어",
+          "meaning": "~만 한 게 없다, 최고다",
+          "ipa": "ˈnʌθɪŋ bits",
+          "lemma": "nothing beat"
+        },
+        {
+          "word": "quality time",
+          "pos": "명사구",
+          "meaning": "오붓하고 뜻깊은 시간",
+          "ipa": "ˈkwɑləti taɪm"
+        }
+      ],
+      "tip": "quality time은 진솔하게 대화하며 알차게 함께 보내는 시간을 뜻해요."
+    }
+  ]
+}
