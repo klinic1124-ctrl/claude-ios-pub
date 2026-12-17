@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-17",
+  "language": "en",
+  "theme": "축하·기념일",
+  "level": "초급~중급",
+  "sentences": [
+    {
+      "id": "en-20261217-1",
+      "text": "I heard the big news, huge congratulations!",
+      "translation": "큰 소식 들었어요, 진심으로 축하해요!",
+      "situation": "기쁜 소식을 듣고 축하할 때",
+      "words": [
+        {
+          "word": "huge",
+          "pos": "형용사",
+          "meaning": "엄청난, 큰",
+          "ipa": "hjuːdʒ"
+        },
+        {
+          "word": "congratulations",
+          "pos": "명사",
+          "meaning": "축하",
+          "ipa": "kənˌɡrætʃəˈleɪʃənz",
+          "lemma": "congratulation",
+          "note": "구어에서는 줄여서 'congrats'라고도 자주 써요."
+        }
+      ],
+      "tip": "'huge congratulations'는 친구나 지인에게 큰 축하를 보낼 때 자주 쓰는 표현이에요."
+    },
+    {
+      "id": "en-20261217-2",
+      "text": "This definitely calls for a celebration!",
+      "translation": "이건 정말 제대로 축하해야겠네요!",
+      "situation": "축하할 일을 기념하자고 할 때",
+      "words": [
+        {
+          "word": "definitely",
+          "pos": "부사",
+          "meaning": "분명히, 꼭",
+          "ipa": "ˈdɛfənətli"
+        },
+        {
+          "word": "calls for",
+          "pos": "동사구",
+          "meaning": "~을 필요로 하다, ~할 만하다",
+          "ipa": "kɔlz fɔr",
+          "lemma": "call for"
+        },
+        {
+          "word": "celebration",
+          "pos": "명사",
+          "meaning": "축하, 기념 파티",
+          "ipa": "ˌsɛləˈbreɪʃən"
+        }
+      ],
+      "tip": "'call for ~'는 '~을 필요로 하다' 혹은 '~할 만하다'라는 의미로 많이 쓰여요."
+    },
+    {
+      "id": "en-20261217-3",
+      "text": "Are you doing anything special to celebrate?",
+      "translation": "축하하려고 특별한 계획이라도 세웠어요?",
+      "situation": "축하 계획이 있는지 물을 때",
+      "words": [
+        {
+          "word": "special",
+          "pos": "형용사",
+          "meaning": "특별한",
+          "ipa": "ˈspɛʃəl"
+        },
+        {
+          "word": "celebrate",
+          "pos": "동사",
+          "meaning": "축하하다, 기념하다",
+          "ipa": "ˈsɛləˌbreɪt"
+        }
+      ],
+      "tip": "상대방의 특별한 날 계획을 자연스럽게 물어볼 수 있는 질문이에요."
+    },
+    {
+      "id": "en-20261217-4",
+      "text": "Let's raise a glass to your new chapter!",
+      "translation": "당신의 새로운 출발을 위해 다 함께 잔을 들어요!",
+      "situation": "분위기를 띄우며 건배할 때",
+      "words": [
+        {
+          "word": "raise a glass",
+          "pos": "동사구",
+          "meaning": "잔을 들다, 건배하다",
+          "ipa": "reɪz ə ɡlæs"
+        },
+        {
+          "word": "chapter",
+          "pos": "명사",
+          "meaning": "(인생의) 새로운 장, 시기",
+          "ipa": "ˈtʃæptər"
+        }
+      ],
+      "tip": "'raise a glass to ~' 뒤에 축하 대상이나 계기를 넣어 건배사를 할 수 있어요."
+    },
+    {
+      "id": "en-20261217-5",
+      "text": "Thank you all for making this day so special!",
+      "translation": "오늘을 이렇게 특별하게 만들어 줘서 다들 정말 고마워요!",
+      "situation": "축하해 준 사람들에게 감사할 때",
+      "words": [
+        {
+          "word": "all",
+          "pos": "대명사",
+          "meaning": "모두, 다들",
+          "ipa": "ɔːl",
+          "note": "'Thank you all'은 여러 사람에게 감사 인사를 건넬 때 써요."
+        },
+        {
+          "word": "making",
+          "pos": "동사",
+          "meaning": "~하게 만들다",
+          "ipa": "ˈmeɪkɪŋ",
+          "lemma": "make"
+        }
+      ],
+      "tip": "기념 파티나 축하 자리에서 함께해 준 사람들에게 감사를 표하는 따뜻한 인사예요."
+    }
+  ]
+}

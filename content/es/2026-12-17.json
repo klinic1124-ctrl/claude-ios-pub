@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-17",
+  "language": "es",
+  "theme": "축하·기념일",
+  "level": "완전 초급",
+  "sentences": [
+    {
+      "id": "es-20261217-1",
+      "text": "Hoy es un día especial.",
+      "translation": "오늘은 특별한 날이에요.",
+      "situation": "기념일을 알릴 때",
+      "words": [
+        {
+          "word": "Hoy",
+          "pos": "부사",
+          "meaning": "오늘",
+          "ipa": "oj"
+        },
+        {
+          "word": "día",
+          "pos": "명사",
+          "meaning": "날, 하루",
+          "ipa": "ˈdi.a",
+          "note": "남성 명사예요 (el día)."
+        },
+        {
+          "word": "especial",
+          "pos": "형용사",
+          "meaning": "특별한",
+          "ipa": "es.peˈsjal"
+        }
+      ],
+      "tip": "'Hoy es + 명사 = 오늘은 ~예요' 패턴으로 특별한 날이나 요일을 말할 수 있어요.",
+      "reading": "오이 에스 운 디아 에스뻬시알."
+    },
+    {
+      "id": "es-20261217-2",
+      "text": "¿Hacemos una fiesta acá?",
+      "translation": "우리 여기서 파티할까?",
+      "situation": "축하 파티를 제안할 때",
+      "words": [
+        {
+          "word": "Hacemos",
+          "pos": "동사",
+          "meaning": "우리가 하다",
+          "ipa": "aˈse.mos",
+          "lemma": "hacer",
+          "note": "nosotros 현재형"
+        },
+        {
+          "word": "fiesta",
+          "pos": "명사",
+          "meaning": "파티, 축제",
+          "ipa": "ˈfjes.ta"
+        },
+        {
+          "word": "acá",
+          "pos": "부사",
+          "meaning": "여기",
+          "ipa": "aˈka",
+          "note": "아르헨티나에서 aquí 대신 널리 써요."
+        }
+      ],
+      "tip": "'¿Hacemos + 명사? = 우리 ~할까?' 형태로 함께 무엇을 하자고 제안할 수 있어요.",
+      "reading": "¿아세모스 우나 피에스따 아까?"
+    },
+    {
+      "id": "es-20261217-3",
+      "text": "Dale, voy a comprar comida.",
+      "translation": "좋아, 내가 음식 사 올게.",
+      "situation": "파티 준비를 맡을 때",
+      "words": [
+        {
+          "word": "Dale",
+          "pos": "감탄사",
+          "meaning": "좋아, 그래",
+          "ipa": "ˈda.le",
+          "note": "아르헨티나에서 동의할 때 쓰는 일상 표현"
+        },
+        {
+          "word": "comprar",
+          "pos": "동사",
+          "meaning": "사다",
+          "ipa": "komˈpɾaɾ"
+        },
+        {
+          "word": "comida",
+          "pos": "명사",
+          "meaning": "음식",
+          "ipa": "koˈmi.ða"
+        }
+      ],
+      "tip": "'Voy a + 동사원형 = 나 ~할게' 패턴으로 가까운 미래 행동을 나타내요.",
+      "reading": "달레, 보이 아 꼼쁘라르 꼬미다."
+    },
+    {
+      "id": "es-20261217-4",
+      "text": "¡Felicitaciones por tu aniversario!",
+      "translation": "기념일 축하해!",
+      "situation": "기념일을 축하할 때",
+      "words": [
+        {
+          "word": "Felicitaciones",
+          "pos": "명사",
+          "meaning": "축하",
+          "ipa": "fe.li.si.taˈsjo.nes",
+          "lemma": "felicitación",
+          "note": "보통 복수형으로 축하 인사로 쓰여요."
+        },
+        {
+          "word": "por",
+          "pos": "전치사",
+          "meaning": "~에 대해",
+          "ipa": "poɾ"
+        },
+        {
+          "word": "aniversario",
+          "pos": "명사",
+          "meaning": "기념일",
+          "ipa": "a.ni.βeɾˈsa.ɾjo"
+        }
+      ],
+      "tip": "'¡Felicitaciones por + 명사! = ~ 축하해!'라는 뜻으로 축하 인사를 건넬 때 써요.",
+      "reading": "¡펠리시따시오네스 뽀르 뚜 아니베르사리오!"
+    },
+    {
+      "id": "es-20261217-5",
+      "text": "Quiero brindar con vos.",
+      "translation": "너랑 건배하고 싶어.",
+      "situation": "축하 건배를 청할 때",
+      "words": [
+        {
+          "word": "Quiero",
+          "pos": "동사",
+          "meaning": "원하다",
+          "ipa": "ˈkje.ɾo",
+          "lemma": "querer",
+          "note": "yo 현재형"
+        },
+        {
+          "word": "brindar",
+          "pos": "동사",
+          "meaning": "건배하다",
+          "ipa": "bɾinˈdaɾ"
+        },
+        {
+          "word": "vos",
+          "pos": "대명사",
+          "meaning": "너, 당신",
+          "ipa": "bos",
+          "note": "아르헨티나에서 tú 대신 쓰는 2인칭 대명사"
+        }
+      ],
+      "tip": "'Quiero + 동사원형 = ~하고 싶어요' 패턴으로 자신의 바람을 표현해요.",
+      "reading": "끼에로 브린다르 꼰 보스."
+    }
+  ]
+}
