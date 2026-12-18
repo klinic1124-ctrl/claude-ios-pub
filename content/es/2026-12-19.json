@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-19",
+  "language": "es",
+  "theme": "공항·비행기",
+  "level": "완전 초급",
+  "sentences": [
+    {
+      "id": "es-20261219-1",
+      "text": "Acá está mi pasaporte.",
+      "translation": "여기 제 여권 있어요.",
+      "situation": "체크인 카운터에서",
+      "words": [
+        {
+          "word": "Acá",
+          "pos": "부사",
+          "meaning": "여기에",
+          "ipa": "aˈka",
+          "note": "스페인에서는 aquí를 주로 쓰고 아르헨티나에서는 acá를 써요."
+        },
+        {
+          "word": "está",
+          "pos": "동사",
+          "meaning": "있다",
+          "ipa": "esˈta",
+          "lemma": "estar",
+          "note": "estar의 3인칭 단수 현재형"
+        },
+        {
+          "word": "pasaporte",
+          "pos": "명사",
+          "meaning": "여권",
+          "ipa": "pasaˈpoɾte",
+          "note": "남성 명사"
+        }
+      ],
+      "tip": "Acá está + 명사 = 여기에 ~이(가) 있어요. 신분증이나 서류를 건넬 때 쓰는 기본 패턴이에요.",
+      "reading": "아까 에스따 미 빠사뽀르떼."
+    },
+    {
+      "id": "es-20261219-2",
+      "text": "¿A qué hora sale el vuelo?",
+      "translation": "비행기가 몇 시에 출발하나요?",
+      "situation": "출발 시각 물어볼 때",
+      "words": [
+        {
+          "word": "hora",
+          "pos": "명사",
+          "meaning": "시간, 시각",
+          "ipa": "ˈoɾa",
+          "note": "여성 명사"
+        },
+        {
+          "word": "sale",
+          "pos": "동사",
+          "meaning": "출발하다, 나가다",
+          "ipa": "ˈsale",
+          "lemma": "salir",
+          "note": "salir의 3인칭 단수 현재형"
+        },
+        {
+          "word": "vuelo",
+          "pos": "명사",
+          "meaning": "항공편, 비행",
+          "ipa": "ˈbwelo",
+          "note": "남성 명사"
+        }
+      ],
+      "tip": "¿A qué hora sale + 명사? = ~이(가) 몇 시에 출발하나요? 비행기나 버스 시간을 물을 때 유용해요.",
+      "reading": "¿아 께 오라 살레 엘 부엘로?"
+    },
+    {
+      "id": "es-20261219-3",
+      "text": "¿Puedo pasar por acá?",
+      "translation": "이쪽으로 지나가도 되나요?",
+      "situation": "탑승구나 검색대에서",
+      "words": [
+        {
+          "word": "Puedo",
+          "pos": "동사",
+          "meaning": "할 수 있다",
+          "ipa": "ˈpweðo",
+          "lemma": "poder",
+          "note": "poder의 1인칭 단수 현재형"
+        },
+        {
+          "word": "pasar",
+          "pos": "동사",
+          "meaning": "지나가다, 통과하다",
+          "ipa": "paˈsaɾ"
+        },
+        {
+          "word": "acá",
+          "pos": "부사",
+          "meaning": "이곳, 여기",
+          "ipa": "aˈka",
+          "note": "스페인: aquí"
+        }
+      ],
+      "tip": "¿Puedo + 동사원형? = 제가 ~해도 되나요? 허락을 구하거나 길을 물을 때 자주 써요.",
+      "reading": "¿뿌에도 빠사르 뽀르 아까?"
+    },
+    {
+      "id": "es-20261219-4",
+      "text": "¿Este es mi asiento?",
+      "translation": "여기가 제 좌석인가요?",
+      "situation": "기내에서 자리 찾을 때",
+      "words": [
+        {
+          "word": "Este",
+          "pos": "대명사",
+          "meaning": "이것, 이 사람",
+          "ipa": "ˈeste",
+          "note": "남성 단수 지시대명사"
+        },
+        {
+          "word": "es",
+          "pos": "동사",
+          "meaning": "~이다",
+          "ipa": "es",
+          "lemma": "ser",
+          "note": "ser의 3인칭 단수 현재형"
+        },
+        {
+          "word": "asiento",
+          "pos": "명사",
+          "meaning": "좌석, 자리",
+          "ipa": "aˈsjento",
+          "note": "남성 명사"
+        }
+      ],
+      "tip": "¿Este es + 명사? = 이것이/여기가 ~인가요? 좌석 번호를 확인하며 물어볼 때 딱 좋아요.",
+      "reading": "¿에스떼 에스 미 아시엔또?"
+    },
+    {
+      "id": "es-20261219-5",
+      "text": "¿Tenés un vaso de agua?",
+      "translation": "물 한 잔 주실 수 있나요?",
+      "situation": "기내에서 음료 요청할 때",
+      "words": [
+        {
+          "word": "Tenés",
+          "pos": "동사",
+          "meaning": "가지고 있다",
+          "ipa": "teˈnes",
+          "lemma": "tener",
+          "note": "vos 현재형 (tú tienes → vos tenés)"
+        },
+        {
+          "word": "vaso",
+          "pos": "명사",
+          "meaning": "컵, 잔",
+          "ipa": "ˈbaso",
+          "note": "남성 명사"
+        },
+        {
+          "word": "agua",
+          "pos": "명사",
+          "meaning": "물",
+          "ipa": "ˈaɣwa",
+          "note": "여성 명사 (단수형 앞에는 남성 관사 un/el 결합)"
+        }
+      ],
+      "tip": "¿Tenés + 명사? = ~ 있어요? 아르헨티나에서 무언가를 부탁하거나 주문할 때 가장 자연스러운 표현이에요.",
+      "reading": "¿떼네스 운 바소 데 아구아?"
+    }
+  ]
+}

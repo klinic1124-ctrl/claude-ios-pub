@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-19",
+  "language": "en",
+  "theme": "공항·비행기",
+  "level": "초급~중급",
+  "sentences": [
+    {
+      "id": "en-20261219-1",
+      "text": "Does this flight have a layover in Chicago?",
+      "translation": "이 항공편은 시카고에서 경유하나요?",
+      "situation": "경유 여부를 물어볼 때",
+      "words": [
+        {
+          "word": "flight",
+          "pos": "명사",
+          "meaning": "항공편, 비행",
+          "ipa": "flaɪt"
+        },
+        {
+          "word": "layover",
+          "pos": "명사",
+          "meaning": "경유, 환승 대기",
+          "ipa": "ˈleɪˌoʊvər",
+          "note": "영국 영어에서는 주로 stopover라고 표현해요."
+        }
+      ],
+      "tip": "'layover'는 비행기 환승 시 공항에서 대기하는 경유 시간을 뜻해요."
+    },
+    {
+      "id": "en-20261219-2",
+      "text": "Our connecting flight got delayed by two hours.",
+      "translation": "환승 항공편이 두 시간 지연됐어요.",
+      "situation": "항공편 지연을 알릴 때",
+      "words": [
+        {
+          "word": "connecting flight",
+          "pos": "명사구",
+          "meaning": "환승 항공편, 연결편",
+          "ipa": "kəˈnɛktɪŋ flaɪt"
+        },
+        {
+          "word": "delayed",
+          "pos": "동사",
+          "meaning": "지연된, 연기된",
+          "ipa": "dɪˈleɪd",
+          "lemma": "delay"
+        }
+      ],
+      "tip": "'connecting flight'는 목적지로 가기 위해 갈아타는 연결 항공편을 말해요."
+    },
+    {
+      "id": "en-20261219-3",
+      "text": "Is there any room left in the overhead bin?",
+      "translation": "머리 위 짐칸에 자리 남아 있나요?",
+      "situation": "기내 짐칸 공간 물을 때",
+      "words": [
+        {
+          "word": "room",
+          "pos": "명사",
+          "meaning": "공간, 여유 자리",
+          "ipa": "rum",
+          "note": "셀 수 없는 명사로 쓰일 때는 '방'이 아니라 '공간'을 뜻해요."
+        },
+        {
+          "word": "overhead bin",
+          "pos": "명사구",
+          "meaning": "기내 머리 위 짐칸",
+          "ipa": "ˌoʊvərˈhɛd bɪn",
+          "note": "영국 영어에서는 overhead locker라고도 해요."
+        }
+      ],
+      "tip": "기내 좌석 위에 있는 짐 싣는 선반을 'overhead bin'이라고 불러요."
+    },
+    {
+      "id": "en-20261219-4",
+      "text": "Could I get a cup of water and a blanket?",
+      "translation": "물 한 잔과 담요 좀 받을 수 있을까요?",
+      "situation": "승무원에게 요청할 때",
+      "words": [
+        {
+          "word": "blanket",
+          "pos": "명사",
+          "meaning": "담요",
+          "ipa": "ˈblæŋkɪt"
+        }
+      ],
+      "tip": "기내에서 승무원에게 물품을 부탁할 때는 'Could I get ~?' 패턴을 쓰면 가장 정중해요."
+    },
+    {
+      "id": "en-20261219-5",
+      "text": "My luggage hasn't come out on the carousel yet.",
+      "translation": "제 짐이 아직 수하물 컨베이어에 안 나왔어요.",
+      "situation": "짐이 나오지 않았을 때",
+      "words": [
+        {
+          "word": "luggage",
+          "pos": "명사",
+          "meaning": "수하물, 짐",
+          "ipa": "ˈlʌɡɪdʒ",
+          "note": "미국에서는 baggage도 같은 의미로 아주 자주 쓰여요."
+        },
+        {
+          "word": "carousel",
+          "pos": "명사",
+          "meaning": "수하물 컨베이어 벨트",
+          "ipa": "ˌkærəˈsɛl",
+          "note": "회전목마라는 뜻도 있지만 공항에서는 수하물 벨트를 뜻해요."
+        }
+      ],
+      "tip": "공항에서 짐이 빙글빙글 돌아 나오는 회전식 컨베이어를 'carousel'이라고 해요."
+    }
+  ]
+}
