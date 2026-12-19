@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-20",
+  "language": "en",
+  "theme": "의견 말하기",
+  "level": "초급~중급",
+  "sentences": [
+    {
+      "id": "en-20261220-1",
+      "text": "What are your thoughts on this proposal?",
+      "translation": "이 제안에 대해 어떻게 생각해요?",
+      "situation": "상대방 의견 물어볼 때",
+      "words": [
+        {
+          "word": "thoughts",
+          "pos": "명사",
+          "meaning": "생각, 의견",
+          "ipa": "θɔts",
+          "lemma": "thought"
+        },
+        {
+          "word": "proposal",
+          "pos": "명사",
+          "meaning": "제안, 기획안",
+          "ipa": "prəˈpoʊzəl"
+        }
+      ],
+      "tip": "상대방의 의견이나 피드백을 정중하고 자연스럽게 구할 때 아주 흔히 쓰는 표현이에요."
+    },
+    {
+      "id": "en-20261220-2",
+      "text": "Personally, I feel like it's worth a shot.",
+      "translation": "개인적으로는 한번 시도해 볼 만하다고 봐요.",
+      "situation": "긍정적인 의견 낼 때",
+      "words": [
+        {
+          "word": "Personally",
+          "pos": "부사",
+          "meaning": "개인적으로는",
+          "ipa": "ˈpɜrsənəli"
+        },
+        {
+          "word": "worth a shot",
+          "pos": "숙어",
+          "meaning": "시도해 볼 가치가 있는",
+          "ipa": "wɜrθ ə ʃɑt",
+          "note": "구어체에서 자주 쓰여요."
+        }
+      ],
+      "tip": "worth a shot은 밑져야 본전이니 한 번 시도해 볼 가치가 있다는 뜻이에요."
+    },
+    {
+      "id": "en-20261220-3",
+      "text": "I have mixed feelings about it, honestly.",
+      "translation": "솔직히 말씀드리면 마음이 반반이에요.",
+      "situation": "반신반의할 때",
+      "words": [
+        {
+          "word": "mixed feelings",
+          "pos": "숙어",
+          "meaning": "복잡한 심경, 반반인 생각",
+          "ipa": "mɪkst ˈfilɪŋz"
+        },
+        {
+          "word": "honestly",
+          "pos": "부사",
+          "meaning": "솔직히",
+          "ipa": "ˈɑnəstli"
+        }
+      ],
+      "tip": "좋은 점과 우려되는 점이 공존해서 결정을 내리기 애매할 때 유용한 표현이에요."
+    },
+    {
+      "id": "en-20261220-4",
+      "text": "Fair enough, but what's the alternative?",
+      "translation": "그 말도 일리가 있지만, 다른 대안이 있나요?",
+      "situation": "대안을 물어볼 때",
+      "words": [
+        {
+          "word": "Fair enough",
+          "pos": "관용구",
+          "meaning": "그 말도 일리가 있네요",
+          "ipa": "fɛr ɪˈnʌf"
+        },
+        {
+          "word": "alternative",
+          "pos": "명사",
+          "meaning": "대안, 대체 방안",
+          "ipa": "ɔlˈtɜrnətɪv"
+        }
+      ],
+      "tip": "Fair enough는 상대방의 의견에 타당한 이유가 있음을 인정할 때 가볍게 쓰는 표현이에요."
+    },
+    {
+      "id": "en-20261220-5",
+      "text": "Either way, we need to make up our minds.",
+      "translation": "어느 쪽이든, 우리는 결정을 내려야 해요.",
+      "situation": "결정을 촉구할 때",
+      "words": [
+        {
+          "word": "Either way",
+          "pos": "부사구",
+          "meaning": "어느 쪽이든 간에",
+          "ipa": "ˈiðər weɪ"
+        },
+        {
+          "word": "make up our minds",
+          "pos": "숙어",
+          "meaning": "결정을 내리다",
+          "ipa": "meɪk ʌp aʊər maɪndz",
+          "lemma": "make up one's mind"
+        }
+      ],
+      "tip": "make up one's mind는 고심 끝에 마음을 정하거나 결심한다는 뜻이에요."
+    }
+  ]
+}

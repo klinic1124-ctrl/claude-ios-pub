@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-20",
+  "language": "es",
+  "theme": "의견 말하기",
+  "level": "완전 초급",
+  "sentences": [
+    {
+      "id": "es-20261220-1",
+      "text": "¿Qué opinás de este plan?",
+      "translation": "이 계획에 대해 어떻게 생각해?",
+      "situation": "계획에 대한 의견 물을 때",
+      "words": [
+        {
+          "word": "opinás",
+          "pos": "동사",
+          "meaning": "생각하다, 의견을 갖다",
+          "ipa": "opiˈnas",
+          "lemma": "opinar",
+          "note": "vos 현재형 (tú opinas → vos opinás)"
+        },
+        {
+          "word": "este",
+          "pos": "형용사",
+          "meaning": "이",
+          "ipa": "ˈeste"
+        },
+        {
+          "word": "plan",
+          "pos": "명사",
+          "meaning": "계획",
+          "ipa": "ˈplan"
+        }
+      ],
+      "tip": "'¿Qué opinás de + 명사?'는 상대방의 생각을 물어볼 때 쓰는 대표적인 질문 패턴이에요.",
+      "reading": "¿께 오삐나스 데 에스떼 쁠란?"
+    },
+    {
+      "id": "es-20261220-2",
+      "text": "Yo lo veo muy bien.",
+      "translation": "난 아주 괜찮다고 봐.",
+      "situation": "긍정적으로 평가할 때",
+      "words": [
+        {
+          "word": "Yo",
+          "pos": "대명사",
+          "meaning": "나, 저는",
+          "ipa": "ˈʃo",
+          "note": "아르헨티나에서는 y를 [ʃ]로 발음해요"
+        },
+        {
+          "word": "veo",
+          "pos": "동사",
+          "meaning": "보다",
+          "ipa": "ˈbe.o",
+          "lemma": "ver"
+        },
+        {
+          "word": "bien",
+          "pos": "부사",
+          "meaning": "좋게, 잘",
+          "ipa": "ˈbjen"
+        }
+      ],
+      "tip": "'Yo lo veo + 부사'는 '내가 보기엔 ~해'라며 어떤 사안에 대한 내 관점을 표현할 때 써요.",
+      "reading": "쇼 로 베오 무이 비엔."
+    },
+    {
+      "id": "es-20261220-3",
+      "text": "Yo tengo una opinión distinta.",
+      "translation": "난 다른 의견이 있어.",
+      "situation": "다른 생각을 제시할 때",
+      "words": [
+        {
+          "word": "tengo",
+          "pos": "동사",
+          "meaning": "가지고 있다",
+          "ipa": "ˈten.ɡo",
+          "lemma": "tener"
+        },
+        {
+          "word": "opinión",
+          "pos": "명사",
+          "meaning": "의견",
+          "ipa": "opiˈnjon"
+        },
+        {
+          "word": "distinta",
+          "pos": "형용사",
+          "meaning": "다른",
+          "ipa": "disˈtin.ta",
+          "lemma": "distinto"
+        }
+      ],
+      "tip": "'Yo tengo + 명사' 패턴에 'distinta(다른)'를 붙여 조심스럽게 다른 생각을 밝힐 수 있어요.",
+      "reading": "쇼 뗀고 우나 오삐니온 디스띤따."
+    },
+    {
+      "id": "es-20261220-4",
+      "text": "Es mejor esperar un poco.",
+      "translation": "조금 기다리는 게 더 나아.",
+      "situation": "대안을 제안할 때",
+      "words": [
+        {
+          "word": "mejor",
+          "pos": "형용사",
+          "meaning": "더 나은",
+          "ipa": "meˈxoɾ"
+        },
+        {
+          "word": "esperar",
+          "pos": "동사",
+          "meaning": "기다리다",
+          "ipa": "espeˈɾaɾ"
+        },
+        {
+          "word": "poco",
+          "pos": "부사",
+          "meaning": "조금",
+          "ipa": "ˈpo.ko"
+        }
+      ],
+      "tip": "'Es mejor + 동사원형'은 '~하는 편이 더 낫다'며 조언이나 대안을 제시할 때 유용해요.",
+      "reading": "에스 메호르 에스뻬라르 운 뽀꼬."
+    },
+    {
+      "id": "es-20261220-5",
+      "text": "Entiendo bien lo que decís.",
+      "translation": "네가 무슨 말 하는지 잘 알아.",
+      "situation": "상대 의견을 인정할 때",
+      "words": [
+        {
+          "word": "Entiendo",
+          "pos": "동사",
+          "meaning": "이해하다",
+          "ipa": "enˈtjen.do",
+          "lemma": "entender"
+        },
+        {
+          "word": "bien",
+          "pos": "부사",
+          "meaning": "잘",
+          "ipa": "ˈbjen"
+        },
+        {
+          "word": "decís",
+          "pos": "동사",
+          "meaning": "말하다",
+          "ipa": "deˈsis",
+          "lemma": "decir",
+          "note": "vos 현재형 (tú dices → vos decís)"
+        }
+      ],
+      "tip": "'Entiendo lo que decís'는 상대방 의견에 귀 기울이고 공감할 때 정말 많이 쓰는 표현이에요.",
+      "reading": "엔띠엔도 비엔 로 께 데시스."
+    }
+  ]
+}
