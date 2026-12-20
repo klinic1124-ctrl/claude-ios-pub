@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-21",
+  "language": "es",
+  "theme": "인사와 안부",
+  "level": "완전 초급",
+  "sentences": [
+    {
+      "id": "es-20261221-1",
+      "text": "Buen día, ¿cómo te va?",
+      "translation": "좋은 아침이에요, 어떻게 지내요?",
+      "situation": "아침에 인사할 때",
+      "words": [
+        {
+          "word": "día",
+          "pos": "명사",
+          "meaning": "날, 아침",
+          "ipa": "ˈdi.a",
+          "note": "Buen día는 아침 인사예요"
+        },
+        {
+          "word": "cómo",
+          "pos": "부사",
+          "meaning": "어떻게",
+          "ipa": "ˈko.mo"
+        },
+        {
+          "word": "va",
+          "pos": "동사",
+          "meaning": "가다, 진행되다",
+          "ipa": "ba",
+          "lemma": "ir",
+          "note": "ir의 3인칭 단수 현재형"
+        }
+      ],
+      "tip": "'¿Cómo te va?'는 가벼운 안부를 물을 때 '어떻게 지내?'라는 뜻으로 정말 자주 써요.",
+      "reading": "부엔 디아, ¿꼬모 떼 바?"
+    },
+    {
+      "id": "es-20261221-2",
+      "text": "Todo en orden por suerte.",
+      "translation": "다행히 다 잘 풀리고 있어요.",
+      "situation": "안부에 답할 때",
+      "words": [
+        {
+          "word": "Todo",
+          "pos": "대명사",
+          "meaning": "모든 것",
+          "ipa": "ˈto.ðo"
+        },
+        {
+          "word": "orden",
+          "pos": "명사",
+          "meaning": "질서, 정돈",
+          "ipa": "ˈoɾ.ðen",
+          "note": "en orden은 '순조로운'이라는 의미예요"
+        },
+        {
+          "word": "suerte",
+          "pos": "명사",
+          "meaning": "행운",
+          "ipa": "ˈsweɾ.te",
+          "note": "por suerte는 '다행히도'예요"
+        }
+      ],
+      "tip": "'Todo en orden'은 '모든 것이 순조롭다'는 뜻으로 무난하고 긍정적인 대답이에요.",
+      "reading": "또도 엔 오르덴 뽀르 수에르떼."
+    },
+    {
+      "id": "es-20261221-3",
+      "text": "¿Cómo está tu familia?",
+      "translation": "가족들은 잘 지내요?",
+      "situation": "가족 안부를 물을 때",
+      "words": [
+        {
+          "word": "está",
+          "pos": "동사",
+          "meaning": "있다, 지내다",
+          "ipa": "esˈta",
+          "lemma": "estar",
+          "note": "estar의 3인칭 단수 현재형"
+        },
+        {
+          "word": "tu",
+          "pos": "형용사",
+          "meaning": "너의",
+          "ipa": "tu"
+        },
+        {
+          "word": "familia",
+          "pos": "명사",
+          "meaning": "가족",
+          "ipa": "faˈmi.lja"
+        }
+      ],
+      "tip": "'¿Cómo está + 명사?' 패턴으로 상대방 주변 사람이나 대상의 안부를 물을 수 있어요.",
+      "reading": "¿꼬모 에스따 뚜 파밀리아?"
+    },
+    {
+      "id": "es-20261221-4",
+      "text": "Están todos muy bien.",
+      "translation": "다들 아주 잘 지내요.",
+      "situation": "가족 소식을 전할 때",
+      "words": [
+        {
+          "word": "Están",
+          "pos": "동사",
+          "meaning": "있다, 지내다",
+          "ipa": "esˈtan",
+          "lemma": "estar",
+          "note": "estar의 3인칭 복수 현재형"
+        },
+        {
+          "word": "todos",
+          "pos": "대명사",
+          "meaning": "모두, 다들",
+          "ipa": "ˈto.ðos",
+          "lemma": "todo"
+        },
+        {
+          "word": "bien",
+          "pos": "부사",
+          "meaning": "잘, 좋게",
+          "ipa": "bjen"
+        }
+      ],
+      "tip": "'Están + 상태/부사'는 여러 사람이 어떤 상태인지 나타낼 때 써요.",
+      "reading": "에스딴 또도스 무이 비엔."
+    },
+    {
+      "id": "es-20261221-5",
+      "text": "Te mando un abrazo grande.",
+      "translation": "따뜻한 포옹을 보내요.",
+      "situation": "훈훈하게 작별할 때",
+      "words": [
+        {
+          "word": "mando",
+          "pos": "동사",
+          "meaning": "보내다",
+          "ipa": "ˈman.do",
+          "lemma": "mandar",
+          "note": "mandar의 1인칭 단수 현재형"
+        },
+        {
+          "word": "abrazo",
+          "pos": "명사",
+          "meaning": "포옹, 안부 인사",
+          "ipa": "aˈβɾa.so",
+          "note": "중남미 발음으로 z를 s로 소리 내요"
+        },
+        {
+          "word": "grande",
+          "pos": "형용사",
+          "meaning": "큰",
+          "ipa": "ˈɡɾan.de"
+        }
+      ],
+      "tip": "'Te mando + 명사'는 '~를 보낼게'라는 뜻으로, 작별할 때 정다운 인사를 건네기 좋아요.",
+      "reading": "떼 만도 운 아브라소 그란데."
+    }
+  ]
+}

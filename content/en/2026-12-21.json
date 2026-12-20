@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-21",
+  "language": "en",
+  "theme": "인사와 안부",
+  "level": "초급~중급",
+  "sentences": [
+    {
+      "id": "en-20261221-1",
+      "text": "Look who it is! What's new with you?",
+      "translation": "이게 누구야! 요즘 무슨 새로운 일 있어?",
+      "situation": "지인을 우연히 마주쳤을 때",
+      "words": [
+        {
+          "word": "Look who it is",
+          "pos": "phrase",
+          "meaning": "이게 누구야",
+          "ipa": "lʊk hu ɪt ɪz"
+        },
+        {
+          "word": "What's new",
+          "pos": "phrase",
+          "meaning": "새로운 소식 있어?",
+          "ipa": "wʌts nu"
+        }
+      ],
+      "tip": "오랜만에 반가운 사람을 만났을 때 감탄하며 쓰기 좋은 표현이에요."
+    },
+    {
+      "id": "en-20261221-2",
+      "text": "Not much, just taking it one day at a time.",
+      "translation": "별거 없어, 그냥 하루하루 보내고 있지.",
+      "situation": "일상적인 근황을 답할 때",
+      "words": [
+        {
+          "word": "taking it one day at a time",
+          "pos": "phrase",
+          "meaning": "하루하루 충실히 살아가다",
+          "ipa": "ˈteɪk ɪt wʌn deɪ æt ə taɪm",
+          "lemma": "take it one day at a time"
+        }
+      ],
+      "tip": "조급해하지 않고 그날그날 충실하게 살아간다는 뉘앙스예요."
+    },
+    {
+      "id": "en-20261221-3",
+      "text": "How is the new apartment working out for you?",
+      "translation": "새 아파트는 지내기 어때?",
+      "situation": "이사한 곳의 안부를 물을 때",
+      "words": [
+        {
+          "word": "apartment",
+          "pos": "noun",
+          "meaning": "아파트",
+          "ipa": "əˈpɑrtmənt",
+          "note": "영국 영어에서는 주로 flat이라고 해요."
+        },
+        {
+          "word": "working out",
+          "pos": "phrasal verb",
+          "meaning": "(일이나 환경이) 잘 되어가다",
+          "ipa": "ˈwɜrkɪŋ aʊt",
+          "lemma": "work out"
+        }
+      ],
+      "tip": "'work out'은 어떤 환경이나 상황이 잘 풀리거나 맞는지 물을 때 자주 쓰여요."
+    },
+    {
+      "id": "en-20261221-4",
+      "text": "So far so good, it really feels like home.",
+      "translation": "지금까지는 아주 좋아, 정말 내 집처럼 편안해.",
+      "situation": "새로운 생활에 만족할 때",
+      "words": [
+        {
+          "word": "So far so good",
+          "pos": "phrase",
+          "meaning": "지금까지는 좋아",
+          "ipa": "soʊ fɑr soʊ ɡʊd"
+        },
+        {
+          "word": "feels like home",
+          "pos": "phrase",
+          "meaning": "내 집처럼 편안하다",
+          "ipa": "filz laɪk hoʊm",
+          "lemma": "feel like home"
+        }
+      ],
+      "tip": "'feel like home'은 낯설지 않고 아늑하게 느껴질 때 쓰는 표현이에요."
+    },
+    {
+      "id": "en-20261221-5",
+      "text": "That's wonderful! Don't be a stranger, alright?",
+      "translation": "잘됐다! 앞으로 연락 끊지 말고 자주 연락해, 알았지?",
+      "situation": "헤어지며 인사를 건넬 때",
+      "words": [
+        {
+          "word": "Don't be a stranger",
+          "pos": "phrase",
+          "meaning": "남처럼 굴지 마, 자주 연락해",
+          "ipa": "doʊnt bi ə ˈstreɪndʒər"
+        },
+        {
+          "word": "alright",
+          "pos": "interjection",
+          "meaning": "알았지?, 알겠지?",
+          "ipa": "ɔlˈraɪt",
+          "note": "all right으로 띄어 쓰기도 해요."
+        }
+      ],
+      "tip": "'Don't be a stranger'는 남처럼 멀어지지 말고 자주 소통하자는 친근한 인사말이에요."
+    }
+  ]
+}
