@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-22",
+  "language": "en",
+  "theme": "카페·식당",
+  "level": "초급~중급",
+  "sentences": [
+    {
+      "id": "en-20261222-1",
+      "text": "Do we need to put our name on the waitlist?",
+      "translation": "대기 명단에 이름을 올려야 하나요?",
+      "situation": "식당 대기를 확인할 때",
+      "words": [
+        {
+          "word": "waitlist",
+          "pos": "n.",
+          "meaning": "대기자 명단",
+          "ipa": "ˈweɪtlɪst"
+        }
+      ],
+      "tip": "식당 입구에 직원이 있을 때 대기가 필요한지 물어보는 자연스러운 표현이에요."
+    },
+    {
+      "id": "en-20261222-2",
+      "text": "Can I swap the fries for a side salad?",
+      "translation": "감자튀김을 사이드 샐러드로 바꿀 수 있나요?",
+      "situation": "사이드 메뉴를 변경할 때",
+      "words": [
+        {
+          "word": "swap",
+          "pos": "v.",
+          "meaning": "바꾸다, 교환하다",
+          "ipa": "swɑːp"
+        },
+        {
+          "word": "fries",
+          "pos": "n.",
+          "meaning": "감자튀김",
+          "ipa": "fraɪz",
+          "lemma": "fry",
+          "note": "영국에서는 보통 chips라고 불러요."
+        }
+      ],
+      "tip": "'swap A for B'는 세트나 기본 구성 메뉴를 교체하고 싶을 때 자주 써요."
+    },
+    {
+      "id": "en-20261222-3",
+      "text": "How spicy would you say this dish is?",
+      "translation": "이 요리가 어느 정도 맵나요?",
+      "situation": "음식 맵기를 물어볼 때",
+      "words": [
+        {
+          "word": "spicy",
+          "pos": "adj.",
+          "meaning": "매운",
+          "ipa": "ˈspaɪsi"
+        },
+        {
+          "word": "dish",
+          "pos": "n.",
+          "meaning": "요리, 음식",
+          "ipa": "dɪʃ"
+        }
+      ],
+      "tip": "메뉴판에 매운맛 표시가 있을 때 직원의 의견을 정중하게 물어보는 방법이에요."
+    },
+    {
+      "id": "en-20261222-4",
+      "text": "Do you offer free refills on iced coffee?",
+      "translation": "아이스커피는 무료로 리필이 되나요?",
+      "situation": "음료 리필 여부를 물을 때",
+      "words": [
+        {
+          "word": "offer",
+          "pos": "v.",
+          "meaning": "제공하다",
+          "ipa": "ˈɔːfər"
+        },
+        {
+          "word": "refills",
+          "pos": "n.",
+          "meaning": "리필, 추가분",
+          "ipa": "ˈriːfɪlz",
+          "lemma": "refill"
+        }
+      ],
+      "tip": "미국 식당이나 카페에서는 특정 음료의 무료 리필을 제공하는 곳이 많아요."
+    },
+    {
+      "id": "en-20261222-5",
+      "text": "Can we pay separately, please?",
+      "translation": "저희 각자 따로 계산할 수 있을까요?",
+      "situation": "각자 계산을 요청할 때",
+      "words": [
+        {
+          "word": "separately",
+          "pos": "adv.",
+          "meaning": "따로따로, 각자",
+          "ipa": "ˈsɛprətli"
+        }
+      ],
+      "tip": "일행과 각자의 카드로 분할 결제하고 싶을 때 식사 후 계산서를 요청하며 쓰기 좋아요."
+    }
+  ]
+}

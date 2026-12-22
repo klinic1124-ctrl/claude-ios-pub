@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-22",
+  "language": "es",
+  "theme": "카페·식당",
+  "level": "완전 초급",
+  "sentences": [
+    {
+      "id": "es-20261222-1",
+      "text": "¿Qué me recomendás hoy?",
+      "translation": "오늘 무엇을 추천해 주시나요?",
+      "situation": "카페에서 추천 메뉴를 물을 때",
+      "words": [
+        {
+          "word": "Qué",
+          "pos": "대명사",
+          "meaning": "무엇",
+          "ipa": "ke"
+        },
+        {
+          "word": "recomendás",
+          "pos": "동사",
+          "meaning": "추천하다",
+          "ipa": "rekomenˈdas",
+          "lemma": "recomendar",
+          "note": "vos 현재형 (tú recomiendas → vos recomendás)"
+        },
+        {
+          "word": "hoy",
+          "pos": "부사",
+          "meaning": "오늘",
+          "ipa": "oi̯"
+        }
+      ],
+      "tip": "¿Qué me recomendás...? = 나에게 무엇을 추천해요? voseo 형태의 동사 recomendar(추천하다)를 써서 점원에게 추천 메뉴를 물어볼 수 있어요.",
+      "reading": "¿께 메 레꼬멘다스 오이?"
+    },
+    {
+      "id": "es-20261222-2",
+      "text": "Las medialunas son muy ricas.",
+      "translation": "메디아루나가 정말 맛있어요.",
+      "situation": "직원이 대표 메뉴를 추천할 때",
+      "words": [
+        {
+          "word": "medialunas",
+          "pos": "명사",
+          "meaning": "초승달 빵, 크루아상",
+          "ipa": "meðjaˈlunas",
+          "lemma": "medialuna",
+          "note": "아르헨티나에서 즐겨 먹는 크루아상 모양의 빵"
+        },
+        {
+          "word": "son",
+          "pos": "동사",
+          "meaning": "~이다",
+          "ipa": "son",
+          "lemma": "ser",
+          "note": "ellos/ellas/ustedes 현재형"
+        },
+        {
+          "word": "ricas",
+          "pos": "형용사",
+          "meaning": "맛있는",
+          "ipa": "ˈrikas",
+          "lemma": "rico"
+        }
+      ],
+      "tip": "[복수 명사] + son muy + [형용사] = ~들이 매우 ...해요. 복수 형태의 메뉴나 음식을 칭찬하고 설명할 때 써요.",
+      "reading": "라스 메디알루나스 손 무이 리까스."
+    },
+    {
+      "id": "es-20261222-3",
+      "text": "Dale, voy a pedir dos.",
+      "translation": "좋아요, 두 개 주문할게요.",
+      "situation": "추천받은 빵을 주문할 때",
+      "words": [
+        {
+          "word": "Dale",
+          "pos": "감탄사",
+          "meaning": "좋아요, 그래요",
+          "ipa": "ˈdale",
+          "note": "동의·수락을 나타내는 아르헨티나 대표 구어 표현"
+        },
+        {
+          "word": "voy",
+          "pos": "동사",
+          "meaning": "가다",
+          "ipa": "boi̯",
+          "lemma": "ir",
+          "note": "yo 현재형 (voy a + 동사원형: ~할 것이다)"
+        },
+        {
+          "word": "pedir",
+          "pos": "동사",
+          "meaning": "주문하다, 요청하다",
+          "ipa": "peˈðiɾ"
+        },
+        {
+          "word": "dos",
+          "pos": "수사",
+          "meaning": "둘, 두 개",
+          "ipa": "dos"
+        }
+      ],
+      "tip": "Voy a pedir + [명사/수량] = ~을 주문할게요. voy a + 동사원형 패턴을 활용해 주문 의사를 표현해요.",
+      "reading": "달레, 보이 아 뻬디르 도스."
+    },
+    {
+      "id": "es-20261222-4",
+      "text": "¿Tenés jugo de naranja natural?",
+      "translation": "생오렌지 주스 있나요?",
+      "situation": "음료 메뉴가 있는지 물을 때",
+      "words": [
+        {
+          "word": "Tenés",
+          "pos": "동사",
+          "meaning": "가지고 있다",
+          "ipa": "teˈnes",
+          "lemma": "tener",
+          "note": "vos 현재형 (tú tienes → vos tenés)"
+        },
+        {
+          "word": "jugo",
+          "pos": "명사",
+          "meaning": "주스",
+          "ipa": "ˈxuɣo",
+          "note": "스페인: zumo"
+        },
+        {
+          "word": "naranja",
+          "pos": "명사",
+          "meaning": "오렌지",
+          "ipa": "naˈɾaŋxa"
+        },
+        {
+          "word": "natural",
+          "pos": "형용사",
+          "meaning": "생과일의, 자연의",
+          "ipa": "natuˈɾal",
+          "note": "주스와 함께 쓰여 '생과일 주스'를 뜻함"
+        }
+      ],
+      "tip": "¿Tenés + [명사]? = ~가 있나요? 식당이나 카페에서 원하는 음료나 재료가 있는지 물어보는 필수 패턴이에요.",
+      "reading": "¿떼네스 후고 데 나란하 나뚜랄?"
+    },
+    {
+      "id": "es-20261222-5",
+      "text": "Sí, te preparo uno ahora.",
+      "translation": "네, 지금 하나 만들어 드릴게요.",
+      "situation": "직원이 음료를 준비해 준다고 할 때",
+      "words": [
+        {
+          "word": "Sí",
+          "pos": "부사",
+          "meaning": "네, 그래요",
+          "ipa": "si"
+        },
+        {
+          "word": "preparo",
+          "pos": "동사",
+          "meaning": "준비하다, 만들다",
+          "ipa": "pɾeˈpaɾo",
+          "lemma": "preparar",
+          "note": "yo 현재형"
+        },
+        {
+          "word": "uno",
+          "pos": "대명사",
+          "meaning": "하나",
+          "ipa": "ˈuno"
+        },
+        {
+          "word": "ahora",
+          "pos": "부사",
+          "meaning": "지금, 곧",
+          "ipa": "aˈoɾa"
+        }
+      ],
+      "tip": "Te preparo + [명사] = ~를 준비해 줄게요. 현재형 동사로 지금 바로 만들어 주겠다는 동작을 자연스럽게 나타내요.",
+      "reading": "시, 떼 쁘레빠로 우노 아오라."
+    }
+  ]
+}
