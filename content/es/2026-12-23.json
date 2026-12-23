@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-23",
+  "language": "es",
+  "theme": "길 묻기·교통",
+  "level": "완전 초급",
+  "sentences": [
+    {
+      "id": "es-20261223-1",
+      "text": "Disculpá, ¿dónde queda la estación?",
+      "translation": "실례합니다, 역이 어디에 있나요?",
+      "situation": "길 물어볼 때",
+      "words": [
+        {
+          "word": "Disculpá",
+          "pos": "동사",
+          "meaning": "실례합니다, 죄송해요",
+          "ipa": "diskulˈpa",
+          "lemma": "disculpar",
+          "note": "vos 명령형 (tú disculpa → vos disculpá)"
+        },
+        {
+          "word": "dónde",
+          "pos": "의문사",
+          "meaning": "어디에",
+          "ipa": "ˈdonde"
+        },
+        {
+          "word": "queda",
+          "pos": "동사",
+          "meaning": "(위치에) 있다",
+          "ipa": "ˈkeða",
+          "lemma": "quedar"
+        },
+        {
+          "word": "estación",
+          "pos": "명사",
+          "meaning": "역",
+          "ipa": "estaˈsjon"
+        }
+      ],
+      "tip": "¿Dónde queda + 장소?는 특정 장소가 어디에 있는지 물을 때 가장 널리 쓰이는 패턴이에요.",
+      "reading": "디스꿀빠, ¿돈데 께다 라 에스따시온?"
+    },
+    {
+      "id": "es-20261223-2",
+      "text": "Tenés que ir todo derecho.",
+      "translation": "쭉 직진해서 가셔야 해요.",
+      "situation": "방향 알려줄 때",
+      "words": [
+        {
+          "word": "Tenés",
+          "pos": "동사",
+          "meaning": "~해야 하다, 가지다",
+          "ipa": "teˈnes",
+          "lemma": "tener",
+          "note": "vos 현재형 (tú tienes → vos tenés)"
+        },
+        {
+          "word": "ir",
+          "pos": "동사",
+          "meaning": "가다",
+          "ipa": "iɾ"
+        },
+        {
+          "word": "derecho",
+          "pos": "부사",
+          "meaning": "곧장, 똑바로",
+          "ipa": "deˈɾetʃo"
+        }
+      ],
+      "tip": "Tenés que + 동사원형은 상대방에게 '~해야 해요'라고 길이나 방법을 안내할 때 쓰는 유용한 패턴이에요.",
+      "reading": "떼네스 께 이르 또도 데레초."
+    },
+    {
+      "id": "es-20261223-3",
+      "text": "¿Está muy lejos de acá?",
+      "translation": "여기서 많이 먼가요?",
+      "situation": "거리 물어볼 때",
+      "words": [
+        {
+          "word": "Está",
+          "pos": "동사",
+          "meaning": "있다",
+          "ipa": "esˈta",
+          "lemma": "estar"
+        },
+        {
+          "word": "lejos",
+          "pos": "부사",
+          "meaning": "멀리",
+          "ipa": "ˈlexos"
+        },
+        {
+          "word": "acá",
+          "pos": "부사",
+          "meaning": "여기",
+          "ipa": "aˈka",
+          "note": "아르헨티나에서 주로 씀 (스페인: aquí)"
+        }
+      ],
+      "tip": "¿Está lejos de + 장소?는 어떤 장소로부터 먼지 물어볼 때 활용하기 좋은 질문이에요.",
+      "reading": "¿에스따 무이 레호스 데 아까?"
+    },
+    {
+      "id": "es-20261223-4",
+      "text": "No, está muy cerca.",
+      "translation": "아니요, 아주 가까워요.",
+      "situation": "거리가 가깝다고 할 때",
+      "words": [
+        {
+          "word": "No",
+          "pos": "부사",
+          "meaning": "아니요",
+          "ipa": "no"
+        },
+        {
+          "word": "muy",
+          "pos": "부사",
+          "meaning": "매우, 아주",
+          "ipa": "mwi"
+        },
+        {
+          "word": "cerca",
+          "pos": "부사",
+          "meaning": "가까이",
+          "ipa": "ˈseɾka"
+        }
+      ],
+      "tip": "Está cerca는 '가까워요'라는 뜻이며, 앞에 muy(매우)를 넣어 거리가 아주 가까움을 표현할 수 있어요.",
+      "reading": "노, 에스따 무이 세르까."
+    },
+    {
+      "id": "es-20261223-5",
+      "text": "¡Genial, voy a ir caminando!",
+      "translation": "좋네요, 걸어서 갈게요!",
+      "situation": "걸어가겠다고 답할 때",
+      "words": [
+        {
+          "word": "Genial",
+          "pos": "형용사",
+          "meaning": "좋아요, 훌륭해요",
+          "ipa": "xeˈnjal"
+        },
+        {
+          "word": "voy",
+          "pos": "동사",
+          "meaning": "(내가) 가다",
+          "ipa": "boj",
+          "lemma": "ir"
+        },
+        {
+          "word": "caminando",
+          "pos": "동사",
+          "meaning": "걸어서",
+          "ipa": "kamiˈnando",
+          "lemma": "caminar"
+        }
+      ],
+      "tip": "voy a + 동사원형은 '~할 거예요'라는 가까운 미래의 계획을 말할 때 쓰는 기본 표현이에요.",
+      "reading": "¡헤니알, 보이 아 이르 까미난도!"
+    }
+  ]
+}

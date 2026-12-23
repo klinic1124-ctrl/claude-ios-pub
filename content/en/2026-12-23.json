@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-23",
+  "language": "en",
+  "theme": "길 묻기·교통",
+  "level": "초급~중급",
+  "sentences": [
+    {
+      "id": "en-20261223-1",
+      "text": "Am I headed in the right direction?",
+      "translation": "제가 맞는 방향으로 가고 있나요?",
+      "situation": "길에서 방향 확인할 때",
+      "words": [
+        {
+          "word": "headed",
+          "pos": "동사",
+          "meaning": "향하다, 가다",
+          "ipa": "ˈhɛdɪd",
+          "lemma": "head"
+        },
+        {
+          "word": "direction",
+          "pos": "명사",
+          "meaning": "방향",
+          "ipa": "dəˈrɛkʃn"
+        }
+      ],
+      "tip": "길을 걷다가 방향이 헷갈릴 때 지나가는 사람에게 가볍게 묻기 좋은 표현이에요."
+    },
+    {
+      "id": "en-20261223-2",
+      "text": "Just keep going straight for two blocks.",
+      "translation": "두 블록만 곧장 앞으로 가세요.",
+      "situation": "직진 방향 안내할 때",
+      "words": [
+        {
+          "word": "straight",
+          "pos": "부사",
+          "meaning": "똑바로, 곧장",
+          "ipa": "streɪt"
+        },
+        {
+          "word": "blocks",
+          "pos": "명사",
+          "meaning": "구역, 블록",
+          "ipa": "blɑːks",
+          "lemma": "block"
+        }
+      ],
+      "tip": "미국 도시에서는 거리 단위를 '블록(blocks)'으로 설명하는 경우가 아주 흔해요."
+    },
+    {
+      "id": "en-20261223-3",
+      "text": "Take a left at the intersection.",
+      "translation": "교차로에서 좌회전하세요.",
+      "situation": "방향 전환 알려줄 때",
+      "words": [
+        {
+          "word": "Take",
+          "pos": "동사",
+          "meaning": "(길을) 잡다, 돌다",
+          "ipa": "teɪk"
+        },
+        {
+          "word": "intersection",
+          "pos": "명사",
+          "meaning": "교차로, 사거리",
+          "ipa": "ˌɪntərˈsɛkʃn",
+          "note": "영국 영어로는 보통 crossroads나 junction이라고 해요."
+        }
+      ],
+      "tip": "'좌회전하다'는 'turn left'뿐 아니라 'take a left'로도 자주 써요."
+    },
+    {
+      "id": "en-20261223-4",
+      "text": "Where do I transfer to the blue line?",
+      "translation": "파란색 지하철 노선으로 어디서 환승하나요?",
+      "situation": "환승역 물어볼 때",
+      "words": [
+        {
+          "word": "transfer",
+          "pos": "동사",
+          "meaning": "환승하다, 갈아타다",
+          "ipa": "trænsˈfɜːr"
+        },
+        {
+          "word": "line",
+          "pos": "명사",
+          "meaning": "(철도·지하철) 노선",
+          "ipa": "laɪn"
+        }
+      ],
+      "tip": "'transfer to + 노선명' 형태로 지하철이나 버스 환승을 물어볼 수 있어요."
+    },
+    {
+      "id": "en-20261223-5",
+      "text": "You need to switch trains at City Hall.",
+      "translation": "시청역에서 지하철을 갈아타셔야 해요.",
+      "situation": "환승 방법 안내할 때",
+      "words": [
+        {
+          "word": "switch",
+          "pos": "동사",
+          "meaning": "바꾸다, 갈아타다",
+          "ipa": "swɪtʃ"
+        },
+        {
+          "word": "trains",
+          "pos": "명사",
+          "meaning": "기차, 전철",
+          "ipa": "treɪnz",
+          "lemma": "train"
+        }
+      ],
+      "tip": "'switch trains'는 열차를 갈아탄다는 뜻의 자연스러운 구어 표현이에요."
+    }
+  ]
+}
