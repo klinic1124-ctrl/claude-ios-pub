@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-24",
+  "language": "es",
+  "theme": "쇼핑",
+  "level": "완전 초급",
+  "sentences": [
+    {
+      "id": "es-20261224-1",
+      "text": "¿Dónde están los probadores?",
+      "translation": "탈의실이 어디에 있어요?",
+      "situation": "탈의실 찾을 때",
+      "words": [
+        {
+          "word": "Dónde",
+          "pos": "의문사",
+          "meaning": "어디",
+          "ipa": "ˈdonde"
+        },
+        {
+          "word": "están",
+          "pos": "동사",
+          "meaning": "있다",
+          "ipa": "esˈtan",
+          "lemma": "estar",
+          "note": "estar의 3인칭 복수 현재형"
+        },
+        {
+          "word": "probadores",
+          "pos": "명사",
+          "meaning": "탈의실",
+          "ipa": "pɾoβaˈðoɾes",
+          "lemma": "probador",
+          "note": "남성 복수형"
+        }
+      ],
+      "tip": "'¿Dónde están + 복수명사?'는 여러 개가 있는 장소나 물건의 위치를 물어볼 때 쓰는 패턴이에요.",
+      "reading": "¿돈데 에스딴 로스 쁘로바도레스?"
+    },
+    {
+      "id": "es-20261224-2",
+      "text": "Quiero probar este pantalón.",
+      "translation": "이 바지 입어보고 싶어요.",
+      "situation": "옷을 입어보고 싶을 때",
+      "words": [
+        {
+          "word": "Quiero",
+          "pos": "동사",
+          "meaning": "원하다",
+          "ipa": "ˈkjeɾo",
+          "lemma": "querer",
+          "note": "querer의 1인칭 단수 현재형"
+        },
+        {
+          "word": "probar",
+          "pos": "동사",
+          "meaning": "입어보다, 시험하다",
+          "ipa": "pɾoˈβaɾ"
+        },
+        {
+          "word": "este",
+          "pos": "형용사",
+          "meaning": "이",
+          "ipa": "ˈeste",
+          "note": "남성 단수 지시형용사"
+        },
+        {
+          "word": "pantalón",
+          "pos": "명사",
+          "meaning": "바지",
+          "ipa": "pantaˈlon"
+        }
+      ],
+      "tip": "'Quiero + 동사원형'은 '~하고 싶어요'라는 뜻으로, 'probar(입어보다)' 뒤에 옷 이름을 붙여 활용해요.",
+      "reading": "끼에로 쁘로바르 에스떼 빤딸론."
+    },
+    {
+      "id": "es-20261224-3",
+      "text": "Me queda muy bien.",
+      "translation": "저한테 아주 잘 맞아요.",
+      "situation": "옷 핏이 마음에 들 때",
+      "words": [
+        {
+          "word": "queda",
+          "pos": "동사",
+          "meaning": "(옷 등이) 맞다, 어울리다",
+          "ipa": "ˈkeða",
+          "lemma": "quedar",
+          "note": "quedar의 3인칭 단수 현재형"
+        },
+        {
+          "word": "muy",
+          "pos": "부사",
+          "meaning": "매우, 아주",
+          "ipa": "mwi"
+        },
+        {
+          "word": "bien",
+          "pos": "부사",
+          "meaning": "잘, 좋게",
+          "ipa": "bjen"
+        }
+      ],
+      "tip": "'Me queda bien'은 옷이나 신발이 몸에 딱 맞거나 잘 어울릴 때 쓰는 필수 표현이에요.",
+      "reading": "메 께다 무이 비엔."
+    },
+    {
+      "id": "es-20261224-4",
+      "text": "¿Tenés algo más barato?",
+      "translation": "혹시 더 저렴한 것 있나요?",
+      "situation": "다른 가격대 물어볼 때",
+      "words": [
+        {
+          "word": "Tenés",
+          "pos": "동사",
+          "meaning": "가지고 있다",
+          "ipa": "teˈnes",
+          "lemma": "tener",
+          "note": "vos 현재형 (tú tienes → vos tenés)"
+        },
+        {
+          "word": "algo",
+          "pos": "대명사",
+          "meaning": "무언가, 어떤 것",
+          "ipa": "ˈalɣo"
+        },
+        {
+          "word": "barato",
+          "pos": "형용사",
+          "meaning": "저렴한, 싼",
+          "ipa": "baˈɾato"
+        }
+      ],
+      "tip": "'¿Tenés + 명사?'에 'más + 형용사(더 ~한)'를 더해 '더 ~한 것 있나요?'라고 폭넓게 물어볼 수 있어요.",
+      "reading": "¿떼네스 알고 마스 바라또?"
+    },
+    {
+      "id": "es-20261224-5",
+      "text": "Voy a comprar este.",
+      "translation": "이걸로 살게요.",
+      "situation": "구매 결정할 때",
+      "words": [
+        {
+          "word": "Voy",
+          "pos": "동사",
+          "meaning": "가다",
+          "ipa": "boi̯",
+          "lemma": "ir",
+          "note": "ir의 1인칭 단수 현재형"
+        },
+        {
+          "word": "comprar",
+          "pos": "동사",
+          "meaning": "사다, 구매하다",
+          "ipa": "komˈpɾaɾ"
+        },
+        {
+          "word": "este",
+          "pos": "대명사",
+          "meaning": "이것",
+          "ipa": "ˈeste",
+          "note": "남성 단수 지시대명사"
+        }
+      ],
+      "tip": "'Voy a + 동사원형'은 '~할 거예요'라는 미래 표현으로, 구매를 결정하고 직원에게 알릴 때 자주 써요.",
+      "reading": "보이 아 꼼쁘라르 에스떼."
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-24",
+  "language": "en",
+  "theme": "쇼핑",
+  "level": "초급~중급",
+  "sentences": [
+    {
+      "id": "en-20261224-1",
+      "text": "Do you have any more of these in the back?",
+      "translation": "이거 창고에 재고 더 있나요?",
+      "situation": "창고 재고를 문의할 때",
+      "words": [
+        {
+          "word": "in the back",
+          "pos": "명사구",
+          "meaning": "창고에, 매장 뒤편에",
+          "ipa": "ɪn ðə bæk",
+          "note": "매장 매대 뒤편의 창고(stockroom) 공간을 뜻해요."
+        }
+      ],
+      "tip": "진열대에 물건이 없을 때 직원에게 창고 재고가 남아있는지 물어보는 대표적인 표현이에요."
+    },
+    {
+      "id": "en-20261224-2",
+      "text": "Let me check our inventory real quick.",
+      "translation": "재고가 있는지 얼른 확인해 드릴게요.",
+      "situation": "직원이 재고 조회를 해줄 때",
+      "words": [
+        {
+          "word": "inventory",
+          "pos": "명사",
+          "meaning": "재고, 재고 목록",
+          "ipa": "ˈɪnvənˌtɔri",
+          "note": "영국 영어에서는 주로 stock이라는 표현을 많이 써요."
+        },
+        {
+          "word": "real quick",
+          "pos": "부사구",
+          "meaning": "얼른, 빠르게",
+          "ipa": "ˈriəl kwɪk"
+        }
+      ],
+      "tip": "'real quick'은 '재빨리', '잠깐만'이라는 뜻으로 원어민 구어체에서 자주 쓰여요."
+    },
+    {
+      "id": "en-20261224-3",
+      "text": "Does this coupon apply to clearance items?",
+      "translation": "이 쿠폰 클리어런스 세일 상품에도 적용되나요?",
+      "situation": "쿠폰 적용 여부를 확인할 때",
+      "words": [
+        {
+          "word": "coupon",
+          "pos": "명사",
+          "meaning": "할인 쿠폰",
+          "ipa": "ˈkuˌpɑn",
+          "note": "지역이나 화자에 따라 ˈkjuˌpɑn으로 발음하기도 해요."
+        },
+        {
+          "word": "apply to",
+          "pos": "동사구",
+          "meaning": "~에 적용되다",
+          "ipa": "əˈplaɪ tu"
+        },
+        {
+          "word": "clearance",
+          "pos": "명사",
+          "meaning": "재고 정리 세일",
+          "ipa": "ˈklɪrəns",
+          "note": "이월 상품이나 마지막 재고 처분을 위한 특별 할인을 뜻해요."
+        }
+      ],
+      "tip": "'apply to'는 할인이나 혜택이 특정 대상에 '적용되다'라는 의미예요."
+    },
+    {
+      "id": "en-20261224-4",
+      "text": "Can you put this on hold for an hour?",
+      "translation": "이거 한 시간만 킵해 주실 수 있나요?",
+      "situation": "물건을 잠시 맡겨둘 때",
+      "words": [
+        {
+          "word": "put this on hold",
+          "pos": "동사구",
+          "meaning": "~을 킵해 두다, 보류하다",
+          "ipa": "pʊt ðɪs ɑn hoʊld",
+          "lemma": "put on hold",
+          "note": "쇼핑 시 상품을 카운터 뒤에 잠시 보관해 달라고 할 때 유용해요."
+        }
+      ],
+      "tip": "더 둘러보고 구매를 결정하고 싶을 때 매장 측에 잠시 상품을 빼달라고 부탁하는 말이에요."
+    },
+    {
+      "id": "en-20261224-5",
+      "text": "Do you guys price match with online competitors?",
+      "translation": "온라인 경쟁사 최저가에 맞춰 가격 매칭해 주시나요?",
+      "situation": "가격 매칭 정책을 물어볼 때",
+      "words": [
+        {
+          "word": "price match",
+          "pos": "동사",
+          "meaning": "타사 최저가에 맞춰 가격을 할인해 주다",
+          "ipa": "ˈpraɪs mætʃ"
+        },
+        {
+          "word": "competitors",
+          "pos": "명사",
+          "meaning": "경쟁 업체, 경쟁사",
+          "ipa": "kəmˈpɛtətərz",
+          "lemma": "competitor"
+        }
+      ],
+      "tip": "미국의 대형 매장들은 다른 사이트의 더 저렴한 정품 가격을 보여주면 그 가격으로 깎아주는 경우가 많아요."
+    }
+  ]
+}
