@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-25",
+  "language": "es",
+  "theme": "감정·리액션",
+  "level": "완전 초급",
+  "sentences": [
+    {
+      "id": "es-20261225-1",
+      "text": "¿Vos estás contento hoy?",
+      "translation": "너 오늘 기분 좋아?",
+      "situation": "기분을 물어볼 때",
+      "words": [
+        {
+          "word": "Vos",
+          "pos": "대명사",
+          "meaning": "너, 당신",
+          "ipa": "bos",
+          "note": "아르헨티나에서 tú 대신 쓰는 2인칭 대명사예요."
+        },
+        {
+          "word": "estás",
+          "pos": "동사",
+          "meaning": "있다, (상태이다)",
+          "ipa": "esˈtas",
+          "lemma": "estar",
+          "note": "vos 현재형 (tú estás와 형태가 같아요)"
+        },
+        {
+          "word": "contento",
+          "pos": "형용사",
+          "meaning": "기쁜, 만족스러운",
+          "ipa": "konˈtento"
+        },
+        {
+          "word": "hoy",
+          "pos": "부사",
+          "meaning": "오늘",
+          "ipa": "oj"
+        }
+      ],
+      "tip": "'¿Vos estás + 형용사?'는 상대방의 현재 감정이나 기분을 물어볼 때 자주 써요.",
+      "reading": "¿보스 에스따스 꼰뗀또 오이?"
+    },
+    {
+      "id": "es-20261225-2",
+      "text": "Sí, estoy muy feliz acá.",
+      "translation": "응, 나 여기 있어서 정말 행복해.",
+      "situation": "행복하다고 답할 때",
+      "words": [
+        {
+          "word": "estoy",
+          "pos": "동사",
+          "meaning": "(내가) 있다, ~하다",
+          "ipa": "esˈtoj",
+          "lemma": "estar",
+          "note": "estar 동사의 1인칭 단수 현재형이에요."
+        },
+        {
+          "word": "muy",
+          "pos": "부사",
+          "meaning": "아주, 매우",
+          "ipa": "muj"
+        },
+        {
+          "word": "feliz",
+          "pos": "형용사",
+          "meaning": "행복한",
+          "ipa": "feˈlis",
+          "note": "아르헨티나에서는 z를 [s]로 발음해요."
+        },
+        {
+          "word": "acá",
+          "pos": "부사",
+          "meaning": "여기",
+          "ipa": "aˈka",
+          "note": "아르헨티나에서는 aquí 대신 거의 항상 acá를 써요."
+        }
+      ],
+      "tip": "'Estoy + 형용사'는 자신의 기분이나 감정 상태를 표현하는 기본 패턴이에요.",
+      "reading": "시, 에스또이 무이 펠리스 아까."
+    },
+    {
+      "id": "es-20261225-3",
+      "text": "¡Qué linda noticia, che!",
+      "translation": "정말 좋은 소식이다, 친구야!",
+      "situation": "좋은 소식에 반응할 때",
+      "words": [
+        {
+          "word": "linda",
+          "pos": "형용사",
+          "meaning": "좋은, 예쁜",
+          "ipa": "ˈlinda",
+          "lemma": "lindo",
+          "note": "중남미에서 bueno나 bonito 대신 일상적으로 아주 많이 써요."
+        },
+        {
+          "word": "noticia",
+          "pos": "명사",
+          "meaning": "소식, 뉴스",
+          "ipa": "noˈtisja"
+        },
+        {
+          "word": "che",
+          "pos": "감탄사",
+          "meaning": "어이, 얘, 친구야",
+          "ipa": "t͡ʃe",
+          "note": "아르헨티나 사람들의 대표적인 친근한 호칭 추임새예요."
+        }
+      ],
+      "tip": "'¡Qué + 형용사 + 명사!' 패턴으로 어떤 일이나 소식에 대해 기분 좋게 감탄할 수 있어요.",
+      "reading": "¡께 린다 노띠시아, 체!"
+    },
+    {
+      "id": "es-20261225-4",
+      "text": "Ahora estoy mucho más tranquilo.",
+      "translation": "이제 훨씬 더 안심이 돼.",
+      "situation": "안도감을 표현할 때",
+      "words": [
+        {
+          "word": "Ahora",
+          "pos": "부사",
+          "meaning": "지금, 이제",
+          "ipa": "aˈoɾa"
+        },
+        {
+          "word": "mucho",
+          "pos": "부사",
+          "meaning": "훨씬, 많이",
+          "ipa": "ˈmut͡ʃo",
+          "note": "más 앞에서 '훨씬 더'라는 의미로 비교를 강조해요."
+        },
+        {
+          "word": "más",
+          "pos": "부사",
+          "meaning": "더",
+          "ipa": "mas"
+        },
+        {
+          "word": "tranquilo",
+          "pos": "형용사",
+          "meaning": "마음이 편한, 안심한",
+          "ipa": "tɾaŋˈkilo"
+        }
+      ],
+      "tip": "'Estoy más + 형용사'는 이전보다 감정이 '더 ~해졌다'고 말할 때 유용해요.",
+      "reading": "아오라 에스또이 무초 마스 뜨란낄로."
+    },
+    {
+      "id": "es-20261225-5",
+      "text": "Dale, todo va a estar bien.",
+      "translation": "그래, 다 잘 될 거야.",
+      "situation": "상대를 안심시킬 때",
+      "words": [
+        {
+          "word": "Dale",
+          "pos": "감탄사",
+          "meaning": "그래, 좋아",
+          "ipa": "ˈdale",
+          "note": "아르헨티나에서 상대방 말에 맞장구치거나 동의할 때 입버릇처럼 써요."
+        },
+        {
+          "word": "todo",
+          "pos": "대명사",
+          "meaning": "모든 것, 전부",
+          "ipa": "ˈtoðo"
+        },
+        {
+          "word": "va",
+          "pos": "동사",
+          "meaning": "가다, ~하려고 하다",
+          "ipa": "ba",
+          "lemma": "ir",
+          "note": "'va a + 동사원형' 형태로 가까운 미래를 나타내요."
+        },
+        {
+          "word": "bien",
+          "pos": "부사",
+          "meaning": "잘, 좋게",
+          "ipa": "bjen"
+        }
+      ],
+      "tip": "'Todo va a + 동사원형'은 '모든 게 ~될 거야'라며 격려나 위로를 건넬 때 쓰는 표현이에요.",
+      "reading": "달레, 또도 바 아 에스따르 비엔."
+    }
+  ]
+}

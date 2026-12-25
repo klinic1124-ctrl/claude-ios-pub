@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-25",
+  "language": "en",
+  "theme": "감정·리액션",
+  "level": "초급~중급",
+  "sentences": [
+    {
+      "id": "en-20261225-1",
+      "text": "I still can't wrap my head around this.",
+      "translation": "아직도 이게 도무지 실감이 안 나요.",
+      "situation": "충격이나 놀라운 소식을 접했을 때",
+      "words": [
+        {
+          "word": "wrap",
+          "pos": "동사",
+          "meaning": "감싸다, 이해하다",
+          "ipa": "ræp",
+          "note": "'wrap one's head around' 형태로 자주 쓰여요."
+        },
+        {
+          "word": "head",
+          "pos": "명사",
+          "meaning": "머리, 생각",
+          "ipa": "hɛd"
+        }
+      ],
+      "tip": "'wrap one's head around ~'는 복잡하거나 놀라운 일을 완전히 이해하고 실감할 때 자주 써요."
+    },
+    {
+      "id": "en-20261225-2",
+      "text": "Take a deep breath and take it all in.",
+      "translation": "숨 깊게 들이쉬고 천천히 만끽해 봐.",
+      "situation": "흥분한 상대를 진정시킬 때",
+      "words": [
+        {
+          "word": "breath",
+          "pos": "명사",
+          "meaning": "숨, 호흡",
+          "ipa": "brɛθ",
+          "note": "동사 형태는 breathe입니다."
+        },
+        {
+          "word": "take it all in",
+          "pos": "숙어",
+          "meaning": "천천히 음미하다, 만끽하다",
+          "ipa": "teɪk ɪt ɔl ɪn",
+          "lemma": "take in"
+        }
+      ],
+      "tip": "'take it all in'은 감격스러운 순간이나 멋진 경험을 천천히 음미하며 받아들인다는 뜻이에요."
+    },
+    {
+      "id": "en-20261225-3",
+      "text": "I was on pins and needles the whole time.",
+      "translation": "내내 안절부절못하고 마음을 졸였어.",
+      "situation": "극도로 긴장했던 감정을 털어놓을 때",
+      "words": [
+        {
+          "word": "pins and needles",
+          "pos": "숙어",
+          "meaning": "안절부절못하는, 초조한",
+          "ipa": "pɪnz ænd ˈnidəlz",
+          "note": "팔다리가 저릴 때도 이 표현을 써요."
+        },
+        {
+          "word": "whole",
+          "pos": "형용사",
+          "meaning": "전체의, 온전한",
+          "ipa": "hoʊl"
+        }
+      ],
+      "tip": "'on pins and needles'는 바늘방석 위에 앉은 것처럼 초조하고 불안한 상태를 뜻해요."
+    },
+    {
+      "id": "en-20261225-4",
+      "text": "You must be so relieved that it's over.",
+      "translation": "끝나서 마음이 정말 놓이겠어요.",
+      "situation": "큰일을 마친 상대를 공감해 줄 때",
+      "words": [
+        {
+          "word": "relieved",
+          "pos": "형용사",
+          "meaning": "안도하는, 다행으로 여기는",
+          "ipa": "rɪˈlivd"
+        },
+        {
+          "word": "over",
+          "pos": "형용사",
+          "meaning": "끝난",
+          "ipa": "ˈoʊvər"
+        }
+      ],
+      "tip": "'must be ~'를 써서 상대방의 감정에 깊이 공감하는 뉘앙스를 줄 수 있어요."
+    },
+    {
+      "id": "en-20261225-5",
+      "text": "Honestly, I'm just bursting with joy right now.",
+      "translation": "솔직히 지금 너무 기뻐서 터질 것 같아요.",
+      "situation": "벅찬 기쁨을 표현할 때",
+      "words": [
+        {
+          "word": "bursting",
+          "pos": "동사",
+          "meaning": "터질 듯하다, 가득 차다",
+          "ipa": "ˈbɜrstɪŋ",
+          "lemma": "burst"
+        },
+        {
+          "word": "joy",
+          "pos": "명사",
+          "meaning": "기쁨, 환희",
+          "ipa": "dʒɔɪ"
+        }
+      ],
+      "tip": "'burst with ~'는 감정이 마음속에서 벅차올라 터져 나올 듯한 상태를 생생하게 나타내요."
+    }
+  ]
+}
