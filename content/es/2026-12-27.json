@@ -1,0 +1,164 @@
+{
+  "date": "2026-12-27",
+  "language": "es",
+  "theme": "여행·숙소",
+  "level": "완전 초급",
+  "sentences": [
+    {
+      "id": "es-20261227-1",
+      "text": "¿Tenés lugar para dos personas?",
+      "translation": "두 명 묵을 자리 있나요?",
+      "situation": "숙소 빈자리를 문의할 때",
+      "words": [
+        {
+          "word": "Tenés",
+          "pos": "동사",
+          "meaning": "가지고 있다, 있다",
+          "ipa": "teˈnes",
+          "lemma": "tener",
+          "note": "vos 현재형 (tú tienes → vos tenés)"
+        },
+        {
+          "word": "lugar",
+          "pos": "명사",
+          "meaning": "자리, 공간",
+          "ipa": "luˈɣaɾ"
+        },
+        {
+          "word": "personas",
+          "pos": "명사",
+          "meaning": "사람들",
+          "ipa": "peɾˈsonas",
+          "lemma": "persona"
+        }
+      ],
+      "tip": "¿Tenés + 명사?는 '혹시 ~이 있나요?' 하고 물어볼 때 쓰는 가장 기본적이고 유용한 패턴이에요.",
+      "reading": "¿떼네스 루가르 빠라 도스 뻬르소나스?"
+    },
+    {
+      "id": "es-20261227-2",
+      "text": "¿Me das la llave, por favor?",
+      "translation": "열쇠 좀 주시겠어요?",
+      "situation": "방 열쇠를 요청할 때",
+      "words": [
+        {
+          "word": "das",
+          "pos": "동사",
+          "meaning": "주다",
+          "ipa": "das",
+          "lemma": "dar",
+          "note": "vos 현재형 (dar 동사는 tú와 형태가 같아요)"
+        },
+        {
+          "word": "llave",
+          "pos": "명사",
+          "meaning": "열쇠",
+          "ipa": "ˈʃaβe",
+          "note": "아르헨티나에서는 ll을 [ʃ](쉬) 소리로 발음해요."
+        },
+        {
+          "word": "favor",
+          "pos": "명사",
+          "meaning": "부탁, 호의",
+          "ipa": "faˈβoɾ",
+          "note": "por favor 형태로 '부탁합니다'라는 뜻이에요."
+        }
+      ],
+      "tip": "¿Me das + 명사?는 '나에게 ~을 줄 수 있나요?'라며 물건을 요청할 때 자주 쓰는 패턴이에요.",
+      "reading": "¿메 다스 라 샤베, 뽀르 파보르?"
+    },
+    {
+      "id": "es-20261227-3",
+      "text": "¿Dónde está el ascensor?",
+      "translation": "엘리베이터가 어디에 있나요?",
+      "situation": "엘리베이터를 찾을 때",
+      "words": [
+        {
+          "word": "Dónde",
+          "pos": "부사",
+          "meaning": "어디에",
+          "ipa": "ˈdonde"
+        },
+        {
+          "word": "está",
+          "pos": "동사",
+          "meaning": "있다",
+          "ipa": "esˈta",
+          "lemma": "estar",
+          "note": "3인칭 단수 현재형"
+        },
+        {
+          "word": "ascensor",
+          "pos": "명사",
+          "meaning": "엘리베이터",
+          "ipa": "asenˈsoɾ",
+          "note": "중남미에서는 c를 s로 발음해요(세세오)."
+        }
+      ],
+      "tip": "¿Dónde está + 단수 명사?는 건물 안에서 특정 시설이나 장소의 위치를 물을 때 항상 쓰는 패턴이에요.",
+      "reading": "¿돈데 에스따 엘 아스센소르?"
+    },
+    {
+      "id": "es-20261227-4",
+      "text": "¿Cuál es la clave del wifi?",
+      "translation": "와이파이 비밀번호가 뭐예요?",
+      "situation": "와이파이 비번을 물을 때",
+      "words": [
+        {
+          "word": "Cuál",
+          "pos": "대명사",
+          "meaning": "무엇, 어느 것",
+          "ipa": "kwal"
+        },
+        {
+          "word": "clave",
+          "pos": "명사",
+          "meaning": "비밀번호, 암호",
+          "ipa": "ˈklaβe",
+          "note": "아르헨티나 등 남미에서 비밀번호를 주로 clave라고 불러요."
+        },
+        {
+          "word": "wifi",
+          "pos": "명사",
+          "meaning": "와이파이",
+          "ipa": "ˈwajfaj"
+        }
+      ],
+      "tip": "¿Cuál es + 명사?는 비밀번호, 이름, 번호처럼 정보를 물어볼 때 '무엇인가요?'라는 뜻으로 써요.",
+      "reading": "¿꾸알 에스 라 끌라베 델 우이피?"
+    },
+    {
+      "id": "es-20261227-5",
+      "text": "Necesito una toalla limpia.",
+      "translation": "깨끗한 수건이 필요해요.",
+      "situation": "프런트에 수건을 요청할 때",
+      "words": [
+        {
+          "word": "Necesito",
+          "pos": "동사",
+          "meaning": "필요하다",
+          "ipa": "neseˈsito",
+          "lemma": "necesitar",
+          "note": "1인칭 단수 현재형"
+        },
+        {
+          "word": "toalla",
+          "pos": "명사",
+          "meaning": "수건, 타월",
+          "ipa": "toˈaʃa",
+          "note": "아르헨티나에서는 ll을 [ʃ](쉬) 소리로 발음해요."
+        },
+        {
+          "word": "limpia",
+          "pos": "형용사",
+          "meaning": "깨끗한",
+          "ipa": "ˈlimpja",
+          "lemma": "limpio",
+          "note": "여성 단수 형태"
+        }
+      ],
+      "tip": "Necesito + 명사는 '~이 필요해요'라는 뜻으로, 필요한 물품을 프런트에 요청할 때 아주 유용해요.",
+      "reading": "네세시또 우나 또아샤 림삐아."
+    }
+  ]
+}

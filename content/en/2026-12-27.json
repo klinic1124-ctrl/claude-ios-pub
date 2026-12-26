@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-27",
+  "language": "en",
+  "theme": "여행·숙소",
+  "level": "초급~중급",
+  "sentences": [
+    {
+      "id": "en-20261227-1",
+      "text": "My key card isn't working for some reason.",
+      "translation": "제 카드키가 왠지 작동을 안 하네요.",
+      "situation": "카드키가 안 될 때",
+      "words": [
+        {
+          "word": "key card",
+          "pos": "명사",
+          "meaning": "카드키",
+          "ipa": "ˈki ˌkɑrd"
+        },
+        {
+          "word": "working",
+          "pos": "동사",
+          "meaning": "작동하다",
+          "ipa": "ˈwɜrkɪŋ",
+          "lemma": "work"
+        },
+        {
+          "word": "for some reason",
+          "pos": "숙어",
+          "meaning": "왠지, 무슨 이유에서인지",
+          "ipa": "fɔr sʌm ˈrizən"
+        }
+      ],
+      "tip": "이유를 잘 모르겠지만 문제가 발생했을 때 문장 끝에 'for some reason'을 덧붙이면 자연스러워요."
+    },
+    {
+      "id": "en-20261227-2",
+      "text": "Let me make you a new one right away.",
+      "translation": "바로 새 카드로 만들어 드릴게요.",
+      "situation": "직원이 재발급해 줄 때",
+      "words": [
+        {
+          "word": "make",
+          "pos": "동사",
+          "meaning": "만들어 주다",
+          "ipa": "meɪk"
+        },
+        {
+          "word": "right away",
+          "pos": "부사구",
+          "meaning": "곧바로, 즉시",
+          "ipa": "ˌraɪt əˈweɪ",
+          "note": "영국 영어에서는 straight away를 자주 써요."
+        }
+      ],
+      "tip": "'new one'은 앞에서 언급한 카드키를 대신 가리키는 자연스러운 표현이에요."
+    },
+    {
+      "id": "en-20261227-3",
+      "text": "Do you guys offer a free shuttle to the airport?",
+      "translation": "혹시 공항까지 가는 무료 셔틀버스가 있나요?",
+      "situation": "공항 셔틀 문의할 때",
+      "words": [
+        {
+          "word": "offer",
+          "pos": "동사",
+          "meaning": "제공하다",
+          "ipa": "ˈɔfər"
+        },
+        {
+          "word": "shuttle",
+          "pos": "명사",
+          "meaning": "정기 왕복 버스, 셔틀",
+          "ipa": "ˈʃʌtl"
+        }
+      ],
+      "tip": "호텔이나 상점에 제공 서비스를 문의할 때 'Do you guys offer ~?' 패턴을 자주 써요."
+    },
+    {
+      "id": "en-20261227-4",
+      "text": "Yes, it runs every thirty minutes from the lobby.",
+      "translation": "네, 로비에서 30분 간격으로 운행해요.",
+      "situation": "셔틀 운행 시간 안내",
+      "words": [
+        {
+          "word": "runs",
+          "pos": "동사",
+          "meaning": "(교통수단이) 운행하다",
+          "ipa": "rʌnz",
+          "lemma": "run"
+        },
+        {
+          "word": "every thirty minutes",
+          "pos": "부사구",
+          "meaning": "30분마다",
+          "ipa": "ˈɛvri ˈθɜrti ˈmɪnɪts",
+          "note": "'every half hour'로 바꿔 써도 같아요."
+        }
+      ],
+      "tip": "대중교통이나 셔틀의 배차 간격을 나타낼 때는 'run every + 시간'을 써요."
+    },
+    {
+      "id": "en-20261227-5",
+      "text": "Can we request a late checkout tomorrow?",
+      "translation": "내일 레이트 체크아웃을 신청할 수 있을까요?",
+      "situation": "퇴실 연장 요청할 때",
+      "words": [
+        {
+          "word": "request",
+          "pos": "동사",
+          "meaning": "요청하다, 신청하다",
+          "ipa": "rɪˈkwɛst"
+        },
+        {
+          "word": "late checkout",
+          "pos": "명사구",
+          "meaning": "늦은 퇴실 (레이트 체크아웃)",
+          "ipa": "ˌleɪt ˈtʃɛkˌaʊt"
+        }
+      ],
+      "tip": "규정 시간보다 늦게 퇴실하고 싶을 때 'late checkout'을 요청해 보세요."
+    }
+  ]
+}
