@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-26",
+  "language": "es",
+  "theme": "약속 잡기",
+  "level": "완전 초급",
+  "sentences": [
+    {
+      "id": "es-20261226-1",
+      "text": "¿Tenés planes para hoy?",
+      "translation": "오늘 약속 있어?",
+      "situation": "오늘 약속 물어볼 때",
+      "words": [
+        {
+          "word": "Tenés",
+          "pos": "동사",
+          "meaning": "너는 가지고 있다",
+          "ipa": "teˈnes",
+          "lemma": "tener",
+          "note": "vos 현재형 (tú tienes → vos tenés)"
+        },
+        {
+          "word": "planes",
+          "pos": "명사",
+          "meaning": "계획들, 약속들",
+          "ipa": "ˈplanes",
+          "lemma": "plan",
+          "note": "남성 복수 명사"
+        },
+        {
+          "word": "hoy",
+          "pos": "부사",
+          "meaning": "오늘",
+          "ipa": "oi̯"
+        }
+      ],
+      "tip": "¿Tenés + 명사?는 '~있어?'라는 뜻으로, 상대방에게 약속이나 물건이 있는지 물어볼 때 유용해요.",
+      "reading": "¿떼네스 쁠라네스 빠라 오이?"
+    },
+    {
+      "id": "es-20261226-2",
+      "text": "No tengo planes todavía.",
+      "translation": "아니, 아직 아무 약속 없어.",
+      "situation": "약속이 없다고 답할 때",
+      "words": [
+        {
+          "word": "tengo",
+          "pos": "동사",
+          "meaning": "나는 가지고 있다",
+          "ipa": "ˈteŋɡo",
+          "lemma": "tener",
+          "note": "1인칭 단수 현재형"
+        },
+        {
+          "word": "planes",
+          "pos": "명사",
+          "meaning": "계획들",
+          "ipa": "ˈplanes",
+          "lemma": "plan"
+        },
+        {
+          "word": "todavía",
+          "pos": "부사",
+          "meaning": "아직",
+          "ipa": "toðaˈβi.a"
+        }
+      ],
+      "tip": "No tengo + 명사는 '~가 없다'는 뜻이며, todavía(아직)를 덧붙여 아직 계획이 없음을 나타낼 수 있어요.",
+      "reading": "노 뗀고 쁠라네스 또다비아."
+    },
+    {
+      "id": "es-20261226-3",
+      "text": "¿Nos juntamos en la plaza?",
+      "translation": "우리 광장에서 만날래?",
+      "situation": "만날 장소를 제안할 때",
+      "words": [
+        {
+          "word": "Nos",
+          "pos": "대명사",
+          "meaning": "우리를, 서로",
+          "ipa": "nos",
+          "note": "재귀대명사 1인칭 복수"
+        },
+        {
+          "word": "juntamos",
+          "pos": "동사",
+          "meaning": "모이다, 만나다",
+          "ipa": "xunˈtamos",
+          "lemma": "juntarse",
+          "note": "아르헨티나에서 친구끼리 약속 잡을 때 가장 흔히 쓰는 동사"
+        },
+        {
+          "word": "plaza",
+          "pos": "명사",
+          "meaning": "광장",
+          "ipa": "ˈplasa",
+          "note": "여성 명사, seseo 발음"
+        }
+      ],
+      "tip": "¿Nos juntamos en + 장소?는 '우리 ~에서 모일까(만날까)?'라는 뜻으로 약속 장소를 정할 때 자주 써요.",
+      "reading": "¿노스 훈따모스 엔 라 쁠라사?"
+    },
+    {
+      "id": "es-20261226-4",
+      "text": "¿Podés a las cinco?",
+      "translation": "5시에 시간 돼?",
+      "situation": "약속 시간을 물어볼 때",
+      "words": [
+        {
+          "word": "Podés",
+          "pos": "동사",
+          "meaning": "너는 할 수 있다, 가능하다",
+          "ipa": "poˈðes",
+          "lemma": "poder",
+          "note": "vos 현재형 (tú puedes → vos podés)"
+        },
+        {
+          "word": "cinco",
+          "pos": "수사",
+          "meaning": "다섯, 5시",
+          "ipa": "ˈsiŋko",
+          "note": "seseo 발음"
+        }
+      ],
+      "tip": "¿Podés a las + 시간?은 '~시에 돼(가능해)?'라는 뜻으로, 약속 시간을 확인할 때 써요.",
+      "reading": "¿뽀데스 아 라스 신꼬?"
+    },
+    {
+      "id": "es-20261226-5",
+      "text": "¡Buenísimo, a las cinco puedo!",
+      "translation": "아주 좋아, 5시에 갈 수 있어!",
+      "situation": "시간을 수락하고 확정할 때",
+      "words": [
+        {
+          "word": "Buenísimo",
+          "pos": "형용사",
+          "meaning": "아주 좋은, 최고인",
+          "ipa": "bweˈnisimo",
+          "lemma": "bueno",
+          "note": "구어에서 맞장구 감탄사로 자주 써요"
+        },
+        {
+          "word": "cinco",
+          "pos": "수사",
+          "meaning": "다섯, 5시",
+          "ipa": "ˈsiŋko"
+        },
+        {
+          "word": "puedo",
+          "pos": "동사",
+          "meaning": "나는 할 수 있다, 가능하다",
+          "ipa": "ˈpweðo",
+          "lemma": "poder",
+          "note": "1인칭 단수 현재형"
+        }
+      ],
+      "tip": "Buenísimo는 '아주 좋아'라는 감탄사이며, puedo(가능해)와 함께 써서 시간을 기분 좋게 수락할 수 있어요.",
+      "reading": "¡부에니시모, 아 라스 신꼬 뿌에도!"
+    }
+  ]
+}

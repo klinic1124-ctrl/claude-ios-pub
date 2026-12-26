@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-26",
+  "language": "en",
+  "theme": "약속 잡기",
+  "level": "초급~중급",
+  "sentences": [
+    {
+      "id": "en-20261226-1",
+      "text": "Do you want to get together sometime this week?",
+      "translation": "이번 주에 언제 한번 시간 내서 만날래?",
+      "situation": "약속 제안하기",
+      "words": [
+        {
+          "word": "get together",
+          "pos": "구동사",
+          "meaning": "만나다, 모이다",
+          "ipa": "ɡɛt təˈɡɛðər",
+          "note": "친구들끼리 가볍게 약속을 잡을 때 매우 자주 쓰여요."
+        },
+        {
+          "word": "sometime",
+          "pos": "부사",
+          "meaning": "언젠가, 어느 때",
+          "ipa": "ˈsʌmˌtaɪm"
+        }
+      ],
+      "tip": "sometime this week는 부담 없이 막연한 날짜를 제시하며 만남을 권할 때 자주 써요."
+    },
+    {
+      "id": "en-20261226-2",
+      "text": "I'm pretty flexible, so you name the day.",
+      "translation": "나 일정 완전 널널하니까, 네가 날짜 정해.",
+      "situation": "가능한 일정 답하기",
+      "words": [
+        {
+          "word": "flexible",
+          "pos": "형용사",
+          "meaning": "일정이 유연한, 자유로운",
+          "ipa": "ˈflɛksəbəl"
+        },
+        {
+          "word": "name",
+          "pos": "동사",
+          "meaning": "지정하다, 정하다",
+          "ipa": "neɪm",
+          "note": "'You name it!'은 '말만 해, 다 있어!'라는 뜻의 관용구로도 쓰여요."
+        }
+      ],
+      "tip": "you name the day는 상대방에게 날짜 선택권을 넘길 때 자연스럽게 쓰는 표현이에요."
+    },
+    {
+      "id": "en-20261226-3",
+      "text": "How does Friday evening look on your end?",
+      "translation": "네 쪽에서는 금요일 저녁 어때?",
+      "situation": "구체적인 시간 제안",
+      "words": [
+        {
+          "word": "on your end",
+          "pos": "관용구",
+          "meaning": "네 쪽에서는, 너의 상황에서는",
+          "ipa": "ɑn jʊr ɛnd",
+          "note": "비즈니스나 일상 일정 조율 시 즐겨 써요."
+        }
+      ],
+      "tip": "on your end는 '너의 입장에서는', '네 일정으로는'이라는 뉘앙스를 주는 세련된 표현이에요."
+    },
+    {
+      "id": "en-20261226-4",
+      "text": "That works for me, let's aim for seven.",
+      "translation": "나 좋아, 7시쯤 보는 걸로 하자.",
+      "situation": "시간 맞추기",
+      "words": [
+        {
+          "word": "works",
+          "pos": "동사",
+          "meaning": "괜찮다, 일정이 맞다",
+          "ipa": "wɜrks",
+          "lemma": "work"
+        },
+        {
+          "word": "aim for",
+          "pos": "구동사",
+          "meaning": "~을 목표로 잡다",
+          "ipa": "eɪm fɔr"
+        }
+      ],
+      "tip": "aim for는 딱 정각을 못 박기보다 '대략 몇 시쯤을 목표로 만나자'고 할 때 써요."
+    },
+    {
+      "id": "en-20261226-5",
+      "text": "Perfect, let me know where we're meeting!",
+      "translation": "좋아, 어디서 만날지만 나중에 알려줘!",
+      "situation": "약속 확정하기",
+      "words": [
+        {
+          "word": "let me know",
+          "pos": "관용구",
+          "meaning": "알려줘",
+          "ipa": "lɛt mi noʊ"
+        },
+        {
+          "word": "meeting",
+          "pos": "동사",
+          "meaning": "만나다",
+          "ipa": "ˈmitɪŋ",
+          "lemma": "meet"
+        }
+      ],
+      "tip": "let me know는 '알려줘'라는 뜻으로 일상에서 가장 흔하게 쓰이는 패턴이에요."
+    }
+  ]
+}
